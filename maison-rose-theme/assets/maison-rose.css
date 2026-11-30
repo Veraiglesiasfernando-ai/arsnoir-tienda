@@ -1,0 +1,7 @@
+/* Maison Rose · ajustes finos sobre Dawn */
+.announcement-bar__message{letter-spacing:.08em;font-weight:500;font-size:1.25rem}
+.banner__heading{font-style:normal;letter-spacing:-.01em}
+.card__heading{font-weight:600}
+.button,.shopify-payment-button__button{letter-spacing:.12em;text-transform:uppercase;font-size:1.3rem}
+.multicolumn-card__info h3{color:rgb(107,15,18);font-family:var(--font-body-family);font-weight:600;font-size:1.5rem}
+.title,.h1,.h0{letter-spacing:.01em}
