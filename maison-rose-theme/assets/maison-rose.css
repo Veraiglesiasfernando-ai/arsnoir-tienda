@@ -104,3 +104,7 @@ media-gallery .thumbnail img{object-fit:cover!important}
 .oe-det__grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:2.4rem;border-top:1px solid #ececea;padding-top:2.4rem}
 .oe-det__grid h3{font-size:1.15rem;letter-spacing:.2em;text-transform:uppercase;color:#808782;font-weight:400;margin:0 0 .8rem}
 .oe-det__grid p{margin:0;font-size:1.45rem;line-height:1.7;color:#2a1a1f}
+/* Contador de favoritos igual que el del carrito */
+.header__icon .oe-fav-count{position:absolute!important;height:1.7rem!important;width:1.7rem!important;min-width:0!important;top:auto!important;bottom:.8rem!important;left:2.2rem!important;right:auto!important;padding:0!important;border-radius:50%!important;background:#3F1521;color:#fff;font-size:.9rem!important;line-height:1!important;display:flex!important;align-items:center;justify-content:center}
+.header__icon .oe-fav-count[hidden]{display:none!important}
+.oe-fav-link svg{width:2.2rem;height:2.2rem}
