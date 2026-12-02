@@ -61,3 +61,27 @@
   });
   if(location.hash==='#oe-unete')window.addEventListener('load',function(){setTimeout(goNews,400)});
 })();
+/* Vistos recientemente */
+(function(){
+  var K='oe_recent';
+  function get(){try{return JSON.parse(localStorage.getItem(K))||[]}catch(e){return[]}}
+  var m=location.pathname.match(/\/products\/([^\/?#]+)/),cur=m?m[1]:null;
+  if(cur){var a=get().filter(function(h){return h!==cur});a.unshift(cur);try{localStorage.setItem(K,JSON.stringify(a.slice(0,12)))}catch(e){}}
+  function render(){
+    var box=document.getElementById('oe-recent');if(!box)return;
+    var list=get().filter(function(h){return h!==cur}).slice(0,8);
+    if(!list.length){box.closest('.oe-rec').hidden=true;return}
+    Promise.all(list.map(function(h){return fetch('/products/'+h+'.js').then(function(r){return r.ok?r.json():null}).catch(function(){return null})})).then(function(ps){
+      box.innerHTML='';var n=0;
+      ps.forEach(function(p){if(!p)return;n++;
+        var a=document.createElement('a');a.className='oe-also__card';a.href='/products/'+p.handle;
+        var im=document.createElement('div');im.className='oe-also__img';
+        if(p.featured_image){var i=document.createElement('img');i.loading='lazy';i.alt='';i.src=p.featured_image+(p.featured_image.indexOf('?')>-1?'&':'?')+'width=500';im.appendChild(i)}
+        var t=document.createElement('p');t.className='oe-also__n';t.textContent=p.title;
+        var pr=document.createElement('p');pr.className='oe-also__p';pr.textContent=(p.price/100).toLocaleString('es-ES',{style:'currency',currency:'EUR'});
+        a.appendChild(im);a.appendChild(t);a.appendChild(pr);box.appendChild(a)});
+      if(!n)box.closest('.oe-rec').hidden=true;
+    });
+  }
+  if(document.readyState!=='loading')render();else document.addEventListener('DOMContentLoaded',render);
+})();

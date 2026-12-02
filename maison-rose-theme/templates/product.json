@@ -318,6 +318,15 @@
         "padding_top": 0,
         "padding_bottom": 0
       }
+    },
+    "recent": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "<div class=\"oe-rec\"><h2>Vistos recientemente</h2><div class=\"oe-also__row\" id=\"oe-recent\"></div></div>",
+        "color_scheme": "scheme-1",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
     }
   },
   "order": [
@@ -326,6 +335,7 @@
     "reviews",
     "features",
     "faq",
-    "related"
+    "related",
+    "recent"
   ]
 }
