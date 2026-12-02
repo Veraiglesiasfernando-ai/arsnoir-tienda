@@ -330,7 +330,7 @@
     "guarantees": {
       "type": "custom-liquid",
       "settings": {
-        "custom_liquid": "<div class=\"oe-g\">… ver tema</div>",
+        "custom_liquid": "<div class=\"oe-g\"><p class=\"oe-g__k\">NUESTRO COMPROMISO</p><h2 class=\"oe-g__t\">Compra con calma</h2><div class=\"oe-g__grid\"><div><svg viewBox=\"0 0 24 24\" width=\"30\" height=\"30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\"><path d=\"M3 7h11v9H3zM14 10h4l3 3v3h-7\"/><circle cx=\"7\" cy=\"17.5\" r=\"1.5\"/><circle cx=\"17\" cy=\"17.5\" r=\"1.5\"/></svg><h3>Envío desde Europa</h3><p>Verás el plazo estimado antes de pagar y te enviamos el seguimiento por correo.</p></div><div><svg viewBox=\"0 0 24 24\" width=\"30\" height=\"30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\"><path d=\"M4 12a8 8 0 1 0 2.3-5.6M4 4v4h4\"/></svg><h3>14 días para devolver</h3><p>Si no es para ti, tienes 14 días desde que lo recibes para devolverlo o cambiarlo.</p></div><div><svg viewBox=\"0 0 24 24\" width=\"30\" height=\"30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\"><rect x=\"5\" y=\"10\" width=\"14\" height=\"10\"/><path d=\"M8 10V7a4 4 0 0 1 8 0v3\"/></svg><h3>Pago seguro</h3><p>Pagos cifrados y protegidos por Shopify. Nunca vemos los datos de tu tarjeta.</p></div><div><svg viewBox=\"0 0 24 24\" width=\"30\" height=\"30\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.2\"><path d=\"M4 5h16v11H8l-4 4z\"/></svg><h3>Estamos contigo</h3><p>¿Dudas con una talla o un pedido? Escríbenos a hola@oreanne.com y te ayudamos.</p></div></div></div>",
         "color_scheme": "scheme-2",
         "padding_top": 0,
         "padding_bottom": 0
