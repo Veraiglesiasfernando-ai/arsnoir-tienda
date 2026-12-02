@@ -56,3 +56,4 @@ media-gallery>slider-component.slider-mobile-gutter:not(.thumbnail-slider){posit
 }
 media-gallery .thumbnail-list__item:before{padding-bottom:133.33%!important}
 media-gallery .thumbnail img{object-fit:cover!important}
+@media screen and (min-width:990px){.product.grid{column-gap:0!important;gap:0!important}.product.grid>.product__info-wrapper{padding-left:6rem!important;padding-right:2rem!important}.product.grid>.product__info-wrapper .product-form__submit{width:100%}}
