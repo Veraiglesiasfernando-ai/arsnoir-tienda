@@ -6,6 +6,7 @@
 .multicolumn-card__info h3{color:#3F1521;font-family:var(--font-body-family);font-weight:600;font-size:1.5rem}
 .title,.h1,.h0{letter-spacing:.01em}
 .banner__heading,.title,.h0,.h1,.h2,h1,h2{font-weight:300;letter-spacing:-.01em}
-/* Cabecera transparente: solo logo e iconos, sin rectángulo blanco */
-.section-header,.header-wrapper,.header-wrapper--border-bottom,.shopify-section-header-sticky .header-wrapper,.scrolled-past-header .header-wrapper{background:transparent!important;border:0!important;box-shadow:none!important}
-body:has(#MainContent > .shopify-section:first-child .banner) .section-header{margin-bottom:-9.6rem}
+/* Cabecera fija y fina */
+.header{padding-top:.6rem!important;padding-bottom:.6rem!important}
+.header-wrapper{background:rgba(255,255,255,.92)!important;backdrop-filter:blur(6px);border-bottom:1px solid rgba(63,21,33,.06)!important;box-shadow:none!important}
+@media screen and (min-width:990px){.header{padding-top:.8rem!important;padding-bottom:.8rem!important}}
