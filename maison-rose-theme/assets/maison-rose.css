@@ -54,11 +54,14 @@
 .oe-fav-p{margin:0;color:#3F1521;font-size:1.4rem}
 .oe-fav-empty{text-align:center;color:#808782;grid-column:1/-1}
 /* Detalles de la prenda */
-.oe-det{padding:5rem 0 3rem}
-.oe-det h2{font-weight:300;letter-spacing:.14em;text-transform:uppercase;font-size:2rem;margin:0 0 2.4rem}
-.oe-det__grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:2.4rem;border-top:1px solid #ececea;padding-top:2.4rem}
-.oe-det__grid h3{font-size:1.15rem;letter-spacing:.2em;text-transform:uppercase;color:#808782;font-weight:400;margin:0 0 .8rem}
+.oe-det{max-width:1200px;margin:0 auto;padding:6rem max(5vw,2rem) 5rem!important;text-align:center}
+.oe-det h2{font-weight:300;letter-spacing:.24em;text-transform:uppercase;font-size:1.9rem;margin:0 0 3.6rem;color:#2a1a1f}
+.oe-det__grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.6rem}
+.oe-det__grid>div{background:#F7F5F2;padding:3rem 2.4rem;min-height:14rem;display:flex;flex-direction:column;justify-content:center}
+.oe-det__grid h3{font-size:1.1rem;letter-spacing:.26em;text-transform:uppercase;color:#808782;font-weight:400;margin:0 0 1.2rem}
 .oe-det__grid p{margin:0;font-size:1.45rem;line-height:1.7;color:#2a1a1f}
+@media(max-width:989px){.oe-det__grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.oe-det__grid{grid-template-columns:1fr}.oe-det__grid>div{min-height:0;padding:2.2rem}}
 /* Contador de favoritos igual que el del carrito */
 .header__icon .oe-fav-count{position:absolute!important;height:1.7rem!important;width:1.7rem!important;min-width:0!important;top:auto!important;bottom:.8rem!important;left:2.2rem!important;right:auto!important;padding:0!important;border-radius:50%!important;background:#3F1521;color:#fff;font-size:.9rem!important;line-height:1!important;display:flex!important;align-items:center;justify-content:center}
 .header__icon .oe-fav-count[hidden]{display:none!important}
