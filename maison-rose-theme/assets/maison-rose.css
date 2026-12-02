@@ -138,3 +138,16 @@
 .oe-stock:not(.oe-stock--out) span{animation:oePulse 1.6s ease-in-out infinite}
 @keyframes oePulse{0%,100%{box-shadow:0 0 0 0 rgba(76,175,80,.45);opacity:1}50%{box-shadow:0 0 0 .7rem rgba(76,175,80,0);opacity:.55}}
 @media (prefers-reduced-motion:reduce){.oe-stock span{animation:none!important}}
+/* También te encantará (en la columna) */
+.oe-also{margin-top:4rem!important}
+.oe-also__t{font-size:2.4rem!important;font-weight:500!important;letter-spacing:-.01em!important;text-transform:none!important;margin:0 0 2rem;color:#2a1a1f}
+.oe-also__row{display:flex;gap:1.6rem;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:1.6rem;scrollbar-width:thin;scrollbar-color:#6b6b6b #ececea}
+.oe-also__row::-webkit-scrollbar{height:4px}.oe-also__row::-webkit-scrollbar-track{background:#ececea}.oe-also__row::-webkit-scrollbar-thumb{background:#6b6b6b}
+.oe-also__card{flex:0 0 42%;scroll-snap-align:start;text-decoration:none;color:#2a1a1f}
+.oe-also__img{aspect-ratio:4/5;background:#F2F2F0;overflow:hidden}.oe-also__img img{width:100%;height:100%;object-fit:cover}
+.oe-also__n{margin:1.2rem 0 .4rem;font-size:1.5rem;font-weight:500;line-height:1.35}
+.oe-also__p{margin:0;font-size:1.45rem}.oe-also__p s{color:#b23b3b;margin-right:.6rem}
+.oe-also__e{color:#808782;font-size:1.35rem}
+/* Desplegables como la referencia */
+.product__accordion .accordion__title{font-weight:500!important;letter-spacing:.04em!important;color:#2a1a1f!important;font-size:1.45rem!important}
+.product__accordion .svg-wrapper,.product__accordion .icon-accordion{opacity:1!important}

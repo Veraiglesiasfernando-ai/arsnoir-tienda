@@ -110,6 +110,12 @@
           "settings": {
             "custom_liquid": "{%- if product.selected_or_first_available_variant.available -%}<p class=\"oe-stock\"><span></span>En stock</p>{%- else -%}<p class=\"oe-stock oe-stock--out\"><span></span>Agotado</p>{%- endif -%}"
           }
+        },
+        "also": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "{%- assign oe_n = 0 -%}<div class=\"oe-also\"><h2 class=\"oe-also__t\">También te encantará</h2><div class=\"oe-also__row\">{%- for p in collections.all.products -%}{%- if p.id != product.id and oe_n < 8 -%}{%- assign oe_n = oe_n | plus: 1 -%}<a class=\"oe-also__card\" href=\"{{ p.url }}\"><div class=\"oe-also__img\">{%- if p.featured_image -%}{{ p.featured_image | image_url: width: 500 | image_tag: loading: 'lazy', alt: p.title }}{%- endif -%}</div><p class=\"oe-also__n\">{{ p.title }}</p><p class=\"oe-also__p\">{%- if p.compare_at_price > p.price -%}<s>{{ p.compare_at_price | money }}</s> {% endif %}{{ p.price | money }}</p></a>{%- endif -%}{%- endfor -%}{%- if oe_n == 0 -%}<p class=\"oe-also__e\">Aquí aparecerán otras prendas cuando subas más productos.</p>{%- endif -%}</div></div>"
+          }
         }
       },
       "block_order": [
@@ -128,6 +134,7 @@
         "shipping",
         "care",
         "trust",
+        "also",
         "share"
       ],
       "settings": {
