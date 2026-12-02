@@ -42,7 +42,7 @@
     var nav=document.querySelector('#menu-drawer .menu-drawer__navigation');
     if(!nav||nav.querySelector('.oe-md'))return;
     var d=document.createElement('div');d.className='oe-md';
-    d.innerHTML='<a class="oe-md__promo" href="/collections/novedades"><span><b>Un regalo para ti</b><small>10 % en tu primer pedido al unirte a Oréanne</small></span><i>→</i></a>'+
+    d.innerHTML='<a class="oe-md__promo" href="/#oe-unete" data-oe-gift><span><b>Un regalo para ti</b><small>10 % en tu primer pedido al unirte a Oréanne</small></span><i>→</i></a>'+
       '<div class="oe-md__cards">'+
       '<a class="oe-md__card" href="/collections/novedades" style="background-image:url(https://cdn.shopify.com/s/files/1/1110/1539/5662/files/chaqueta-1-frente.jpg?v=1796242209&width=600)"><span>Novedades</span></a>'+
       '<a class="oe-md__card" href="/collections/punto" style="background-image:url(https://cdn.shopify.com/s/files/1/1110/1539/5662/files/oreanne-hero-2.jpg?v=1796236319&width=600)"><span>La colección de punto</span></a>'+
@@ -50,4 +50,14 @@
     nav.appendChild(d);
   }
   if(document.readyState!=='loading')build();else document.addEventListener('DOMContentLoaded',build);
+})();
+
+/* Tarjeta regalo: abre el pop-up de Klaviyo si está activo; si no, lleva al formulario de la portada */
+(function(){
+  function goNews(){var n=document.querySelector('.newsletter, .email-signup-banner, [id*="__news"]');if(n){n.scrollIntoView({behavior:'smooth',block:'center'});var i=n.querySelector('input[type=email]');if(i)setTimeout(function(){i.focus()},600);return true}return false}
+  document.addEventListener('click',function(e){var a=e.target.closest('[data-oe-gift]');if(!a)return;
+    try{if(window._klOnsite){e.preventDefault();window._klOnsite.push(['openForm','UCsPLu']);var d=document.querySelector('menu-drawer details[open] summary');if(d)d.click();return}}catch(x){}
+    if(location.pathname==='/'){e.preventDefault();var d2=document.querySelector('menu-drawer details[open] summary');if(d2)d2.click();setTimeout(goNews,300)}
+  });
+  if(location.hash==='#oe-unete')window.addEventListener('load',function(){setTimeout(goNews,400)});
 })();
