@@ -36,3 +36,13 @@ media-gallery .thumbnail-list{max-height:calc(100vh - 19rem);overflow-y:auto!imp
 }
 media-gallery .thumbnail,.product__media-wrapper .media{border-radius:0!important}
 *{--media-radius:0px}.media,.thumbnail,.card__media,.product-media-container,.global-media-settings{border-radius:0!important}
+/* Galería: imagen pegada a miniaturas y flechas para pasar */
+@media screen and (min-width:990px){
+media-gallery{grid-template-columns:84px auto!important;justify-content:start;gap:14px!important}
+media-gallery>slider-component.slider-mobile-gutter:not(.thumbnail-slider){position:relative;width:calc((100vh - 19rem)*.75);max-width:100%}
+.product__media-wrapper .product-media-container{background:transparent!important}
+.product__media-wrapper slider-component .slider-buttons{display:flex!important;position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);justify-content:space-between;pointer-events:none;padding:0 1.2rem;z-index:3;border:0}
+.product__media-wrapper .slider-buttons .slider-counter{display:none!important}
+.product__media-wrapper .slider-buttons .slider-button{pointer-events:auto;width:44px;height:44px;border-radius:50%!important;background:#fff;box-shadow:0 2px 10px rgba(0,0,0,.08);color:#3F1521}
+.product__media-wrapper .slider-buttons .slider-button:disabled{opacity:.35}
+}
