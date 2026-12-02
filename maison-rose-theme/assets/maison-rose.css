@@ -175,3 +175,12 @@
 .banner__content .banner__heading,.banner__content .banner__text{text-shadow:0 2px 18px rgba(0,0,0,.35)}
 .banner__content .banner__text{font-weight:500}
 .banner__media:after{background:linear-gradient(180deg,rgba(0,0,0,0) 45%,rgba(0,0,0,.35) 100%)!important;opacity:1!important}
+.oe-g{max-width:1200px;margin:0 auto;padding:7rem max(5vw,2rem);text-align:center;color:#2a1a1f}
+.oe-g__k{font-size:1.1rem;letter-spacing:.42em;color:#808782;margin:0 0 1rem}
+.oe-g__t{font-weight:300;letter-spacing:.14em;text-transform:uppercase;font-size:2.4rem;margin:0 0 4.4rem}
+.oe-g__grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:3.2rem}
+.oe-g__grid svg{color:#3F1521;margin-bottom:1.6rem}
+.oe-g__grid h3{font-size:1.25rem;letter-spacing:.2em;text-transform:uppercase;font-weight:500;margin:0 0 1rem}
+.oe-g__grid p{font-size:1.45rem;line-height:1.7;color:#5b5557;margin:0}
+@media(max-width:989px){.oe-g__grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.oe-g__grid{grid-template-columns:1fr;gap:3.6rem}}

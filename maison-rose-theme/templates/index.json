@@ -372,6 +372,15 @@
         "padding_top": 64,
         "padding_bottom": 64
       }
+    },
+    "guarantees": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "<div class=\"oe-g\">… ver tema</div>",
+        "color_scheme": "scheme-2",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
     }
   },
   "order": [
@@ -381,6 +390,7 @@
     "favs",
     "story",
     "values",
+    "guarantees",
     "faq",
     "news"
   ]
