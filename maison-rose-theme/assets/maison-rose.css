@@ -111,7 +111,6 @@
 .product__info-wrapper{padding-top:2.4rem!important}
 }
 .product__info-container .oe-sub{font-size:1.5rem;color:#5b5557;margin:0 0 .4rem;letter-spacing:.02em}
-.product__info-container .oe-new{position:absolute;margin-top:-.2rem}
 .oe-new{display:inline-block;background:#F7F5F2;color:#3F1521;font-size:1rem;letter-spacing:.14em;padding:.4rem .8rem;font-weight:500}
 .product__info-container{position:relative}
 .product__title{display:flex;align-items:center;gap:1.2rem;flex-wrap:wrap;margin-top:.2rem!important}
@@ -126,4 +125,3 @@
 .product-form__input--pill input[type=radio]+label{min-width:6.4rem;flex:1 1 0;text-align:center;margin-right:.8rem!important}
 .product-form__input--pill input[type=radio]:checked+label{background:#fff!important;color:#2a1a1f!important;border:2px solid #2a1a1f!important}
 .product-form__submit{background:#1f1417!important}
-.oe-pay{display:none}
