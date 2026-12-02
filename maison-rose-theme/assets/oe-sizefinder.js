@@ -59,3 +59,22 @@
   if(document.readyState!=='loading')sync();else document.addEventListener('DOMContentLoaded',sync);
   setTimeout(sync,800);
 })();
+/* Color en círculos (como la referencia) y COLOR antes que TALLA */
+(function(){
+  var MAP={topo:'#6f6259',crema:'#efe8dc',negro:'#1c1a1a',blanco:'#ffffff',vino:'#3F1521',granate:'#5a1a28',gris:'#9a9a96',camel:'#c19a6b',beige:'#d9c7ae',marron:'#5a4033','marrón':'#5a4033',rosa:'#ead1cf',azul:'#c9d3ef',verde:'#7d8a6a',chocolate:'#3d2a22'};
+  function run(){
+    document.querySelectorAll('.product-form__input--pill').forEach(function(fs){
+      var lg=fs.querySelector('legend');if(!lg||!/color/i.test(lg.textContent)||fs.dataset.oeSw)return;
+      fs.dataset.oeSw='1';fs.classList.add('oe-swatches');
+      fs.querySelectorAll('input[type=radio]').forEach(function(i){
+        var l=fs.querySelector('label[for="'+i.id+'"]');if(!l)return;
+        var c=MAP[(i.value||'').trim().toLowerCase()]||'#ccc';
+        l.style.setProperty('--sw',c);l.setAttribute('title',i.value);l.setAttribute('aria-label',i.value);
+      });
+      var parent=fs.parentNode,first=parent.querySelector('.product-form__input--pill');
+      if(first&&first!==fs)parent.insertBefore(fs,first);
+    });
+  }
+  if(document.readyState!=='loading')run();else document.addEventListener('DOMContentLoaded',run);
+  document.addEventListener('change',function(){setTimeout(run,400)});
+})();
