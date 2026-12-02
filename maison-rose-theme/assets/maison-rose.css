@@ -35,3 +35,4 @@ media-gallery .thumbnail-list{max-height:calc(100vh - 19rem);overflow-y:auto!imp
 .product__info-container>*+*{margin-top:1.2rem!important}
 }
 media-gallery .thumbnail,.product__media-wrapper .media{border-radius:0!important}
+*{--media-radius:0px}.media,.thumbnail,.card__media,.product-media-container,.global-media-settings{border-radius:0!important}
