@@ -151,7 +151,7 @@
         "t": {
           "type": "text",
           "settings": {
-            "text": "<p>Maison Rose nace para las mañanas lentas, los domingos en casa y las noches que te pertenecen. Prendas cómodas que se sienten tan bien como se ven.</p>",
+            "text": "<p>Oréanne nace de «or», oro en francés. Prendas para las mañanas lentas, los domingos en casa y las noches que te pertenecen: cómodas, y tan bonitas como se sienten.</p>",
             "text_style": "body"
           }
         },
@@ -190,7 +190,7 @@
         "h": {
           "type": "heading",
           "settings": {
-            "heading": "Únete a Maison Rose",
+            "heading": "Únete a Oréanne",
             "heading_size": "h1"
           }
         },
