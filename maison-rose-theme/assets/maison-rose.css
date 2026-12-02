@@ -24,3 +24,14 @@ media-gallery .thumbnail-slider .slider-button{display:none!important}
 }
 .product__title h1{font-weight:400;letter-spacing:.02em;text-transform:none}
 .oe-crumbs{font-size:1.3rem;color:#808782;margin-bottom:.8rem}.oe-crumbs a{color:inherit;text-decoration:none}.oe-vendor{font-size:1.2rem;letter-spacing:.3em;color:#808782;margin:0}
+/* Ficha en una sola pantalla */
+@media screen and (min-width:990px){
+.product__media-wrapper .product__media-item .product-media-container{max-height:calc(100vh - 19rem);background:#F7F5F2}
+.product__media-wrapper .product-media-container .media{padding-top:0!important;height:calc(100vh - 19rem)}
+.product__media-wrapper .product-media-container .media img{object-fit:contain!important;position:static;width:100%;height:100%}
+media-gallery{grid-template-columns:84px minmax(0,1fr)!important}
+media-gallery .thumbnail-list{max-height:calc(100vh - 19rem);overflow-y:auto!important}
+.product__title h1{font-size:3rem!important}
+.product__info-container>*+*{margin-top:1.2rem!important}
+}
+media-gallery .thumbnail,.product__media-wrapper .media{border-radius:0!important}
