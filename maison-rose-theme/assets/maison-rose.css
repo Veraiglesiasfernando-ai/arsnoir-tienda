@@ -128,3 +128,10 @@
 /* Color en círculos */
 .oe-swatches input[type=radio]+label{flex:0 0 auto!important;min-width:0!important;width:3.6rem!important;height:3.6rem!important;padding:0!important;border-radius:50%!important;background:var(--sw)!important;border:1px solid #e2e0dc!important;font-size:0!important;color:transparent!important;margin:0 1.2rem 1rem 0!important;box-shadow:inset 0 0 0 2px #fff}
 .oe-swatches input[type=radio]:checked+label{border:2px solid #2a1a1f!important;background:var(--sw)!important}
+/* En stock + botón de carrito tipo referencia */
+.oe-stock{display:flex;align-items:center;gap:1rem;font-size:1.5rem;color:#3f8a4a;margin:1.6rem 0 1.2rem!important}
+.oe-stock span{width:1.1rem;height:1.1rem;border-radius:50%;background:#4caf50;box-shadow:0 0 0 .5rem rgba(76,175,80,.22)}
+.oe-stock--out{color:#8a3f3f}.oe-stock--out span{background:#b85c5c;box-shadow:0 0 0 .5rem rgba(184,92,92,.2)}
+.product-form__submit{min-height:6rem!important;font-size:1.5rem!important;letter-spacing:.06em!important;text-transform:uppercase}
+.product-form__submit>span{display:inline-flex;align-items:center;gap:1.2rem}
+.product-form__submit>span:before{content:"";width:2rem;height:2rem;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.6'%3E%3Cpath d='M3 4h2l2.2 10.2a1.5 1.5 0 0 0 1.5 1.2h8.6a1.5 1.5 0 0 0 1.5-1.1L21 8H6'/%3E%3Ccircle cx='9.5' cy='19.5' r='1.2'/%3E%3Ccircle cx='17' cy='19.5' r='1.2'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.6'%3E%3Cpath d='M3 4h2l2.2 10.2a1.5 1.5 0 0 0 1.5 1.2h8.6a1.5 1.5 0 0 0 1.5-1.1L21 8H6'/%3E%3Ccircle cx='9.5' cy='19.5' r='1.2'/%3E%3Ccircle cx='17' cy='19.5' r='1.2'/%3E%3C/svg%3E") center/contain no-repeat}

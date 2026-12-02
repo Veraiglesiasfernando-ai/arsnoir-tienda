@@ -53,7 +53,7 @@
       s.textContent=ch?ch.value:'';
     });
     var b=document.querySelector('.product-form__submit');var pr=document.querySelector('.product__info-container .price-item--last, .product__info-container .price-item--regular');
-    if(b&&pr&&!b.disabled){var sp=b.querySelector('span');if(sp){var base=sp.dataset.oeBase||sp.textContent.split('·')[0].trim();sp.dataset.oeBase=base;sp.textContent=base+'  ·  '+pr.textContent.trim()}}
+    if(b&&pr&&!b.disabled){var sp=b.querySelector('span');if(sp){var base=sp.dataset.oeBase||sp.textContent.split('·')[0].trim();sp.dataset.oeBase=base;sp.textContent=base+'  •  '+pr.textContent.replace(' EUR','').trim()}}
   }
   document.addEventListener('change',function(){setTimeout(sync,350)});
   if(document.readyState!=='loading')sync();else document.addEventListener('DOMContentLoaded',sync);
