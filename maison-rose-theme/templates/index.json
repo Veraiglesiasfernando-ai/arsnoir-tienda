@@ -13,7 +13,7 @@
         "t": {
           "type": "text",
           "settings": {
-            "text": "Pijamas de satén para tus momentos tranquilos",
+            "text": "Moda femenina para tus días tranquilos",
             "text_style": "subtitle"
           }
         },
@@ -35,7 +35,9 @@
         "b"
       ],
       "settings": {
-        "image_overlay_opacity": 20,
+        "image": "shopify://shop_images/oreanne-hero-1.jpg",
+        "image_2": "shopify://shop_images/oreanne-hero-2.jpg",
+        "image_overlay_opacity": 10,
         "image_height": "large",
         "desktop_content_position": "bottom-left",
         "show_text_box": false,

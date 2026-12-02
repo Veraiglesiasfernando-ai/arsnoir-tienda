@@ -5,3 +5,4 @@
 .button,.shopify-payment-button__button{letter-spacing:.12em;text-transform:uppercase;font-size:1.3rem}
 .multicolumn-card__info h3{color:#3F1521;font-family:var(--font-body-family);font-weight:600;font-size:1.5rem}
 .title,.h1,.h0{letter-spacing:.01em}
+.banner__heading,.title,.h0,.h1,.h2,h1,h2{font-weight:300;letter-spacing:-.01em}
