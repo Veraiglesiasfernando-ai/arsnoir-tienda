@@ -140,52 +140,6 @@
         "padding_bottom": 48
       }
     },
-    "story": {
-      "type": "image-with-text",
-      "blocks": {
-        "h": {
-          "type": "heading",
-          "settings": {
-            "heading": "Para tus momentos tranquilos",
-            "heading_size": "h1"
-          }
-        },
-        "t": {
-          "type": "text",
-          "settings": {
-            "text": "<p>Oréanne nace de «or», oro en francés. Prendas para las mañanas lentas, los domingos en casa y las noches que te pertenecen: cómodas, y tan bonitas como se sienten.</p>",
-            "text_style": "body"
-          }
-        },
-        "b": {
-          "type": "button",
-          "settings": {
-            "button_label": "Conócenos",
-            "button_link": "",
-            "button_style_secondary": false
-          }
-        }
-      },
-      "block_order": [
-        "h",
-        "t",
-        "b"
-      ],
-      "settings": {
-        "height": "large",
-        "desktop_image_width": "medium",
-        "layout": "text_first",
-        "desktop_content_position": "middle",
-        "desktop_content_alignment": "left",
-        "content_layout": "no-overlap",
-        "section_color_scheme": "scheme-2",
-        "color_scheme": "scheme-2",
-        "image_behavior": "none",
-        "mobile_content_alignment": "left",
-        "padding_top": 0,
-        "padding_bottom": 0
-      }
-    },
     "news": {
       "type": "newsletter",
       "blocks": {
@@ -381,14 +335,194 @@
         "padding_top": 0,
         "padding_bottom": 0
       }
+    },
+    "marquee": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "<div class=\"oe-mq\" aria-label=\"Ventajas Oréanne\"><div class=\"oe-mq__t\">{%- for i in (1..2) -%}<span>Envío desde Europa</span><i>✦</i><span>Devoluciones en 14 días</span><i>✦</i><span>10 % de bienvenida</span><i>✦</i><span>Pago seguro</span><i>✦</i><span>Nueva colección de otoño</span><i>✦</i>{%- endfor -%}</div></div>",
+        "color_scheme": "scheme-1",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "editorial": {
+      "type": "image-banner",
+      "blocks": {
+        "h": {
+          "type": "heading",
+          "settings": {
+            "heading": "La colección de otoño",
+            "heading_size": "h1"
+          }
+        },
+        "t": {
+          "type": "text",
+          "settings": {
+            "text": "Punto suave, tonos tierra y París de fondo.",
+            "text_style": "subtitle"
+          }
+        },
+        "b": {
+          "type": "buttons",
+          "settings": {
+            "button_label_1": "Ver Novedades",
+            "button_link_1": "shopify://collections/novedades",
+            "button_style_secondary_1": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "h",
+        "t",
+        "b"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/oreanne-coche-punto.jpg",
+        "image_overlay_opacity": 20,
+        "image_height": "large",
+        "desktop_content_position": "bottom-center",
+        "show_text_box": false,
+        "image_behavior": "none",
+        "desktop_content_alignment": "center",
+        "color_scheme": "scheme-3",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": false,
+        "show_text_below": false
+      }
+    },
+    "lookbook": {
+      "type": "collage",
+      "blocks": {
+        "i1": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oe-home-chaqueta.jpg",
+            "image_padding": false,
+            "color_scheme": "scheme-1"
+          }
+        },
+        "i2": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oe-home-detalle.jpg",
+            "image_padding": false,
+            "color_scheme": "scheme-1"
+          }
+        },
+        "i3": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/oe-home-regalo.jpg",
+            "image_padding": false,
+            "color_scheme": "scheme-1"
+          }
+        }
+      },
+      "block_order": [
+        "i3",
+        "i1",
+        "i2"
+      ],
+      "settings": {
+        "heading": "El look del momento",
+        "heading_size": "h1",
+        "desktop_layout": "left",
+        "mobile_layout": "collage",
+        "card_styles": "standard",
+        "color_scheme": "scheme-1",
+        "padding_top": 56,
+        "padding_bottom": 24
+      }
+    },
+    "newin": {
+      "type": "featured-collection",
+      "settings": {
+        "title": "Recién llegadas",
+        "heading_size": "h1",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "collection": "novedades",
+        "products_to_show": 8,
+        "columns_desktop": 4,
+        "color_scheme": "scheme-1",
+        "show_view_all": true,
+        "view_all_style": "link",
+        "enable_desktop_slider": true,
+        "full_width": false,
+        "image_ratio": "portrait",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "enable_quick_add": false,
+        "columns_mobile": "2",
+        "swipe_on_mobile": true,
+        "padding_top": 40,
+        "padding_bottom": 40
+      }
+    },
+    "story2": {
+      "type": "image-with-text",
+      "blocks": {
+        "h": {
+          "type": "heading",
+          "settings": {
+            "heading": "Nacida en París, pensada para ti",
+            "heading_size": "h1"
+          }
+        },
+        "t": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Oréanne nace de «or», oro en francés. Prendas cómodas y elegantes que se combinan entre sí, para que vestirte sea un momento de calma.</p>",
+            "text_style": "body"
+          }
+        },
+        "b": {
+          "type": "button",
+          "settings": {
+            "button_label": "Nuestra historia",
+            "button_link": "shopify://pages/nuestra-historia",
+            "button_style_secondary": true
+          }
+        }
+      },
+      "block_order": [
+        "h",
+        "t",
+        "b"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/oreanne-hero-banco.jpg",
+        "height": "large",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "scheme-2",
+        "color_scheme": "scheme-2",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
     }
   },
   "order": [
     "hero",
+    "marquee",
     "trust",
     "cats",
     "favs",
-    "story",
+    "editorial",
+    "newin",
+    "lookbook",
+    "story2",
     "values",
     "guarantees",
     "faq",

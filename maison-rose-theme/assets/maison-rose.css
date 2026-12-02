@@ -188,3 +188,10 @@
 .oe-rec h2{font-weight:300;letter-spacing:.14em;text-transform:uppercase;font-size:2rem;margin:0 0 2.4rem;color:#2a1a1f}
 .oe-rec .oe-also__card{flex:0 0 calc((100% - 4.8rem)/4)}
 @media(max-width:749px){.oe-rec .oe-also__card{flex:0 0 44%}}
+/* Cinta en movimiento */
+.oe-mq{overflow:hidden;background:#3F1521;color:#F7F5F2;padding:1.2rem 0;white-space:nowrap}
+.oe-mq__t{display:inline-flex;gap:3.2rem;animation:oeMq 32s linear infinite;font-size:1.2rem;letter-spacing:.26em;text-transform:uppercase}
+.oe-mq__t i{font-style:normal;opacity:.6}
+@keyframes oeMq{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.oe-mq__t{animation:none}}
+.collage-card,.collage__item .media{border-radius:0!important}
