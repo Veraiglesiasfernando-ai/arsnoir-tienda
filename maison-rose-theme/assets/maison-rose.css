@@ -12,4 +12,15 @@
 @media screen and (min-width:990px){.header{padding-top:.8rem!important;padding-bottom:.8rem!important}}
 /* Ficha de producto más compacta */
 .product__title h1{font-size:clamp(2.6rem,2.4vw,3.4rem);line-height:1.15}
-@media screen and (min-width:990px){.product__media-wrapper{max-width:560px;margin-left:auto}.product--medium .product__info-wrapper{padding-left:4rem}}
+/* Ficha estilo ARSNOIR: miniaturas en columna a la izquierda */
+@media screen and (min-width:990px){
+media-gallery{display:grid!important;grid-template-columns:96px minmax(0,1fr);gap:18px;align-items:start}
+media-gallery>slider-component.slider-mobile-gutter:not(.thumbnail-slider){grid-column:2;grid-row:1}
+media-gallery>.thumbnail-slider{grid-column:1;grid-row:1;margin:0!important;display:block!important}
+media-gallery .thumbnail-list{display:flex!important;flex-direction:column;gap:14px;overflow:visible!important;padding:0!important}
+media-gallery .thumbnail-list__item{width:100%!important;max-width:none!important}
+media-gallery .thumbnail-slider .slider-button{display:none!important}
+.product__info-wrapper{padding-left:4rem!important}
+}
+.product__title h1{font-weight:400;letter-spacing:.02em;text-transform:none}
+.oe-crumbs{font-size:1.3rem;color:#808782;margin-bottom:.8rem}.oe-crumbs a{color:inherit;text-decoration:none}.oe-vendor{font-size:1.2rem;letter-spacing:.3em;color:#808782;margin:0}

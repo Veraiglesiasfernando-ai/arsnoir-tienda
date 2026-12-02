@@ -86,9 +86,16 @@
           "settings": {
             "share_label": "Compartir"
           }
+        },
+        "crumbs": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<nav class=\"oe-crumbs\"><a href=\"/\">Inicio</a> / {% if collection %}<a href=\"{{ collection.url }}\">{{ collection.title }}</a> / {% endif %}{{ product.title }}</nav><p class=\"oe-vendor\">ORÉANNE</p>"
+          }
         }
       },
       "block_order": [
+        "crumbs",
         "title",
         "price",
         "variant_picker",
@@ -107,7 +114,7 @@
         "color_scheme": "scheme-1",
         "media_position": "left",
         "gallery_layout": "thumbnail_slider",
-        "media_size": "medium",
+        "media_size": "large",
         "constrain_to_viewport": false,
         "media_fit": "contain",
         "image_zoom": "lightbox",
