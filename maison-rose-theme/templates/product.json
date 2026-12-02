@@ -107,13 +107,6 @@
             "show_inventory_quantity": false
           }
         },
-        "sizechart": {
-          "type": "popup",
-          "settings": {
-            "text": "Guía de tallas",
-            "page": "guia-de-tallas"
-          }
-        },
         "sizefinder": {
           "type": "custom_liquid",
           "settings": {
@@ -126,7 +119,6 @@
         "title",
         "price",
         "variant_picker",
-        "sizechart",
         "sizefinder",
         "inventory",
         "buy_buttons",
