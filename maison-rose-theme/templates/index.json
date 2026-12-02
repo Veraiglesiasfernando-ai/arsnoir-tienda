@@ -218,13 +218,170 @@
         "padding_top": 48,
         "padding_bottom": 56
       }
+    },
+    "cats": {
+      "type": "collection-list",
+      "blocks": {
+        "c1": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": ""
+          }
+        },
+        "c2": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": ""
+          }
+        },
+        "c3": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": ""
+          }
+        }
+      },
+      "block_order": [
+        "c1",
+        "c2",
+        "c3"
+      ],
+      "settings": {
+        "title": "Comprar por categoría",
+        "heading_size": "h1",
+        "image_ratio": "portrait",
+        "columns_desktop": 3,
+        "color_scheme": "scheme-1",
+        "show_view_all": false,
+        "columns_mobile": "1",
+        "swipe_on_mobile": true,
+        "padding_top": 48,
+        "padding_bottom": 24
+      }
+    },
+    "values": {
+      "type": "multicolumn",
+      "blocks": {
+        "v1": {
+          "type": "column",
+          "settings": {
+            "title": "Tejidos agradables",
+            "text": "<p>Prendas que se sienten tan bien como se ven.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "v2": {
+          "type": "column",
+          "settings": {
+            "title": "Cortes que favorecen",
+            "text": "<p>Siluetas sencillas para cualquier día.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "v3": {
+          "type": "column",
+          "settings": {
+            "title": "Fáciles de combinar",
+            "text": "<p>Una paleta calmada que encaja entre sí.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "v1",
+        "v2",
+        "v3"
+      ],
+      "settings": {
+        "title": "Lo que buscamos en cada prenda",
+        "heading_size": "h1",
+        "image_width": "third",
+        "image_ratio": "adapt",
+        "columns_desktop": 3,
+        "column_alignment": "left",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "scheme-2",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 64,
+        "padding_bottom": 64
+      }
+    },
+    "faq": {
+      "type": "collapsible-content",
+      "blocks": {
+        "q1": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "¿Cuánto tarda el envío?",
+            "icon": "truck",
+            "row_content": "<p>Enviamos desde Europa. Verás el plazo estimado antes de pagar y te mandaremos el seguimiento por correo.</p>",
+            "page": ""
+          }
+        },
+        "q2": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "¿Puedo devolver o cambiar una prenda?",
+            "icon": "return",
+            "row_content": "<p>Sí. Tienes 14 días desde que recibes el pedido. Todos los detalles están en nuestra política de devoluciones.</p>",
+            "page": ""
+          }
+        },
+        "q3": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "¿Cómo elijo mi talla?",
+            "icon": "ruler",
+            "row_content": "<p>Cada prenda tiene su guía de tallas. Si dudas entre dos, escríbenos y te ayudamos.</p>",
+            "page": ""
+          }
+        },
+        "q4": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "¿Cómo os contacto?",
+            "icon": "chat_bubble",
+            "row_content": "<p>Escríbenos a hola@oreanne.com. Te respondemos lo antes posible.</p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "q1",
+        "q2",
+        "q3",
+        "q4"
+      ],
+      "settings": {
+        "caption": "",
+        "heading": "Preguntas frecuentes",
+        "heading_size": "h1",
+        "heading_alignment": "left",
+        "layout": "none",
+        "container_color_scheme": "scheme-2",
+        "color_scheme": "scheme-1",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 64,
+        "padding_bottom": 64
+      }
     }
   },
   "order": [
     "hero",
     "trust",
+    "cats",
     "favs",
     "story",
+    "values",
+    "faq",
     "news"
   ]
 }
