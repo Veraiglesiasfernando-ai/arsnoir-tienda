@@ -1,0 +1,122 @@
+<title>Manual Oréanne</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300;400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday, calm brand book
+   IDEA the brand's own printed lookbook: niebla fields, granito ink, vino accent
+   PICTURE the logo large on a niebla field with the oé mark beside it
+   COLOUR niebla #E7E9E6 ground bands, white, vino #3F1521 lead, granito #808782 support
+   TYPE Comfortaa (brand) + Jost (text)
+   LAYOUT laptop: logo hero full width then two-column sections; phone: stacked */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#1b1718);--ink:light-dark(#2a2224,#ece8e6);--soft:light-dark(#6d726f,#a9adaa);--line:light-dark(#e3e4e1,#3a3335);--mist:light-dark(#E7E9E6,#242021);--vino:#3F1521;--gran:#808782}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 Jost,system-ui,sans-serif;overflow-x:clip;margin:0}
+.band{padding-block:clamp(32px,5vw,72px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.in{max-width:1180px;margin:0 auto}
+.hero{background:#E7E9E6;color:#3F1521;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 3rem)}
+.hero .in{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:32px;align-items:center}
+.hero h1{font:300 clamp(56px,10vw,128px)/1 Comfortaa,sans-serif;letter-spacing:-.02em;margin:0}
+.hero p{font-size:18px;color:#5b605d;max-width:34em;margin:18px 0 0}
+.mark{aspect-ratio:1;background:#fff;border-radius:28px;display:flex;align-items:center;justify-content:center;font:300 clamp(80px,12vw,150px)/1 Comfortaa;color:#808782;letter-spacing:-.05em;padding-bottom:6%}
+h2{font:300 clamp(30px,4vw,42px)/1.1 Comfortaa,sans-serif;margin:0 0 8px;color:var(--ink)}
+.lead{color:var(--soft);margin:0 0 28px;max-width:42em}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.grid4{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.tile{border-radius:14px;padding:28px;display:flex;align-items:center;justify-content:center;min-height:220px}
+.tile img{max-height:80px;width:auto}
+.cap{font-size:14px;color:var(--soft);margin-top:8px}
+.sw{border-radius:14px;min-height:190px;display:flex;flex-direction:column;justify-content:flex-end;padding:18px}
+.sw b{font-weight:500;font-size:18px}.sw span{font-size:14px;opacity:.85}
+.type{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.card{border:1px solid var(--line);border-radius:14px;padding:26px}
+.big{font-size:58px;line-height:1.05;margin:6px 0 10px}
+.rules{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.rules ul{margin:0;padding-left:20px}.rules li{margin:6px 0}
+.ok{border-top:4px solid #808782}.no{border-top:4px solid #3F1521}
+.mist{background:var(--mist)}
+.voice{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.quote{font:300 22px/1.35 Comfortaa,sans-serif;color:var(--ink)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%}td,th{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);font-size:15px}th{font-weight:500}
+.foot{color:var(--soft);font-size:14px}
+@media(max-width:760px){.hero .in,.grid2,.type,.rules,.voice{grid-template-columns:minmax(0,1fr)}.mark{max-width:220px}}
+</style>
+
+<section class="band hero"><div class="in">
+<div><h1>oréanne</h1><p>Manual de identidad visual. Cómo se ve, cómo suena y cómo se usa la marca en la web, las redes, los correos y el packaging.</p></div>
+<div class="mark">oé</div>
+</div></section>
+
+<section class="band"><div class="in">
+<h2>Esencia</h2>
+<p class="lead">Oréanne nace de «or», oro en francés. Moda femenina, elegante y cómoda, para las mañanas lentas, los domingos en casa y las noches que te pertenecen.</p>
+<div class="voice">
+<div class="card"><div class="cap">Lema</div><div class="quote">Viste tu calma.</div></div>
+<div class="card"><div class="cap">Personalidad</div><div class="quote">Serena, cálida, cuidada.</div></div>
+<div class="card"><div class="cap">Para quién</div><div class="quote">Mujeres que quieren verse bien sin esfuerzo.</div></div>
+</div>
+</div></section>
+
+<section class="band mist"><div class="in">
+<h2>Logotipo</h2>
+<p class="lead">Escrito en minúsculas con Comfortaa Light. Siempre en una línea, sin deformar ni cambiar la letra.</p>
+<div class="grid2">
+<div><div class="tile" style="background:#fff"><img src="oreanne-logo-vino.png" alt="Logo Oréanne en vino"></div><div class="cap">Principal · vino sobre claro (web, correos)</div></div>
+<div><div class="tile" style="background:#3F1521"><img src="oreanne-logo-blanco.png" alt="Logo Oréanne en blanco"></div><div class="cap">Invertido · blanco sobre vino o fotos oscuras</div></div>
+<div><div class="tile" style="background:#4A4A48"><img src="oreanne-logo-gris.png" alt="Logo con lema sobre gris" style="max-height:120px"></div><div class="cap">Con lema · presentaciones y portadas</div></div>
+<div><div class="tile" style="background:#fff"><img src="oreanne-logo-lema-vino.png" alt="Logo con lema en vino"></div><div class="cap">Con lema en vino · etiquetas y packaging</div></div>
+</div>
+</div></section>
+
+<section class="band"><div class="in">
+<h2>Isotipo</h2>
+<p class="lead">Las iniciales «oé» con la misma letra del logo. Se usa donde el nombre no cabe: perfil de redes, favicon, etiquetas, sellos.</p>
+<div class="grid4">
+<div><div class="tile" style="background:#E7E9E6"><img src="oreanne-isotipo-granito.png" alt="Isotipo granito" style="max-height:150px"></div><div class="cap">Principal · granito sobre niebla</div></div>
+<div><div class="tile" style="background:#808782"><img src="oreanne-isotipo-blanco.png" alt="Isotipo blanco" style="max-height:150px"></div><div class="cap">Blanco sobre granito o fotos</div></div>
+<div><div class="tile" style="background:#fff;border:1px solid var(--line)"><img src="oreanne-favicon.png" alt="Favicon" style="max-height:120px;border-radius:12px"></div><div class="cap">Favicon y foto de perfil</div></div>
+</div>
+</div></section>
+
+<section class="band mist"><div class="in">
+<h2>Colores</h2>
+<p class="lead">Vino lidera, granito acompaña, niebla y crema dan aire. Usar siempre estos códigos exactos.</p>
+<div class="grid4">
+<div class="sw" style="background:#3F1521;color:#F7F5F2"><b>Vino</b><span>#3F1521 · logo, botones, títulos</span></div>
+<div class="sw" style="background:#808782;color:#fff"><b>Granito</b><span>#808782 · isotipo, avisos, detalles</span></div>
+<div class="sw" style="background:#E7E9E6;color:#3F1521;border:1px solid #d6d8d4"><b>Niebla</b><span>#E7E9E6 · fondos suaves, perfil</span></div>
+<div class="sw" style="background:#F7F5F2;color:#3F1521;border:1px solid #e6e2dc"><b>Crema</b><span>#F7F5F2 · fondos de sección</span></div>
+<div class="sw" style="background:#fff;color:#3F1521;border:1px solid #e6e2dc"><b>Blanco</b><span>#FFFFFF · fondo principal</span></div>
+</div>
+</div></section>
+
+<section class="band"><div class="in">
+<h2>Tipografía</h2>
+<p class="lead">Dos letras gratuitas de Google Fonts.</p>
+<div class="type">
+<div class="card"><div class="cap">Marca y títulos</div><div class="big" style="font-family:Comfortaa;font-weight:300">Comfortaa</div><div>Light 300 · logo, isotipo y titulares cortos.</div></div>
+<div class="card"><div class="cap">Textos</div><div class="big" style="font-family:Jost;font-weight:300">Jost</div><div>Light 300 y Regular 400 para textos, Medium 500 para botones y etiquetas.</div></div>
+</div>
+</div></section>
+
+<section class="band mist"><div class="in">
+<h2>Uso correcto</h2>
+<div class="rules">
+<div class="card ok" style="background:var(--bg)"><b>Sí</b><ul><li>Dejar aire alrededor del logo: como mínimo la altura de la «o».</li><li>Vino sobre fondos claros y blanco sobre vino, granito o fotos oscuras.</li><li>Ancho mínimo del logo: 100 px en pantalla y 25 mm impreso.</li><li>Fotos con luz natural, tonos cálidos y suaves.</li></ul></div>
+<div class="card no" style="background:var(--bg)"><b>No</b><ul><li>Estirar, inclinar ni cambiar la letra del logo.</li><li>Poner el logo sobre fondos recargados o de poco contraste.</li><li>Usar colores fuera de la paleta.</li><li>Sombras, degradados o contornos en el logo.</li></ul></div>
+</div>
+</div></section>
+
+<section class="band"><div class="in">
+<h2>Voz y tono</h2>
+<p class="lead">Cercana y tranquila, de tú a tú. Frases cortas. Sin prisas, sin urgencias falsas, sin promesas que no podamos cumplir.</p>
+<div class="scroll"><table>
+<tr><th>Decimos</th><th>No decimos</th></tr>
+<tr><td>Descubre la nueva colección</td><td>¡¡ÚLTIMAS UNIDADES!! ¡Corre!</td></tr>
+<tr><td>Lo dejaste aquí</td><td>¡No pierdas tu carrito o desaparecerá!</td></tr>
+<tr><td>Responde a este correo y te ayudamos</td><td>Contacta con nuestro departamento de atención</td></tr>
+</table></div>
+</div></section>
+
+<section class="band mist"><div class="in foot">Oréanne · oreanne.com · hola@oreanne.com · Manual v1, diciembre 2026</div></section>
