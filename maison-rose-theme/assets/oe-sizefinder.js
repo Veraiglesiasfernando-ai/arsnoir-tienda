@@ -44,3 +44,18 @@
   }
   document.addEventListener('click',function(e){var b=e.target.closest('[data-oe-sizefinder]');if(b){e.preventDefault();open(b)}});
 })();
+/* Valor elegido junto a la etiqueta (TALLA | M) y precio en el botón */
+(function(){
+  function sync(){
+    document.querySelectorAll('.product-form__input--pill').forEach(function(fs){
+      var lg=fs.querySelector('legend');if(!lg)return;var ch=fs.querySelector('input:checked');
+      var s=lg.querySelector('.oe-sel');if(!s){s=document.createElement('span');s.className='oe-sel';lg.appendChild(s)}
+      s.textContent=ch?ch.value:'';
+    });
+    var b=document.querySelector('.product-form__submit');var pr=document.querySelector('.product__info-container .price-item--last, .product__info-container .price-item--regular');
+    if(b&&pr&&!b.disabled){var sp=b.querySelector('span');if(sp){var base=sp.dataset.oeBase||sp.textContent.split('·')[0].trim();sp.dataset.oeBase=base;sp.textContent=base+'  ·  '+pr.textContent.trim()}}
+  }
+  document.addEventListener('change',function(){setTimeout(sync,350)});
+  if(document.readyState!=='loading')sync();else document.addEventListener('DOMContentLoaded',sync);
+  setTimeout(sync,800);
+})();

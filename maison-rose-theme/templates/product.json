@@ -90,7 +90,7 @@
         "crumbs": {
           "type": "custom_liquid",
           "settings": {
-            "custom_liquid": "<nav class=\"oe-crumbs\"><a href=\"/\">Inicio</a> / {% if collection %}<a href=\"{{ collection.url }}\">{{ collection.title }}</a> / {% endif %}{{ product.title }}</nav><p class=\"oe-vendor\">ORÉANNE</p>"
+            "custom_liquid": "<p class=\"oe-sub\">{% if product.collections.size > 0 %}{% for c in product.collections %}{% unless c.handle == 'frontpage' or c.handle == 'novedades' %}{{ c.title }}{% break %}{% endunless %}{% endfor %}{% else %}Oréanne{% endif %}</p>{% if product.tags contains 'nuevo' or product.collections contains collections['novedades'] %}<span class=\"oe-new\">NUEVO</span>{% endif %}"
           }
         },
         "payments": {
@@ -144,7 +144,7 @@
         "mobile_thumbnails": "hide",
         "hide_variants": true,
         "enable_video_looping": false,
-        "padding_top": 24,
+        "padding_top": 0,
         "padding_bottom": 24
       }
     },
