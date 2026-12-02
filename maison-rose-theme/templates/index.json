@@ -225,19 +225,19 @@
         "c1": {
           "type": "featured_collection",
           "settings": {
-            "collection": ""
+            "collection": "vestidos"
           }
         },
         "c2": {
           "type": "featured_collection",
           "settings": {
-            "collection": ""
+            "collection": "punto"
           }
         },
         "c3": {
           "type": "featured_collection",
           "settings": {
-            "collection": ""
+            "collection": "pantalones-y-faldas"
           }
         }
       },

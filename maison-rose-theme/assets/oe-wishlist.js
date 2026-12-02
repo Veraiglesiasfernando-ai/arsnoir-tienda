@@ -1,0 +1,38 @@
+(function(){
+  var KEY='oe_fav';
+  function get(){try{return JSON.parse(localStorage.getItem(KEY))||[]}catch(e){return[]}}
+  function set(a){try{localStorage.setItem(KEY,JSON.stringify(a))}catch(e){}update()}
+  function has(h){return get().indexOf(h)>-1}
+  function toggle(h){var a=get(),i=a.indexOf(h);if(i>-1)a.splice(i,1);else a.unshift(h);set(a)}
+  var heart='<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2z" fill="currentColor" stroke="currentColor" stroke-width="1.4"/></svg>';
+  function btn(h){var b=document.createElement('button');b.type='button';b.className='oe-fav';b.dataset.handle=h;b.innerHTML=heart;
+    b.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();toggle(h)});return b}
+  function update(){
+    var a=get();
+    document.querySelectorAll('.oe-fav').forEach(function(b){var on=a.indexOf(b.dataset.handle)>-1;b.classList.toggle('is-on',on);b.setAttribute('aria-pressed',on);b.setAttribute('aria-label',on?'Quitar de favoritos':'Guardar en favoritos')});
+    document.querySelectorAll('.oe-fav-count').forEach(function(c){c.textContent=a.length;c.hidden=!a.length});
+  }
+  function handleFromUrl(u){var m=(u||'').match(/\/products\/([^\/?#]+)/);return m?m[1]:null}
+  function init(){
+    // Producto: corazón en la esquina de la foto grande
+    var h=handleFromUrl(location.pathname);
+    if(h){var v=document.querySelector('media-gallery slider-component.slider-mobile-gutter:not(.thumbnail-slider)');if(v&&!v.querySelector('.oe-fav')){v.style.position='relative';v.appendChild(btn(h))}}
+    // Tarjetas de producto
+    document.querySelectorAll('.card-wrapper').forEach(function(c){if(c.querySelector('.oe-fav'))return;var a=c.querySelector('a[href*="/products/"]');var hh=a&&handleFromUrl(a.getAttribute('href'));var m=c.querySelector('.card__inner')||c;if(hh){m.style.position='relative';m.appendChild(btn(hh))}});
+    // Cabecera: enlace a favoritos
+    var icons=document.querySelector('.header__icons');
+    if(icons&&!icons.querySelector('.oe-fav-link')){var l=document.createElement('a');l.href='/pages/favoritos';l.className='header__icon link focus-inset oe-fav-link';l.setAttribute('aria-label','Favoritos');l.innerHTML='<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2z" fill="none" stroke="currentColor" stroke-width="1.4"/></svg><span class="oe-fav-count" hidden></span>';var cart=icons.querySelector('#cart-icon-bubble');icons.insertBefore(l,cart||null)}
+    // Página de favoritos
+    var list=document.getElementById('oe-fav-list');
+    if(list){var a2=get();if(!a2.length){list.innerHTML='<p class="oe-fav-empty">Aún no has guardado nada. Pulsa el corazón de cualquier prenda para guardarla aquí.</p>'}else{
+      Promise.all(a2.map(function(x){return fetch('/products/'+x+'.js').then(function(r){return r.ok?r.json():null}).catch(function(){return null})})).then(function(ps){
+        list.innerHTML='';ps.forEach(function(p){if(!p)return;var el=document.createElement('a');el.className='oe-fav-item';el.href='/products/'+p.handle;
+          var img=document.createElement('div');img.className='oe-fav-img';if(p.featured_image){var i=document.createElement('img');i.src=p.featured_image+(p.featured_image.indexOf('?')>-1?'&':'?')+'width=600';i.alt='';i.loading='lazy';img.appendChild(i)}
+          var t=document.createElement('p');t.className='oe-fav-t';t.textContent=p.title;
+          var pr=document.createElement('p');pr.className='oe-fav-p';pr.textContent=(p.price/100).toLocaleString('es-ES',{style:'currency',currency:'EUR'});
+          el.appendChild(img);el.appendChild(t);el.appendChild(pr);var b=btn(p.handle);img.appendChild(b);list.appendChild(el)});update()})}}
+    update();
+  }
+  if(document.readyState!=='loading')init();else document.addEventListener('DOMContentLoaded',init);
+  document.addEventListener('shopify:section:load',init);
+})();

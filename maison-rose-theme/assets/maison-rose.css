@@ -81,3 +81,26 @@ media-gallery .thumbnail img{object-fit:cover!important}
 .icon-with-text{margin-top:2.4rem!important;padding-top:2rem;border-top:1px solid #ececea}
 .icon-with-text__item .h4{font-size:1.15rem!important;letter-spacing:.1em;font-weight:400;color:#808782}
 .product__info-container .share-button{opacity:.6}
+/* Favoritos */
+.oe-fav{position:absolute;top:1.2rem;right:1.2rem;z-index:4;width:40px;height:40px;border:0;border-radius:50%!important;background:rgba(255,255,255,.92);color:transparent;display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+.oe-fav svg path{stroke:#3F1521}
+.oe-fav.is-on{color:#3F1521}
+.oe-fav:hover{background:#fff}
+.oe-fav-link{position:relative}
+.oe-fav-count{position:absolute;top:.6rem;right:.2rem;min-width:1.7rem;height:1.7rem;border-radius:50%;background:#3F1521;color:#fff;font-size:1rem;display:flex;align-items:center;justify-content:center}
+.oe-fav-count[hidden]{display:none}
+.oe-fav-page{padding:4rem 0 6rem}
+.oe-fav-page h1{font-weight:300;letter-spacing:.14em;text-transform:uppercase;font-size:2.6rem;text-align:center;margin-bottom:3rem}
+#oe-fav-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:2.4rem}
+.oe-fav-item{text-decoration:none;color:#2a1a1f}
+.oe-fav-img{position:relative;aspect-ratio:3/4;background:#F7F5F2;overflow:hidden}
+.oe-fav-img img{width:100%;height:100%;object-fit:cover}
+.oe-fav-t{margin:1rem 0 .2rem;font-size:1.3rem;letter-spacing:.1em;text-transform:uppercase}
+.oe-fav-p{margin:0;color:#3F1521;font-size:1.4rem}
+.oe-fav-empty{text-align:center;color:#808782;grid-column:1/-1}
+/* Detalles de la prenda */
+.oe-det{padding:5rem 0 3rem}
+.oe-det h2{font-weight:300;letter-spacing:.14em;text-transform:uppercase;font-size:2rem;margin:0 0 2.4rem}
+.oe-det__grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:2.4rem;border-top:1px solid #ececea;padding-top:2.4rem}
+.oe-det__grid h3{font-size:1.15rem;letter-spacing:.2em;text-transform:uppercase;color:#808782;font-weight:400;margin:0 0 .8rem}
+.oe-det__grid p{margin:0;font-size:1.45rem;line-height:1.7;color:#2a1a1f}

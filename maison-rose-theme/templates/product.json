@@ -281,10 +281,20 @@
         "padding_top": 48,
         "padding_bottom": 56
       }
+    },
+    "details": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "<div class=\"page-width oe-det\"><h2>Detalles de la prenda</h2><div class=\"oe-det__grid\"><div><h3>Composición</h3><p>{{ product.metafields.custom.composicion | default: \"Próximamente\" }}</p></div><div><h3>Corte y talla</h3><p>{{ product.metafields.custom.corte | default: \"Próximamente\" }}</p></div><div><h3>La modelo lleva</h3><p>{{ product.metafields.custom.modelo | default: \"Próximamente\" }}</p></div><div><h3>Cuidados</h3><p>{{ product.metafields.custom.cuidados | default: \"Próximamente\" }}</p></div></div></div>",
+        "color_scheme": "scheme-1",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
     }
   },
   "order": [
     "main",
+    "details",
     "reviews",
     "features",
     "faq",
