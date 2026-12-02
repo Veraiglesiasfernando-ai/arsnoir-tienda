@@ -346,28 +346,31 @@
       }
     },
     "editorial": {
-      "type": "image-with-text",
+      "type": "image-banner",
       "blocks": {
         "h": {
           "type": "heading",
           "settings": {
             "heading": "La colección de otoño",
-            "heading_size": "h0"
+            "heading_size": "h1"
           }
         },
         "t": {
           "type": "text",
           "settings": {
-            "text": "<p>Punto suave, tonos tierra y París de fondo.</p>",
-            "text_style": "body"
+            "text": "Punto suave, tonos tierra y París de fondo.",
+            "text_style": "subtitle"
           }
         },
         "b": {
-          "type": "button",
+          "type": "buttons",
           "settings": {
-            "button_label": "Ver Novedades",
-            "button_link": "shopify://collections/novedades",
-            "button_style_secondary": false
+            "button_label_1": "Ver Novedades",
+            "button_link_1": "shopify://collections/novedades",
+            "button_style_secondary_1": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
           }
         }
       },
@@ -378,18 +381,16 @@
       ],
       "settings": {
         "image": "shopify://shop_images/oreanne-coche-punto.jpg",
-        "height": "adapt",
-        "desktop_image_width": "large",
-        "layout": "image_first",
-        "desktop_content_position": "middle",
-        "desktop_content_alignment": "left",
-        "content_layout": "no-overlap",
-        "section_color_scheme": "scheme-2",
-        "color_scheme": "scheme-2",
+        "image_overlay_opacity": 20,
+        "image_height": "large",
+        "desktop_content_position": "bottom-center",
+        "show_text_box": false,
         "image_behavior": "none",
-        "mobile_content_alignment": "left",
-        "padding_top": 0,
-        "padding_bottom": 0
+        "desktop_content_alignment": "center",
+        "color_scheme": "scheme-3",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": false,
+        "show_text_below": false
       }
     },
     "lookbook": {

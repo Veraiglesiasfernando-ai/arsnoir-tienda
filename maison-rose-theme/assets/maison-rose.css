@@ -196,5 +196,5 @@
 @media (prefers-reduced-motion:reduce){.oe-mq__t{animation:none}}
 .collage-card,.collage__item .media{border-radius:0!important}
 /* Banner del coche: que se vea la cara */
-[id$="__editorial"] .banner__media img{object-position:center 22%!important}
+[id$="__editorial"] .banner__media img{object-position:center 12%!important}
 @media(min-width:750px){[id$="__editorial"] .banner{min-height:78rem}}
