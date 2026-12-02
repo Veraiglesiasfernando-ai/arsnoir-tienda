@@ -36,3 +36,18 @@
   if(document.readyState!=='loading')init();else document.addEventListener('DOMContentLoaded',init);
   document.addEventListener('shopify:section:load',init);
 })();
+/* Menú lateral estilo editorial */
+(function(){
+  function build(){
+    var nav=document.querySelector('#menu-drawer .menu-drawer__navigation');
+    if(!nav||nav.querySelector('.oe-md'))return;
+    var d=document.createElement('div');d.className='oe-md';
+    d.innerHTML='<a class="oe-md__promo" href="/collections/novedades"><span><b>Un regalo para ti</b><small>10 % en tu primer pedido al unirte a Oréanne</small></span><i>→</i></a>'+
+      '<div class="oe-md__cards">'+
+      '<a class="oe-md__card" href="/collections/novedades" style="background-image:url(https://cdn.shopify.com/s/files/1/1110/1539/5662/files/chaqueta-1-frente.jpg?v=1796242209&width=600)"><span>Novedades</span></a>'+
+      '<a class="oe-md__card" href="/collections/punto" style="background-image:url(https://cdn.shopify.com/s/files/1/1110/1539/5662/files/oreanne-hero-2.jpg?v=1796236319&width=600)"><span>La colección de punto</span></a>'+
+      '</div><div class="oe-md__foot"><a href="/pages/preguntas-frecuentes">Ayuda</a><a href="/account">Iniciar sesión</a></div>';
+    nav.appendChild(d);
+  }
+  if(document.readyState!=='loading')build();else document.addEventListener('DOMContentLoaded',build);
+})();

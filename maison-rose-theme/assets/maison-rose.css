@@ -151,3 +151,19 @@
 /* Desplegables como la referencia */
 .product__accordion .accordion__title{font-weight:500!important;letter-spacing:.04em!important;color:#2a1a1f!important;font-size:1.45rem!important}
 .product__accordion .svg-wrapper,.product__accordion .icon-accordion{opacity:1!important}
+/* Menú lateral estilo editorial */
+.menu-drawer{width:min(46rem,100vw)!important;background:#fff!important}
+.menu-drawer__menu-item{font-size:2.6rem!important;font-weight:500!important;letter-spacing:-.01em;color:#2a1a1f!important;padding:2.2rem 3.2rem!important;border-bottom:1px solid #ececea;display:flex!important;justify-content:space-between;align-items:center}
+.menu-drawer__menu-item:after{content:"›";font-size:2.6rem;color:#2a1a1f;font-weight:300}
+.menu-drawer__menu-item--active{background:transparent!important}
+.menu-drawer__menu{padding:0 1.6rem!important}
+.oe-md{padding:2rem 1.6rem 3rem}
+.oe-md__promo{display:flex;align-items:center;justify-content:space-between;gap:1.6rem;background:#3F1521;color:#fff;padding:2.2rem 2.4rem;text-decoration:none;margin-bottom:1.6rem}
+.oe-md__promo b{display:block;font-size:2rem;font-weight:500;margin-bottom:.4rem}.oe-md__promo small{font-size:1.4rem;opacity:.9;line-height:1.4}
+.oe-md__promo i{font-style:normal;font-size:2.4rem}
+.oe-md__cards{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}
+.oe-md__card{position:relative;aspect-ratio:1/1;background-size:cover;background-position:center 25%;text-decoration:none;display:flex;align-items:flex-end}
+.oe-md__card:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(20,8,12,.55))}
+.oe-md__card span{position:relative;color:#fff;font-size:1.9rem;font-weight:500;line-height:1.15;padding:1.4rem}
+.oe-md__foot{display:flex;justify-content:space-between;margin-top:2.4rem;padding:0 .4rem}
+.oe-md__foot a{color:#5b5557;font-size:1.5rem;text-decoration:none}
