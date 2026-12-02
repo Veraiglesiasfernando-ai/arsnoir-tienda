@@ -169,3 +169,9 @@
 .oe-md__foot a{color:#5b5557;font-size:1.5rem;text-decoration:none}
 .oe-wel{display:inline-flex;align-items:center;gap:1.2rem;background:#808782;color:#fff;padding:1.1rem 1.8rem;margin:1.2rem 0 .4rem!important;font-size:1.45rem}
 .oe-wel b{font-weight:500}.oe-wel span{border-left:1px solid rgba(255,255,255,.45);padding-left:1.2rem;opacity:.92}
+/* Cabecera más baja y texto del hero con más contraste */
+.header{padding-top:.2rem!important;padding-bottom:.2rem!important}
+@media screen and (min-width:990px){.header{padding-top:.4rem!important;padding-bottom:.4rem!important}}
+.banner__content .banner__heading,.banner__content .banner__text{text-shadow:0 2px 18px rgba(0,0,0,.35)}
+.banner__content .banner__text{font-weight:500}
+.banner__media:after{background:linear-gradient(180deg,rgba(0,0,0,0) 45%,rgba(0,0,0,.35) 100%)!important;opacity:1!important}
