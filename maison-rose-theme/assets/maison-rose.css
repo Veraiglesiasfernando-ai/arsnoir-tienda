@@ -57,3 +57,4 @@ media-gallery>slider-component.slider-mobile-gutter:not(.thumbnail-slider){posit
 media-gallery .thumbnail-list__item:before{padding-bottom:133.33%!important}
 media-gallery .thumbnail img{object-fit:cover!important}
 @media screen and (min-width:990px){.product.grid{column-gap:0!important;gap:0!important}.product.grid>.product__info-wrapper{padding-left:6rem!important;padding-right:2rem!important}.product.grid>.product__info-wrapper .product-form__submit{width:100%}}
+.oe-pay{margin-top:1.4rem!important;text-align:center}.oe-pay__t{font-size:1.2rem;letter-spacing:.08em;color:#808782;margin:0 0 .8rem}.oe-pay__list{display:flex;flex-wrap:wrap;justify-content:center;gap:.6rem;padding:0;margin:0;list-style:none}.oe-pay__list svg{width:38px;height:24px}

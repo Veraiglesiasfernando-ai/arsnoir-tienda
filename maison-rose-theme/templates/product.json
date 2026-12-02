@@ -92,6 +92,12 @@
           "settings": {
             "custom_liquid": "<nav class=\"oe-crumbs\"><a href=\"/\">Inicio</a> / {% if collection %}<a href=\"{{ collection.url }}\">{{ collection.title }}</a> / {% endif %}{{ product.title }}</nav><p class=\"oe-vendor\">ORÉANNE</p>{{ 'oe-gallery.js' | asset_url | script_tag }}"
           }
+        },
+        "payments": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<div class=\"oe-pay\"><p class=\"oe-pay__t\">Pago 100 % seguro</p><ul class=\"oe-pay__list\" role=\"list\">{%- for type in shop.enabled_payment_types -%}<li>{{ type | payment_type_svg_tag: class: 'icon icon--full-color' }}</li>{%- endfor -%}</ul></div>"
+          }
         }
       },
       "block_order": [
@@ -100,6 +106,7 @@
         "price",
         "variant_picker",
         "buy_buttons",
+        "payments",
         "notes",
         "description",
         "details",
