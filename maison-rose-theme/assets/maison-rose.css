@@ -126,5 +126,5 @@
 .product-form__input--pill input[type=radio]:checked+label{background:#fff!important;color:#2a1a1f!important;border:2px solid #2a1a1f!important}
 .product-form__submit{background:#1f1417!important}
 /* Color en círculos */
-.oe-swatches input[type=radio]+label{flex:0 0 auto!important;min-width:0!important;width:5.2rem!important;height:5.2rem!important;padding:0!important;border-radius:50%!important;background:var(--sw)!important;border:1px solid #e2e0dc!important;font-size:0!important;color:transparent!important;margin:0 1.2rem 1rem 0!important;box-shadow:inset 0 0 0 3px #fff}
+.oe-swatches input[type=radio]+label{flex:0 0 auto!important;min-width:0!important;width:3.6rem!important;height:3.6rem!important;padding:0!important;border-radius:50%!important;background:var(--sw)!important;border:1px solid #e2e0dc!important;font-size:0!important;color:transparent!important;margin:0 1.2rem 1rem 0!important;box-shadow:inset 0 0 0 2px #fff}
 .oe-swatches input[type=radio]:checked+label{border:2px solid #2a1a1f!important;background:var(--sw)!important}
