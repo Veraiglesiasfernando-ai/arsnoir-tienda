@@ -37,7 +37,7 @@
       "settings": {
         "image": "shopify://shop_images/oreanne-hero-1.jpg",
         "image_2": "shopify://shop_images/oreanne-hero-banco.jpg",
-        "image_overlay_opacity": 25,
+        "image_overlay_opacity": 20,
         "image_height": "large",
         "desktop_content_position": "bottom-left",
         "show_text_box": false,
