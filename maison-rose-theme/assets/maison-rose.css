@@ -11,52 +11,7 @@
 .header-wrapper{background:rgba(255,255,255,.92)!important;backdrop-filter:blur(6px);border-bottom:1px solid rgba(63,21,33,.06)!important;box-shadow:none!important}
 @media screen and (min-width:990px){.header{padding-top:.8rem!important;padding-bottom:.8rem!important}}
 /* Ficha de producto más compacta */
-.product__title h1{font-size:clamp(2.6rem,2.4vw,3.4rem);line-height:1.15}
-/* Ficha estilo ARSNOIR: miniaturas en columna a la izquierda */
-@media screen and (min-width:990px){
-media-gallery{display:grid!important;grid-template-columns:96px minmax(0,1fr);gap:18px;align-items:start}
-media-gallery>slider-component.slider-mobile-gutter:not(.thumbnail-slider){grid-column:2;grid-row:1}
-media-gallery>.thumbnail-slider{grid-column:1;grid-row:1;margin:0!important;display:block!important}
-media-gallery .thumbnail-list{display:flex!important;flex-direction:column;gap:14px;overflow:visible!important;padding:0!important}
-media-gallery .thumbnail-list__item{width:100%!important;max-width:none!important}
-media-gallery .thumbnail-slider .slider-button{display:none!important}
-.product__info-wrapper{padding-left:4rem!important}
-}
-.product__title h1{font-weight:400;letter-spacing:.02em;text-transform:none}
-.oe-crumbs{font-size:1.3rem;color:#808782;margin-bottom:.8rem}.oe-crumbs a{color:inherit;text-decoration:none}.oe-vendor{font-size:1.2rem;letter-spacing:.3em;color:#808782;margin:0}
-/* Ficha en una sola pantalla */
-@media screen and (min-width:990px){
-.product__media-wrapper .product__media-item .product-media-container{max-height:calc(100vh - 19rem);background:#F7F5F2}
-.product__media-wrapper .product-media-container .media{padding-top:0!important;height:calc(100vh - 19rem)}
-.product__media-wrapper .product-media-container .media img{object-fit:contain!important;position:static;width:100%;height:100%}
-media-gallery{grid-template-columns:84px minmax(0,1fr)!important}
-media-gallery .thumbnail-list{max-height:calc(100vh - 19rem);overflow-y:auto!important}
-.product__title h1{font-size:3rem!important}
-.product__info-container>*+*{margin-top:1.2rem!important}
-}
-media-gallery .thumbnail,.product__media-wrapper .media{border-radius:0!important}
 *{--media-radius:0px}.media,.thumbnail,.card__media,.product-media-container,.global-media-settings{border-radius:0!important}
-/* Galería: imagen pegada a miniaturas y flechas para pasar */
-@media screen and (min-width:990px){
-media-gallery{grid-template-columns:84px auto!important;justify-content:start;gap:14px!important}
-media-gallery>slider-component.slider-mobile-gutter:not(.thumbnail-slider){position:relative;width:calc((100vh - 19rem)*.75);max-width:100%}
-.product__media-wrapper .product-media-container{background:transparent!important}
-.product__media-wrapper slider-component .slider-buttons{display:flex!important;position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);justify-content:space-between;pointer-events:none;padding:0 1.2rem;z-index:3;border:0}
-.product__media-wrapper .slider-buttons .slider-counter{display:none!important}
-.product__media-wrapper .slider-buttons .slider-button{pointer-events:auto;width:44px;height:44px;border-radius:50%!important;background:#fff;box-shadow:0 2px 10px rgba(0,0,0,.08);color:#3F1521}
-.product__media-wrapper .slider-buttons .slider-button:disabled{opacity:.35}
-}
-/* Flechas propias de la galería */
-@media screen and (min-width:990px){.product__media-wrapper slider-component .slider-buttons{display:none!important}.oe-arrows{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);display:flex;justify-content:space-between;padding:0 1.2rem;pointer-events:none;z-index:3}.oe-arrow{pointer-events:auto;width:44px;height:44px;border:0;border-radius:50%;background:#fff;box-shadow:0 2px 10px rgba(0,0,0,.1);color:#3F1521;font-size:26px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;padding-bottom:3px}.oe-arrow:hover{background:#F7F5F2}}
-@media screen and (max-width:989px){.oe-arrows{display:none}}
-/* Ficha más compacta: imagen e info juntas, miniaturas verticales */
-@media screen and (min-width:990px){
-.product.grid{display:grid!important;grid-template-columns:auto minmax(380px,500px);column-gap:5rem;justify-content:center}
-.product.grid>.product__media-wrapper,.product.grid>.product__info-wrapper{width:auto!important;max-width:none!important;padding-left:0!important}
-}
-media-gallery .thumbnail-list__item:before{padding-bottom:133.33%!important}
-media-gallery .thumbnail img{object-fit:cover!important}
-@media screen and (min-width:990px){.product.grid{column-gap:0!important;gap:0!important}.product.grid>.product__info-wrapper{padding-left:6rem!important;padding-right:2rem!important}.product.grid>.product__info-wrapper .product-form__submit{width:100%}}
 .oe-pay{margin-top:1.4rem!important;text-align:center}.oe-pay__t{font-size:1.2rem;letter-spacing:.08em;color:#808782;margin:0 0 .8rem}.oe-pay__list{display:flex;flex-wrap:wrap;justify-content:center;gap:.6rem;padding:0;margin:0;list-style:none}.oe-pay__list svg{width:38px;height:24px}
 /* ===== Ficha · acabado elegante ===== */
 .product__info-container .oe-crumbs{font-size:1.15rem;letter-spacing:.06em;color:#9a9e9b}
@@ -108,3 +63,16 @@ media-gallery .thumbnail img{object-fit:cover!important}
 .header__icon .oe-fav-count{position:absolute!important;height:1.7rem!important;width:1.7rem!important;min-width:0!important;top:auto!important;bottom:.8rem!important;left:2.2rem!important;right:auto!important;padding:0!important;border-radius:50%!important;background:#3F1521;color:#fff;font-size:.9rem!important;line-height:1!important;display:flex!important;align-items:center;justify-content:center}
 .header__icon .oe-fav-count[hidden]{display:none!important}
 .oe-fav-link svg{width:2.2rem;height:2.2rem}
+
+/* Ficha estilo galería en 2 columnas (tipo Dore & Rose) */
+@media screen and (min-width:990px){
+.product.grid{display:flex!important}
+.product__media-wrapper{width:62%!important;max-width:62%!important}
+.product__info-wrapper{width:38%!important;max-width:38%!important;padding-left:5rem!important;padding-right:2rem!important}
+.product--columns .product__media-list{display:grid!important;grid-template-columns:1fr 1fr;gap:10px}
+.product--columns .product__media-item{width:100%!important;max-width:none!important;padding:0!important}
+.product--columns .product__media-item .media{padding-top:133.33%!important}
+.product--columns .product__media-item .media img{object-fit:cover!important}
+}
+.product__info-container .product__inventory{font-size:1.3rem;color:#4f7a55;letter-spacing:.04em}
+.product-popup-modal__button{font-size:1.25rem;letter-spacing:.12em;text-transform:uppercase;color:#3F1521;text-decoration:underline;text-underline-offset:.3rem}

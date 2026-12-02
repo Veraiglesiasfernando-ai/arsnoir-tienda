@@ -90,13 +90,28 @@
         "crumbs": {
           "type": "custom_liquid",
           "settings": {
-            "custom_liquid": "<nav class=\"oe-crumbs\"><a href=\"/\">Inicio</a> / {% if collection %}<a href=\"{{ collection.url }}\">{{ collection.title }}</a> / {% endif %}{{ product.title }}</nav><p class=\"oe-vendor\">ORÉANNE</p>{{ 'oe-gallery.js' | asset_url | script_tag }}"
+            "custom_liquid": "<nav class=\"oe-crumbs\"><a href=\"/\">Inicio</a> / {% if collection %}<a href=\"{{ collection.url }}\">{{ collection.title }}</a> / {% endif %}{{ product.title }}</nav><p class=\"oe-vendor\">ORÉANNE</p>"
           }
         },
         "payments": {
           "type": "custom_liquid",
           "settings": {
             "custom_liquid": "<div class=\"oe-pay\"><p class=\"oe-pay__t\">Pago 100 % seguro</p><ul class=\"oe-pay__list\" role=\"list\">{%- for type in shop.enabled_payment_types -%}<li>{{ type | payment_type_svg_tag: class: 'icon icon--full-color' }}</li>{%- endfor -%}</ul></div>"
+          }
+        },
+        "inventory": {
+          "type": "inventory",
+          "settings": {
+            "text_style": "body",
+            "inventory_threshold": 5,
+            "show_inventory_quantity": false
+          }
+        },
+        "sizechart": {
+          "type": "popup",
+          "settings": {
+            "text": "Guía de tallas",
+            "page": "guia-de-tallas"
           }
         }
       },
@@ -105,6 +120,8 @@
         "title",
         "price",
         "variant_picker",
+        "sizechart",
+        "inventory",
         "buy_buttons",
         "payments",
         "notes",
@@ -120,10 +137,10 @@
         "enable_sticky_info": true,
         "color_scheme": "scheme-1",
         "media_position": "left",
-        "gallery_layout": "thumbnail_slider",
+        "gallery_layout": "columns",
         "media_size": "large",
-        "constrain_to_viewport": true,
-        "media_fit": "contain",
+        "constrain_to_viewport": false,
+        "media_fit": "cover",
         "image_zoom": "lightbox",
         "mobile_thumbnails": "hide",
         "hide_variants": true,
