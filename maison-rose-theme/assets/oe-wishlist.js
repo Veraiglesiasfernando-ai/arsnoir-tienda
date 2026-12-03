@@ -129,7 +129,7 @@
   var truck='<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="17.5" r="1.5"/><circle cx="17" cy="17.5" r="1.5"/></svg>';
   function fmt(c){return (c/100).toFixed(2).replace('.',',')+' €'}
   function html(t){var left=GOAL-t,pct=Math.min(100,t/GOAL*100),ok=left<=0;
-    return '<div class="oe-fs'+(ok?' is-ok':'')+'"><p class="oe-fs__t">'+truck+'<span>'+(ok?'¡Tienes <b>envío gratis</b> a España!':'Te faltan <b>'+fmt(left)+'</b> para el <b>envío gratis</b>')+'</span></p><div class="oe-fs__bar"><i style="width:'+pct+'%"></i><em style="left:'+pct+'%">'+truck+'</em></div><p class="oe-fs__s">Envío gratis a España en pedidos desde 55 €</p></div>'}
+    return '<div class="oe-fs'+(ok?' is-ok':'')+'"><p class="oe-fs__t">'+truck+'<span>'+(ok?'¡Tienes <b>envío gratis</b>!':'Te faltan <b>'+fmt(left)+'</b> para el <b>envío gratis</b>')+'</span></p><div class="oe-fs__bar"><i style="width:'+pct+'%"></i><em style="left:'+pct+'%">'+truck+'</em></div><p class="oe-fs__s">Envío gratis en pedidos desde 55 €</p></div>'}
   function render(){fetch('/cart.js',{credentials:'same-origin'}).then(function(r){return r.json()}).then(function(c){
     var spots=[document.querySelector('#CartDrawer .drawer__header'),document.querySelector('.cart__items')||document.querySelector('cart-items')];
     spots.forEach(function(s,i){if(!s)return;var ex=s.parentNode.querySelector(':scope > .oe-fs-wrap');
@@ -153,7 +153,7 @@
     var row=d.querySelector('.oe-cs');
     if(c.item_count===0){if(row)row.remove()}else{
       if(!row){row=document.createElement('div');row.className='oe-cs';hd&&hd.insertAdjacentElement('afterend',row)}
-      row.innerHTML=(left>0?ring(p):'<span class="oe-ok"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#fff" stroke-width="2.4"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>')+'<span>'+(left>0?'Te faltan <b>'+fmt(left)+'</b> para el envío gratis':'¡Ya tienes <b>envío gratis</b> a España!')+'</span>';}
+      row.innerHTML=(left>0?ring(p):'<span class="oe-ok"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#fff" stroke-width="2.4"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>')+'<span>'+(left>0?'Te faltan <b>'+fmt(left)+'</b> para el envío gratis':'¡Ya tienes <b>envío gratis</b>!')+'</span>';}
     var ft=d.querySelector('.drawer__footer');
     if(ft&&!ft.querySelector('.oe-cc')){var cc=document.createElement('details');cc.className='oe-cc';
       cc.innerHTML='<summary>¿Tienes un código?<i></i></summary><form class="oe-cc__f"><input type="text" placeholder="Código de descuento" autocomplete="off" required><button>Aplicar</button></form><p class="oe-cc__m"></p>';
