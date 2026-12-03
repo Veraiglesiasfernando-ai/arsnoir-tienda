@@ -307,3 +307,36 @@
 /* Ocultar secciones de categorías duplicadas en móvil */
 }
 @media screen and (max-width:749px){[id$="__hero"] .banner__content{position:absolute!important;inset:auto 0 0 0;padding:2.4rem 2rem 3.2rem!important}[id$="__hero"] .banner__box{background:transparent!important}[id$="__hero"] .banner__heading{color:#fff!important;font-size:3.4rem!important}[id$="__hero"] .banner__text{color:#fff!important}[id$="__hero"] .banner__media:after{display:block!important}}
+/* ===== Estructura ARSNOIR: hero a pantalla completa ===== */
+.oe-hs{position:relative;height:calc(100svh - 7rem);min-height:52rem;overflow:hidden;background:#2a1a1f}
+.oe-hs__s{position:absolute;inset:0;opacity:0;transition:opacity 1.2s ease}
+.oe-hs__s.is-on{opacity:1}
+.oe-hs__s img{width:100%;height:100%;object-fit:cover;transform:scale(1.04);transition:transform 7s ease}
+.oe-hs__s.is-on img{transform:scale(1)}
+.oe-hs__shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.08) 0%,rgba(0,0,0,0) 35%,rgba(20,8,12,.5) 100%)}
+.oe-hs__c{position:absolute;left:0;right:0;bottom:9rem;text-align:center;color:#fff;padding:0 2rem}
+.oe-hs__k{font-size:1.15rem;letter-spacing:.42em;margin:0 0 1.4rem;opacity:.9}
+.oe-hs__h{font-weight:300!important;font-size:clamp(4.4rem,7vw,9rem)!important;line-height:1!important;letter-spacing:-.02em;margin:0 0 1.2rem;color:#fff}
+.oe-hs__p{font-size:clamp(1.5rem,1.4vw,1.9rem);margin:0 0 3rem;opacity:.95}
+.oe-hs__b{display:flex;gap:1.2rem;justify-content:center;flex-wrap:wrap}
+.oe-hs__cta{min-width:22rem;padding:1.6rem 2.8rem;background:#fff;color:#2a1a1f;text-decoration:none;font-size:1.25rem;letter-spacing:.24em;text-transform:uppercase}
+.oe-hs__cta--alt{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.8)}
+.oe-hs__bars{position:absolute;left:50%;bottom:3.4rem;transform:translateX(-50%);display:flex;gap:.8rem}
+.oe-hs__bars button{width:5.6rem;height:2.4rem;background:none;border:0;padding:0;cursor:pointer;display:flex;align-items:center}
+.oe-hs__bars i{display:block;width:100%;height:2px;background:rgba(255,255,255,.35);position:relative;overflow:hidden}
+.oe-hs__bars i:after{content:"";position:absolute;inset:0;background:#fff;transform:scaleX(0);transform-origin:left}
+.oe-hs__bars .is-done i:after{transform:scaleX(1)}
+.oe-hs__bars .is-on i:after{animation:oeBar 6s linear forwards}
+@keyframes oeBar{to{transform:scaleX(1)}}
+@media(max-width:749px){.oe-hs{height:calc(100svh - 11rem);min-height:46rem}.oe-hs__c{bottom:7rem}.oe-hs__cta{min-width:0;flex:1 1 100%}.oe-hs__b{max-width:32rem;margin:0 auto}}
+/* Newsletter oscura */
+.oe-join{background:#2a1a1f;color:#F7F5F2;padding:8rem 2rem}
+.oe-join__in{max-width:640px;margin:0 auto;text-align:center}
+.oe-join__k{font-size:1.1rem;letter-spacing:.42em;opacity:.7;margin:0 0 1.6rem}
+.oe-join h2{font-weight:300;font-size:clamp(2.8rem,3vw,3.8rem);color:#fff;margin:0 0 1.2rem;letter-spacing:-.01em}
+.oe-join p{opacity:.85;margin:0 0 3rem;font-size:1.5rem}
+.oe-join__f{display:flex;border:1px solid rgba(255,255,255,.5)}
+.oe-join__f input[type=email]{flex:1;min-width:0;background:transparent;border:0;color:#fff;padding:0 1.8rem;height:5.4rem;font-size:1.5rem}
+.oe-join__f input::placeholder{color:rgba(255,255,255,.6)}
+.oe-join__f button{background:#fff;color:#2a1a1f;border:0;padding:0 2.8rem;font-size:1.2rem;letter-spacing:.24em;cursor:pointer}
+.oe-join__ok{margin-top:1.6rem!important}

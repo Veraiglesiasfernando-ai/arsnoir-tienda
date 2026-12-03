@@ -105,3 +105,21 @@
   function place(w){w.querySelectorAll('.oe-pc').forEach(function(c){var i=c.querySelector('.oe-pc__img');if(i)c.style.setProperty('--oe-h',(i.offsetHeight-56)+'px')})}
   if(document.readyState!=='loading')init();else document.addEventListener('DOMContentLoaded',init);
 })();
+/* Hero a pantalla completa con barras de progreso */
+(function(){
+  function init(){
+    document.querySelectorAll('[data-oe-hs]').forEach(function(h){
+      if(h.dataset.ok)return;h.dataset.ok=1;
+      var s=h.querySelectorAll('.oe-hs__s'),b=h.querySelectorAll('.oe-hs__bars button'),i=0,t;
+      var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      function go(n){s[i].classList.remove('is-on');i=(n+s.length)%s.length;s[i].classList.add('is-on');
+        b.forEach(function(x,k){x.classList.toggle('is-done',k<i);x.classList.remove('is-on');});void b[i].offsetWidth;b[i].classList.add('is-on');
+        clearTimeout(t);if(!reduce)t=setTimeout(function(){go(i+1)},6000)}
+      b.forEach(function(x,k){x.addEventListener('click',function(){go(k)})});
+      var sx=0;h.addEventListener('touchstart',function(e){sx=e.touches[0].clientX},{passive:true});
+      h.addEventListener('touchend',function(e){var dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>40)go(i+(dx<0?1:-1))});
+      go(0);
+    });
+  }
+  if(document.readyState!=='loading')init();else document.addEventListener('DOMContentLoaded',init);
+})();
