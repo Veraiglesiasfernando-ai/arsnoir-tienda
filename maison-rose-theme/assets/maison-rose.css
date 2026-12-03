@@ -470,3 +470,6 @@
 .oe-sp__t i{color:#3F1521}
 .oe-join{background:#3F1521!important}
 .oe-join__f button{color:#3F1521}
+[id*="__guarantees"]{background:#3F1521}
+[id*="__guarantees"] .oe-g,[id*="__guarantees"] > div{background:transparent!important}
+[id*="__cats2"] .gradient,[id*="__shop"] .gradient,[id*="__story"] .gradient,[id*="__faqx"] .gradient,[id*="__guarantees"] .gradient,[id*="__trust"] .gradient{background:transparent!important}
