@@ -787,3 +787,26 @@ html{scroll-behavior:smooth}
 #CookieBanner .cookie__policy{margin-top:6px;font-size:12px}}
 #CookieBanner [hidden]{display:none!important}
 .oe-ck{display:inline-block;margin-left:1.6rem;font-size:1.2rem;color:rgba(247,245,242,.7)!important;text-decoration:underline!important;text-underline-offset:3px}
+/* ===== Botones unificados (estilo referencia: rectángulo con esquinas suaves) ===== */
+.button,.shopify-payment-button__button,.oe-hs__cta,.oe-sp__t i,.oe-bn__t i,.oe-sh__btn,.oe-dr__btn,.oe-sto__btn,.cart__checkout-button,.oe-cc__f button,.oe-join__f button,.oe-up__a button,.product-form__submit,#CookieBanner .cookie__actions .button{border-radius:8px!important;letter-spacing:.06em!important;font-weight:500!important;text-transform:uppercase}
+.button:before,.button:after,.shopify-payment-button__button:after{border-radius:8px!important;box-shadow:none!important}
+.product-form__submit,.cart__checkout-button,.button:not(.button--secondary):not(.button--tertiary){background:#1d1416!important;color:#fff!important;border:1px solid #1d1416!important}
+.button--secondary,.oe-sh__btn,.oe-dr__btn,.oe-sto__btn,.oe-up__a button{background:transparent!important;color:#1d1416!important;border:1px solid #1d1416!important}
+.oe-sh__btn:hover,.oe-dr__btn:hover,.oe-sto__btn:hover,.oe-up__a button:hover,.button--secondary:hover{background:#1d1416!important;color:#fff!important}
+.product-form__submit{min-height:5.6rem!important;font-size:1.5rem!important}
+.oe-hs__cta{background:#fff!important;color:#1d1416!important;border:1px solid #fff!important}
+.oe-hs__cta--alt{background:transparent!important;color:#fff!important;border-color:rgba(255,255,255,.85)!important}
+.oe-sp__t i,.oe-bn__t i{background:#fff!important;color:#1d1416!important}
+.oe-join__f{border-radius:8px!important}.oe-join__f button{border-radius:0 8px 8px 0!important;background:#fff!important;color:#1d1416!important}
+.oe-cc__f button{background:#1d1416!important}
+.oe-cc__f input,.oe-up__a select{border-radius:8px}
+/* ===== Cookies adaptadas a Oréanne (Jost, mismos botones) ===== */
+#CookieBanner.cookie{font-family:Jost,sans-serif!important;color:#1d1416}
+#CookieBanner .cookie__title{color:#1d1416;font-weight:600;letter-spacing:-.01em}
+#CookieBanner .cookie__text{color:#4a4446;letter-spacing:0}
+#CookieBanner .cookie__card{border-radius:20px}
+#CookieBanner .cookie__actions .button{font-family:Jost,sans-serif!important;font-size:13.5px!important;min-height:48px!important}
+#CookieBanner .cookie__accept,#CookieBanner .cookie__save{background:#1d1416!important;border-color:#1d1416!important;color:#fff!important}
+#CookieBanner .cookie__reject,#CookieBanner .cookie__config{background:transparent!important;border:1px solid #1d1416!important;color:#1d1416!important}
+#CookieBanner .cookie__pref input{accent-color:#3F1521}
+@media(max-width:749px){#CookieBanner .cookie__actions .button{font-size:12.5px!important;min-height:44px!important}#CookieBanner .cookie__actions .cookie__reject{border:0!important;min-height:0!important;text-transform:none;letter-spacing:0!important;text-decoration:underline}}
