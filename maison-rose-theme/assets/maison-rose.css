@@ -830,3 +830,9 @@ html{scroll-behavior:smooth}
 .oe-wb__go{white-space:nowrap}
 @media(max-width:749px){.oe-wb{gap:1rem!important;padding:1.2rem 1.2rem!important}.oe-wb__tag{font-size:1.4rem!important;padding:.6rem .8rem!important}.oe-wb__tx b{font-size:1.35rem!important}.oe-wb__tx small{font-size:1.1rem!important}.oe-wb__go{font-size:1.25rem!important}
 .product-form__submit{letter-spacing:.03em!important;font-size:1.35rem!important;white-space:nowrap}}
+/* Imágenes estáticas: sin zoom ni movimiento al tocar o pasar el cursor */
+img,.media img{transition:none!important}
+*:hover>img,*:hover img,a:hover img,.card-wrapper:hover img,.oe-dr__it:hover,.oe-dr__it.is-p,.oe-in__it:hover,.oe-pc:hover .oe-pc__img img,.oe-ct__it:hover img,.oe-sp__a:hover img,.oe-bn__a:hover img,.oe-sh__it:hover .oe-sh__img img,.oe-dr__it:hover img{transform:none!important}
+.oe-dr__it,.oe-in__it{transition:none!important;box-shadow:none}
+.card__media img,.card--media .media img{transform:none!important}
+.oe-hs__s img{transform:none!important;transition:none!important}
