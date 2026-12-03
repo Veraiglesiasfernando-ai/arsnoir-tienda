@@ -243,3 +243,40 @@
 @media(max-width:749px){.oe-pc{flex:0 0 62%;min-width:0}.oe-tabs__nav{display:none}}
 .oe-pc__img .oe-fav{top:auto;bottom:1.2rem;right:1.2rem}
 .oe-pc>.oe-pc__add,.oe-pc>form.oe-pc__add{transform:translateY(calc(var(--oe-h,0px) - 56px))!important}
+/* ===== Ajustes móvil ===== */
+@media screen and (max-width:749px){
+.header{padding:.4rem 1.2rem!important}
+.header__heading-logo{max-width:110px!important;height:auto}
+.header__icons .header__icon{width:3.8rem;height:3.8rem}
+.announcement-bar__message{font-size:1rem!important;letter-spacing:.12em;padding:.8rem 1rem!important}
+.banner__heading{font-size:3.4rem!important;line-height:1.1}
+.banner__text{font-size:1.4rem!important}
+.banner__content{padding:2rem 1.6rem!important}
+.banner--large:not(.banner--mobile-bottom) .banner__content{min-height:auto}
+.oe-mq__t{font-size:1rem;gap:2rem}
+.oe-man{padding:5rem 2rem}
+.oe-tabs{padding:4rem 1.6rem 3rem}
+.oe-tabs__head h2{font-size:2.6rem}
+.oe-tabs__bar{gap:2rem;margin-bottom:2rem}
+.oe-tabs__bar button{font-size:1.2rem}
+.oe-pc__n{font-size:1.45rem}
+.oe-g,.oe-st,.oe-det,.oe-rec{padding-left:1.6rem!important;padding-right:1.6rem!important}
+.oe-g{padding-top:5rem;padding-bottom:5rem}
+.oe-g__t,.oe-st h2{font-size:2rem;margin-bottom:3rem}
+/* Ficha */
+.product__info-wrapper{padding:2rem 1.6rem 0!important}
+.product__title h1{font-size:2.6rem!important}
+.product__info-container .price{font-size:2rem!important}
+.oe-wel{font-size:1.25rem;padding:.9rem 1.2rem;gap:.8rem}
+.oe-wel span{padding-left:.8rem}
+.product-form__input--pill input[type=radio]+label{min-width:5.4rem!important;padding:1rem .6rem!important;margin-right:.6rem!important}
+.oe-swatches input[type=radio]+label{width:3.4rem!important;height:3.4rem!important}
+.product-form__submit{min-height:5.4rem!important;font-size:1.3rem!important}
+.oe-pay__list svg{width:32px;height:20px}
+.oe-also__card{flex:0 0 58%}
+.oe-det__grid>div{padding:2rem}
+.oe-fav{width:36px;height:36px;top:1rem;right:1rem}
+/* Menú */
+.menu-drawer__menu-item{font-size:2.2rem!important;padding:1.8rem 2rem!important}
+.oe-md__card span{font-size:1.6rem}
+}
