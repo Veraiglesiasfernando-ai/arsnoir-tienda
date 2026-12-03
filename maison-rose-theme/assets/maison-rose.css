@@ -618,3 +618,16 @@
 .oe-hs__shade{background:linear-gradient(90deg,#2a1a1f 0%,rgba(42,26,31,.85) 30%,rgba(42,26,31,0) 48%)!important}
 .oe-hs__c{max-width:50rem}
 }
+/* Hero ordenador: dos fotos lado a lado, móvil sin cambios */
+@media(min-width:750px){
+.oe-hs{background:#2a1a1f;height:min(calc(100vh - 14rem),90rem);min-height:60rem}
+.oe-hs__s{opacity:1!important;width:50%!important;z-index:0!important;transition:none}
+.oe-hs__s:nth-of-type(1){left:0!important;right:auto!important}
+.oe-hs__s:nth-of-type(2){left:50%!important;right:auto!important}
+.oe-hs__s:nth-of-type(n+3){display:none}
+.oe-hs__s img{object-fit:cover!important;object-position:center 20%!important;transform:none!important}
+.oe-hs__shade{background:linear-gradient(180deg,rgba(20,8,12,0) 45%,rgba(20,8,12,.35) 65%,rgba(20,8,12,.8) 100%)!important}
+.oe-hs__c{left:0!important;right:0!important;top:auto!important;bottom:6rem!important;transform:none!important;text-align:center!important;max-width:none!important;padding:0 2rem!important}
+.oe-hs__b{justify-content:center!important}
+.oe-hs__bars{display:none}
+}
