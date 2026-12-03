@@ -280,3 +280,5 @@
 .menu-drawer__menu-item{font-size:2.2rem!important;padding:1.8rem 2rem!important}
 .oe-md__card span{font-size:1.6rem}
 }
+/* Hero móvil: texto debajo, limpio */
+@media screen and (max-width:749px){[id$="__hero"] .banner__box{background:#fff!important;padding:2.8rem 2rem 3.2rem!important}[id$="__hero"] .banner__heading{color:#3F1521!important;text-shadow:none!important;font-size:3rem!important}[id$="__hero"] .banner__text{color:#5b5557!important;text-shadow:none!important}[id$="__hero"] .banner__media:after{display:none}[id$="__hero"] .banner__buttons .button{background:#3F1521!important;color:#fff!important}}
