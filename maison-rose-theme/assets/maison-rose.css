@@ -754,3 +754,25 @@ html{scroll-behavior:smooth}
 .oe-ct2__page{display:contents}
 .oe-ct2__row{flex:0 0 86%;scroll-snap-align:start}
 @media(min-width:990px){.oe-ct2__row{flex:0 0 78%}}
+/* ===== Aviso de cookies (mismo que ARSNOIR, colores Oréanne) ===== */
+.cookie{position:fixed;left:24px;bottom:24px;z-index:1000;width:min(420px,calc(100vw - 32px));opacity:0;transform:translateY(16px);transition:opacity .4s,transform .4s;font-family:Jost,sans-serif}
+.cookie.is-visible{opacity:1;transform:none}
+.cookie__card{position:relative;padding:22px 22px 18px;border-radius:20px;background:rgba(255,255,255,.88);backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);border:1px solid rgba(63,21,33,.12);box-shadow:0 20px 50px rgba(29,20,22,.18);color:#1d1416}
+.cookie__close{position:absolute;top:10px;right:10px;display:grid;place-items:center;width:32px;height:32px;padding:0;border:0;border-radius:50%;background:rgba(63,21,33,.07);color:#1d1416;cursor:pointer}
+.cookie__close svg{width:16px;height:16px}
+.cookie__title{margin:0 36px 6px 0;font-size:18px;font-weight:600;letter-spacing:-.01em;color:#3F1521}
+.cookie__text{margin:0 0 14px;font-size:13.5px;line-height:1.5;color:#4a4446;letter-spacing:0}
+.cookie__prefs{display:grid;gap:2px;margin:-4px 0 14px}.cookie__prefs[hidden]{display:none}
+.cookie__pref{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:10px 0;border-bottom:1px solid rgba(63,21,33,.1);cursor:pointer}
+.cookie__pref span{display:grid;gap:2px;font-size:14px;letter-spacing:0}.cookie__pref small{font-size:12px;color:#6a6264;line-height:1.4}
+.cookie__pref input{flex:none;width:20px;height:20px;accent-color:#3F1521}
+.cookie__actions{display:grid;grid-template-columns:1fr 1fr;gap:8px}.cookie__actions [hidden]{display:none}
+.cookie__actions .button{min-height:44px;padding:0 12px;border-radius:999px!important;font-size:12.5px;letter-spacing:.08em;min-width:0}
+.cookie__actions .button:after,.cookie__actions .button:before{display:none}
+.cookie__accept,.cookie__save{background:#3F1521!important;color:#fff!important;border:1px solid #3F1521!important}
+.cookie__reject{background:#fff!important;color:#3F1521!important;border:1px solid #3F1521!important}
+.cookie__reject{order:1}.cookie__accept{order:2}
+.cookie__actions .cookie__config{order:3;grid-column:1/-1;min-height:0;padding:4px 0 0;border:0!important;background:none!important;color:#3F1521!important;font-size:13px;letter-spacing:0;text-transform:none;text-decoration:underline;text-underline-offset:3px}
+.cookie__save{grid-column:1/-1}
+.cookie__policy{display:inline-block;margin-top:10px;font-size:12px;color:#6a6264;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:749px){.cookie{left:12px;right:12px;bottom:12px;width:auto}.cookie__card{padding:16px 16px 12px}.cookie__text{font-size:12.5px}}
