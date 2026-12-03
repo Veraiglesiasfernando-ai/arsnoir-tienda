@@ -168,3 +168,40 @@
   if(document.readyState!=='loading')go();else document.addEventListener('DOMContentLoaded',go);
   new MutationObserver(function(){var d=document.querySelector('#CartDrawer');if(d&&d.querySelector('.drawer__header')&&!d.querySelector('.oe-cs,.drawer.is-empty')&&!d.dataset.oeb){d.dataset.oeb=1;setTimeout(function(){delete d.dataset.oeb;go()},200)}}).observe(document.documentElement,{childList:true,subtree:true});
 })();
+/* Carrito: "Completa tu look" con productos para añadir */
+(function(){
+  var busy=false;
+  function money(c){return (c/100).toFixed(2).replace('.',',')+' €'}
+  function build(){
+    var d=document.querySelector('#CartDrawer');if(!d||busy)return;
+    var host=d.querySelector('.drawer__cart-items-wrapper');if(!host||d.querySelector('.drawer.is-empty'))return;
+    if(host.parentNode.querySelector('.oe-up'))return;
+    busy=true;
+    fetch('/cart.js').then(function(r){return r.json()}).then(function(cart){
+      var inCart=cart.items.map(function(i){return i.product_id});
+      var first=cart.items[0];
+      var url=first?'/recommendations/products.json?product_id='+first.product_id+'&limit=8':'/collections/all/products.json?limit=12';
+      return fetch(url).then(function(r){return r.json()}).then(function(j){
+        var list=(j.products||[]).filter(function(p){return inCart.indexOf(p.id)<0&&p.available!==false});
+        if(list.length<2)return fetch('/collections/all/products.json?limit=12').then(function(r){return r.json()}).then(function(k){return (k.products||[]).filter(function(p){return inCart.indexOf(p.id)<0})});
+        return list;
+      });
+    }).then(function(list){
+      busy=false;if(!list||!list.length||host.parentNode.querySelector('.oe-up'))return;
+      var box=document.createElement('div');box.className='oe-up';
+      box.innerHTML='<p class="oe-up__h">Completa tu look</p><div class="oe-up__row">'+list.slice(0,8).map(function(p){
+        var vs=(p.variants||[]).filter(function(v){return v.available!==false});if(!vs.length)return '';
+        var img=(p.featured_image&&(p.featured_image.src||p.featured_image))||(p.images&&p.images[0]&&(p.images[0].src||p.images[0]))||'';
+        var price=typeof p.price==='number'?p.price:Math.round(parseFloat(vs[0].price)*100);
+        var sel=vs.length>1?'<select aria-label="Talla">'+vs.map(function(v){return '<option value="'+v.id+'">'+v.title+'</option>'}).join('')+'</select>':'<input type="hidden" value="'+vs[0].id+'">';
+        return '<div class="oe-up__it"><a href="/products/'+p.handle+'" class="oe-up__img">'+(img?'<img src="'+img+(img.indexOf('?')<0?'?':'&')+'width=300" alt="" loading="lazy">':'')+'</a><p class="oe-up__n">'+p.title+'</p><p class="oe-up__p">'+money(price)+'</p><div class="oe-up__a">'+sel+'<button type="button">+ Añadir</button></div></div>'}).join('')+'</div>';
+      host.insertAdjacentElement('afterend',box);
+      box.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;var w=b.parentNode,f=w.querySelector('select,input');b.disabled=true;b.textContent='Añadiendo…';
+        fetch('/cart/add.js',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({items:[{id:+f.value,quantity:1}]})}).then(function(r){if(!r.ok)throw 0;
+          return fetch('/?sections=cart-drawer,cart-icon-bubble').then(function(r){return r.json()})}).then(function(s){
+          var cd=document.querySelector('cart-drawer');if(cd&&cd.renderContents){cd.renderContents({sections:s,id:+f.value})}else location.reload()}).catch(function(){b.disabled=false;b.textContent='No disponible'})});
+    }).catch(function(){busy=false});
+  }
+  if(document.readyState!=='loading')build();else document.addEventListener('DOMContentLoaded',build);
+  new MutationObserver(function(){var d=document.querySelector('#CartDrawer');if(d&&d.querySelector('.drawer__cart-items-wrapper')&&!d.querySelector('.oe-up'))setTimeout(build,250)}).observe(document.documentElement,{childList:true,subtree:true});
+})();

@@ -555,3 +555,17 @@
 #CartDrawer .drawer__contents{padding:0 2rem}
 }
 #CartDrawer .totals{display:flex;justify-content:space-between;align-items:baseline}
+/* Completa tu look en el carrito */
+.oe-up{padding:2rem 0 2.4rem}
+.oe-up__h{margin:0 0 1.4rem;font-size:1.6rem;font-weight:600;color:#1d1416;letter-spacing:-.01em}
+.oe-up__row{display:flex;gap:1.2rem;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-right:-2rem;padding-right:2rem}
+.oe-up__row::-webkit-scrollbar{display:none}
+.oe-up__it{flex:0 0 14rem;scroll-snap-align:start}
+.oe-up__img{display:block;aspect-ratio:3/4;border-radius:12px;overflow:hidden;background:#F2F2F0}
+.oe-up__img img{width:100%;height:100%;object-fit:cover}
+.oe-up__n{margin:.8rem 0 .2rem;font-size:1.25rem;line-height:1.3;color:#1d1416;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.oe-up__p{margin:0 0 .8rem;font-size:1.25rem;font-weight:500;color:#1d1416}
+.oe-up__a{display:flex;flex-direction:column;gap:.6rem}
+.oe-up__a select{height:3.4rem;border:1px solid #d9d2cc;border-radius:8px;padding:0 .8rem;font-size:1.2rem;background:#fff}
+.oe-up__a button{height:3.6rem;border:1.5px solid #3F1521;border-radius:8px;background:#fff;color:#3F1521;font-size:1.25rem;font-weight:500;cursor:pointer}
+.oe-up__a button:hover{background:#3F1521;color:#fff}
