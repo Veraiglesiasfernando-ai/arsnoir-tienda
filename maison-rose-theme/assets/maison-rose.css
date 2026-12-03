@@ -860,3 +860,13 @@ img,.media img{transition:none!important}
 @media(max-width:749px){.oe-tabs{padding-top:2.4rem!important}}
 /* Franja de confianza encima de la newsletter */
 [id*="__trust"] .oe-tr{border-top:1px solid #e2ded9!important}
+/* Menos espacio entre secciones de la portada */
+.oe-tabs{padding-bottom:2.4rem!important}
+.oe-tabs__all{margin-top:1.6rem!important}
+.oe-sp{padding-top:1.6rem!important;padding-bottom:1.6rem!important}
+.oe-sh,.oe-gr{padding-top:4rem!important;padding-bottom:3.2rem!important}
+.oe-bn{padding-top:1.6rem!important;padding-bottom:1.6rem!important}
+[id*="__cats2"] .oe-ct{padding-top:4.8rem!important;padding-bottom:4.8rem!important}
+.oe-dr{padding-top:4.8rem!important;padding-bottom:3.2rem!important}
+.oe-fq{padding-top:4.8rem!important;padding-bottom:4.8rem!important}
+@media(max-width:749px){.oe-sh,.oe-gr{padding-top:3.2rem!important;padding-bottom:2.4rem!important}[id*="__cats2"] .oe-ct,.oe-dr,.oe-fq{padding-top:3.2rem!important;padding-bottom:3.2rem!important}}
