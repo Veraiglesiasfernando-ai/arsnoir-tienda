@@ -49,69 +49,6 @@
         "show_text_below": true
       }
     },
-    "trust": {
-      "type": "multicolumn",
-      "blocks": {
-        "c1": {
-          "type": "column",
-          "settings": {
-            "title": "Envío rápido",
-            "text": "<p>2–7 días desde Europa</p>",
-            "link_label": "",
-            "link": ""
-          }
-        },
-        "c2": {
-          "type": "column",
-          "settings": {
-            "title": "Devoluciones",
-            "text": "<p>14 días para cambiar de idea</p>",
-            "link_label": "",
-            "link": ""
-          }
-        },
-        "c3": {
-          "type": "column",
-          "settings": {
-            "title": "Pago seguro",
-            "text": "<p>Pagos protegidos con Shopify</p>",
-            "link_label": "",
-            "link": ""
-          }
-        },
-        "c4": {
-          "type": "column",
-          "settings": {
-            "title": "Atención cercana",
-            "text": "<p>Te respondemos en 24 h</p>",
-            "link_label": "",
-            "link": ""
-          }
-        }
-      },
-      "block_order": [
-        "c1",
-        "c2",
-        "c3",
-        "c4"
-      ],
-      "settings": {
-        "title": "",
-        "heading_size": "h3",
-        "image_width": "third",
-        "image_ratio": "adapt",
-        "columns_desktop": 4,
-        "column_alignment": "center",
-        "background_style": "none",
-        "button_label": "",
-        "button_link": "",
-        "color_scheme": "scheme-1",
-        "columns_mobile": "2",
-        "swipe_on_mobile": false,
-        "padding_top": 24,
-        "padding_bottom": 24
-      }
-    },
     "favs": {
       "type": "featured-collection",
       "settings": {
@@ -343,15 +280,6 @@
         "padding_bottom": 0
       }
     },
-    "marquee": {
-      "type": "custom-liquid",
-      "settings": {
-        "custom_liquid": "<div class=\"oe-mq\" aria-label=\"Ventajas Oréanne\"><div class=\"oe-mq__t\">{%- for i in (1..2) -%}<span>Envío desde Europa</span><i>✦</i><span>Devoluciones en 14 días</span><i>✦</i><span>10 % de bienvenida</span><i>✦</i><span>Pago seguro</span><i>✦</i><span>Nueva colección de otoño</span><i>✦</i>{%- endfor -%}</div></div>",
-        "color_scheme": "scheme-1",
-        "padding_top": 0,
-        "padding_bottom": 0
-      }
-    },
     "editorial": {
       "type": "image-banner",
       "blocks": {
@@ -521,10 +449,8 @@
   },
   "order": [
     "hero",
-    "marquee",
-    "trust",
-    "manifesto",
     "cats",
+    "manifesto",
     "favs",
     "editorial",
     "newin",
