@@ -445,19 +445,9 @@
         "padding_top": 0,
         "padding_bottom": 0
       }
-    },
-    "circles": {
-      "type": "custom-liquid",
-      "settings": {
-        "custom_liquid": "<nav class=\"oe-circ\" aria-label=\"Categorías\"><div class=\"oe-circ__row\"><a class=\"oe-circ__i\" href=\"/collections/novedades\"><span class=\"oe-circ__img\">{%- assign c = collections['novedades'] -%}{%- if c.image -%}{{ c.image | image_url: width: 240 | image_tag: loading: 'lazy', alt: '' }}{%- elsif c.products.first.featured_image -%}{{ c.products.first.featured_image | image_url: width: 240 | image_tag: loading: 'lazy', alt: '' }}{%- endif -%}</span><span class=\"oe-circ__t\">Novedades</span></a><a class=\"oe-circ__i\" href=\"/collections/vestidos\"><span class=\"oe-circ__img\">{%- assign c = collections['vestidos'] -%}{%- if c.image -%}{{ c.image | image_url: width: 240 | image_tag: loading: 'lazy', alt: '' }}{%- elsif c.products.first.featured_image -%}{{ c.products.first.featured_image | image_url: width: 240 | image_tag: loading: 'lazy', alt: '' }}{%- endif -%}</span><span class=\"oe-circ__t\">Vestidos</span></a><a class=\"oe-circ__i\" href=\"/collections/punto\"><span class=\"oe-circ__img\">{%- assign c = collections['punto'] -%}{%- if c.image -%}{{ c.image | image_url: width: 240 | image_tag: loading: 'lazy', alt: '' }}{%- elsif c.products.first.featured_image -%}{{ c.products.first.featured_image | image_url: width: 240 | image_tag: loading: 'lazy', alt: '' }}{%- endif -%}</span><span class=\"oe-circ__t\">Punto</span></a><a class=\"oe-circ__i\" href=\"/collections/pantalones-y-faldas\"><span class=\"oe-circ__img\">{%- assign c = collections['pantalones-y-faldas'] -%}{%- if c.image -%}{{ c.image | image_url: width: 240 | image_tag: loading: 'lazy', alt: '' }}{%- elsif c.products.first.featured_image -%}{{ c.products.first.featured_image | image_url: width: 240 | image_tag: loading: 'lazy', alt: '' }}{%- endif -%}</span><span class=\"oe-circ__t\">Pantalones</span></a><a class=\"oe-circ__i\" href=\"/collections/chaquetas-y-abrigos\"><span class=\"oe-circ__img\">{%- assign c = collections['chaquetas-y-abrigos'] -%}{%- if c.image -%}{{ c.image | image_url: width: 240 | image_tag: loading: 'lazy', alt: '' }}{%- elsif c.products.first.featured_image -%}{{ c.products.first.featured_image | image_url: width: 240 | image_tag: loading: 'lazy', alt: '' }}{%- endif -%}</span><span class=\"oe-circ__t\">Chaquetas</span></a><a class=\"oe-circ__i\" href=\"/collections/basicos\"><span class=\"oe-circ__img\">{%- assign c = collections['basicos'] -%}{%- if c.image -%}{{ c.image | image_url: width: 240 | image_tag: loading: 'lazy', alt: '' }}{%- elsif c.products.first.featured_image -%}{{ c.products.first.featured_image | image_url: width: 240 | image_tag: loading: 'lazy', alt: '' }}{%- endif -%}</span><span class=\"oe-circ__t\">Básicos</span></a></div></nav>",
-        "color_scheme": "scheme-1",
-        "padding_top": 0,
-        "padding_bottom": 0
-      }
     }
   },
   "order": [
-    "circles",
     "hero",
     "newin",
     "cats",

@@ -305,6 +305,5 @@
 .oe-tabs__head h2{font-size:3rem!important}
 .oe-tabs__bar button{font-size:1.4rem!important;letter-spacing:.06em}
 /* Ocultar secciones de categorías duplicadas en móvil */
-[id$="__cats"]{display:none}
 }
 @media screen and (max-width:749px){[id$="__hero"] .banner__content{position:absolute!important;inset:auto 0 0 0;padding:2.4rem 2rem 3.2rem!important}[id$="__hero"] .banner__box{background:transparent!important}[id$="__hero"] .banner__heading{color:#fff!important;font-size:3.4rem!important}[id$="__hero"] .banner__text{color:#fff!important}[id$="__hero"] .banner__media:after{display:block!important}}
