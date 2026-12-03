@@ -114,7 +114,7 @@
         "also": {
           "type": "custom_liquid",
           "settings": {
-            "custom_liquid": "{%- assign oe_n = 0 -%}<div class=\"oe-also\"><h2 class=\"oe-also__t\">También te encantará</h2><div class=\"oe-also__row\">{%- for p in collections.all.products -%}{%- if p.id != product.id and oe_n < 8 -%}{%- assign oe_n = oe_n | plus: 1 -%}<a class=\"oe-also__card\" href=\"{{ p.url }}\"><div class=\"oe-also__img\">{%- if p.featured_image -%}{{ p.featured_image | image_url: width: 500 | image_tag: loading: 'lazy', alt: p.title }}{%- endif -%}</div><p class=\"oe-also__n\">{{ p.title }}</p><p class=\"oe-also__p\">{%- if p.compare_at_price > p.price -%}<s>{{ p.compare_at_price | money }}</s> {% endif %}{{ p.price | money }}</p></a>{%- endif -%}{%- endfor -%}{%- if oe_n == 0 -%}<p class=\"oe-also__e\">Aquí aparecerán otras prendas cuando subas más productos.</p>{%- endif -%}</div></div>"
+            "custom_liquid": "{%- assign oe_n = 0 -%}<div class=\"oe-ct2\" data-oe-ct2><div class=\"oe-ct2__h\"><div><h2>Completa tu look</h2><p>Más prendas para combinar. Márcalas y se añaden con esta.</p></div><div class=\"oe-ct2__nav\"><button type=\"button\" data-p aria-label=\"Anterior\">‹</button><button type=\"button\" data-n aria-label=\"Siguiente\">›</button></div></div><div class=\"oe-ct2__track\"><div class=\"oe-ct2__page\">{%- for p in collections.all.products -%}{%- if p.id != product.id and p.available and oe_n < 9 -%}{%- assign oe_m = oe_n | modulo: 3 -%}{%- if oe_n > 0 and oe_m == 0 -%}</div><div class=\"oe-ct2__page\">{%- endif -%}{%- assign oe_n = oe_n | plus: 1 -%}{%- assign v = p.selected_or_first_available_variant -%}<label class=\"oe-ct2__row\"><input type=\"checkbox\" class=\"oe-ct2__ck\" value=\"{{ v.id }}\"><span class=\"oe-ct2__box\"></span><span class=\"oe-ct2__img\">{{ p.featured_image | image_url: width: 200 | image_tag: loading: 'lazy', alt: p.title }}</span><span class=\"oe-ct2__tx\"><b>{{ p.title }}</b>{%- if p.variants.size > 1 -%}<select class=\"oe-ct2__sel\" aria-label=\"Opción\">{%- for x in p.variants -%}{%- if x.available -%}<option value=\"{{ x.id }}\" data-price=\"{{ x.price | money }}\">{{ x.title }}</option>{%- endif -%}{%- endfor -%}</select>{%- endif -%}<span class=\"oe-ct2__pr\">{%- if v.compare_at_price > v.price -%}<em>{{ v.price | money }}</em> <s>{{ v.compare_at_price | money }}</s>{%- else -%}{{ v.price | money }}{%- endif -%}</span></span></label>{%- endif -%}{%- endfor -%}</div></div>{%- if oe_n == 0 -%}<p class=\"oe-ct2__e\">Aquí aparecerán otras prendas cuando subas más productos.</p>{%- endif -%}</div>"
           }
         },
         "welcome": {
@@ -134,6 +134,7 @@
         "stock",
         "buy_buttons",
         "payments",
+        "also",
         "notes",
         "description",
         "details",
@@ -141,7 +142,6 @@
         "shipping",
         "care",
         "trust",
-        "also",
         "share"
       ],
       "settings": {

@@ -716,3 +716,26 @@ html{scroll-behavior:smooth}
 .oe-dr__it{transform:none!important}
 .oe-dr__it:hover,.oe-dr__it.is-p{transform:scale(1.05)!important;z-index:2}
 .oe-dr__row{padding-top:3rem!important;align-items:stretch}
+/* Completa tu look (ficha): tiras verticales que se pasan de lado */
+.oe-ct2{margin:2.4rem 0;padding-top:2.4rem;border-top:1px solid #ece7e2}
+.oe-ct2__h{display:flex;justify-content:space-between;align-items:flex-end;gap:1rem;margin-bottom:1.4rem}
+.oe-ct2__h h2{margin:0 0 .4rem;font-size:2.2rem;font-weight:600;letter-spacing:-.01em;color:#1d1416}
+.oe-ct2__h p{margin:0;font-size:1.35rem;color:#6a6264;letter-spacing:0}
+.oe-ct2__nav{display:flex;gap:.8rem}
+.oe-ct2__nav button{width:4.4rem;height:4.4rem;border-radius:50%;border:1px solid #e2ddd8;background:#fff;font-size:2.2rem;line-height:1;cursor:pointer;color:#1d1416}
+.oe-ct2__nav button:disabled{opacity:.35;cursor:default}
+.oe-ct2__track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;scroll-behavior:smooth}
+.oe-ct2__track::-webkit-scrollbar{display:none}
+.oe-ct2__page{flex:0 0 100%;display:flex;flex-direction:column;gap:1rem;scroll-snap-align:start}
+.oe-ct2__row{display:grid;grid-template-columns:2.4rem 6.4rem 1fr;align-items:center;gap:1.6rem;padding:1.4rem 1.6rem;border:1px solid #e6e1dc;border-radius:12px;background:#fff;cursor:pointer;transition:border-color .2s}
+.oe-ct2__row:has(.oe-ct2__ck:checked){border-color:#3F1521}
+.oe-ct2__ck{position:absolute;opacity:0;pointer-events:none}
+.oe-ct2__box{width:2.4rem;height:2.4rem;border:2px solid #1d1416;border-radius:6px;display:grid;place-items:center}
+.oe-ct2__ck:checked+.oe-ct2__box{background:#3F1521;border-color:#3F1521}
+.oe-ct2__ck:checked+.oe-ct2__box:after{content:"";width:.6rem;height:1.1rem;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg) translate(-1px,-1px)}
+.oe-ct2__img img{width:6.4rem;height:8rem;object-fit:cover;border-radius:6px;display:block}
+.oe-ct2__tx{display:flex;flex-direction:column;gap:.4rem;min-width:0;letter-spacing:0}
+.oe-ct2__tx b{font-size:1.45rem;font-weight:600;color:#1d1416;text-transform:uppercase;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.oe-ct2__sel{border:0;background:transparent;font-size:1.35rem;color:#6a6264;padding:0;max-width:100%;cursor:pointer}
+.oe-ct2__pr{font-size:1.5rem;color:#1d1416}.oe-ct2__pr em{font-style:normal;color:#a33;font-weight:600}.oe-ct2__pr s{color:#888;margin-left:.4rem}
+.oe-ct2__e{font-size:1.35rem;color:#808782}
