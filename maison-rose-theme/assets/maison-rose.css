@@ -739,3 +739,9 @@ html{scroll-behavior:smooth}
 .oe-ct2__sel{border:0;background:transparent;font-size:1.35rem;color:#6a6264;padding:0;max-width:100%;cursor:pointer}
 .oe-ct2__pr{font-size:1.5rem;color:#1d1416}.oe-ct2__pr em{font-style:normal;color:#a33;font-weight:600}.oe-ct2__pr s{color:#888;margin-left:.4rem}
 .oe-ct2__e{font-size:1.35rem;color:#808782}
+/* Ventajas bajo el botón */
+.oe-pk{display:flex;justify-content:center;gap:3.2rem;flex-wrap:wrap;margin:1.4rem 0 .4rem;font-size:1.5rem;color:#1d1416;letter-spacing:0}
+.oe-pk span{display:inline-flex;align-items:center;gap:.8rem}
+/* Galería con una sola foto: que ocupe todo el ancho */
+.product__media-list .product__media-item:only-child,.product__media-list>li:only-child{width:100%!important;max-width:100%!important;flex:0 0 100%!important;grid-column:1/-1}
+.product__media-list .product__media-item:only-child img{object-fit:cover}

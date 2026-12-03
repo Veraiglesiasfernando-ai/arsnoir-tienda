@@ -122,6 +122,12 @@
           "settings": {
             "custom_liquid": "<a class=\"oe-wb\" href=\"/#oe-unete\" data-oe-gift><span class=\"oe-wb__tag\">−10 %</span><span class=\"oe-wb__tx\"><b>en tu primer pedido</b><small>(no acumulable con otras ofertas)</small></span><span class=\"oe-wb__go\">Consíguelo →</span></a>"
           }
+        },
+        "perks": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<div class=\"oe-pk\"><span><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"><path d=\"M4 9h11a5 5 0 010 10H9\"/><path d=\"M8 5L4 9l4 4\"/></svg>14 días para devolver</span><span><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"><path d=\"M3 7h11v9H3zM14 10h4l3 3v3h-7\"/><circle cx=\"7\" cy=\"17.5\" r=\"1.5\"/><circle cx=\"17\" cy=\"17.5\" r=\"1.5\"/></svg>Envío gratis desde 55 €</span></div>"
+          }
         }
       },
       "block_order": [
@@ -133,6 +139,7 @@
         "sizefinder",
         "stock",
         "buy_buttons",
+        "perks",
         "payments",
         "also",
         "notes",
