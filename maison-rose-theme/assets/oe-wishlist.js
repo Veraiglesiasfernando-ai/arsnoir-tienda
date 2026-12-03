@@ -55,7 +55,7 @@
 
 /* Tarjeta regalo: abre el pop-up de Klaviyo si está activo; si no, lleva al formulario de la portada */
 (function(){
-  function goNews(){var n=document.querySelector('.newsletter, .email-signup-banner, [id*="__news"]');if(n){n.scrollIntoView({behavior:'smooth',block:'center'});var i=n.querySelector('input[type=email]');if(i)setTimeout(function(){i.focus()},600);return true}return false}
+  function goNews(){var n=document.querySelector('.oe-join, .newsletter, .email-signup-banner, [id*="__news"]');if(n){n.scrollIntoView({behavior:'smooth',block:'center'});var i=n.querySelector('input[type=email]');if(i)setTimeout(function(){i.focus()},600);return true}return false}
   document.addEventListener('click',function(e){var a=e.target.closest('[data-oe-gift]');if(!a)return;
     try{if(window._klOnsite){e.preventDefault();window._klOnsite.push(['openForm','UCsPLu']);var d=document.querySelector('menu-drawer details[open] summary');if(d)d.click();return}}catch(x){}
     if(location.pathname==='/'){e.preventDefault();var d2=document.querySelector('menu-drawer details[open] summary');if(d2)d2.click();setTimeout(goNews,300)}
