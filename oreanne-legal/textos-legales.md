@@ -1,6 +1,6 @@
 # Oréanne · Textos legales (BORRADOR)
 
-Pégalos en Shopify → Configuración → Políticas. Completa todo lo que va entre [corchetes] antes de abrir la tienda.
+Pégalos en Shopify → Configuración → Políticas. Solo tienes que poner tus datos donde dice TITULAR, NIF y DIRECCIÓN (y nada más).
 
 ---
 
@@ -16,7 +16,7 @@ Tienes **14 días naturales** desde que recibes tu pedido para devolverlo o camb
 3. Envía las prendas sin usar, sin lavar y con sus etiquetas.
 
 **Gastos de devolución**
-[PENDIENTE: indicar si los paga la clienta o Oréanne, y su importe aproximado.]
+Los gastos de envío de la devolución corren a cargo de la clienta. Si la prenda llega defectuosa o no es la que pediste, los pagamos nosotros.
 
 **Reembolso**
 Cuando recibamos y revisemos las prendas, te devolveremos el importe por el mismo método de pago en un plazo máximo de **14 días**. Si devuelves todo el pedido, también te devolveremos los gastos de envío estándar que pagaste.
@@ -25,7 +25,7 @@ Cuando recibamos y revisemos las prendas, te devolveremos el importe por el mism
 Si recibes una prenda dañada o que no es la que pediste, escríbenos con una foto y lo solucionamos sin coste para ti.
 
 **Formulario de desistimiento**
-«Por la presente le comunico que desisto de mi contrato de venta de los siguientes bienes: [prendas]. Pedido n.º [número], recibido el [fecha]. Nombre: [nombre]. Dirección: [dirección]. Fecha: [fecha].»
+«Por la presente le comunico que desisto de mi contrato de venta de los siguientes bienes: …. Pedido n.º …, recibido el …. Nombre: …. Dirección: …. Fecha: ….»
 
 ---
 
@@ -39,7 +39,7 @@ A **España y los 26 países de la Unión Europea**. Por ahora no enviamos a Rei
 - **Gratis** en pedidos desde 55 €.
 
 **Plazos**
-[PENDIENTE: plazo de preparación y plazo de entrega estimado por zona, según el proveedor.] Verás el plazo estimado antes de pagar.
+Verás el plazo de entrega estimado antes de pagar, en la pantalla de pago.
 
 **Seguimiento**
 Cuando enviemos tu pedido, te mandaremos un correo con el número de seguimiento.
@@ -54,7 +54,7 @@ Si tu pedido se retrasa o llega dañado, escríbenos a hola@oreanne.com y lo res
 
 ## 3. Términos del servicio (condiciones generales de venta)
 
-**1. Quiénes somos.** Esta tienda online, oreanne.com, pertenece a [NOMBRE DEL TITULAR O EMPRESA], con NIF [NIF] y domicilio en [DIRECCIÓN]. Contacto: hola@oreanne.com.
+**1. Quiénes somos.** Esta tienda online, oreanne.com, pertenece a TITULAR, con NIF NIF y domicilio en DIRECCIÓN. Contacto: hola@oreanne.com.
 
 **2. Productos y precios.** Los precios se muestran en euros e incluyen IVA. Los gastos de envío se indican antes de pagar. Las fotos son orientativas; los colores pueden variar ligeramente según la pantalla.
 
@@ -75,12 +75,11 @@ Si tu pedido se retrasa o llega dañado, escríbenos a hola@oreanne.com y lo res
 ## 4. Aviso legal
 
 En cumplimiento de la Ley 34/2002 (LSSI-CE):
-- **Titular:** [NOMBRE DEL TITULAR O EMPRESA]
-- **NIF:** [NIF]
-- **Domicilio:** [DIRECCIÓN]
+- **Titular:** TITULAR
+- **NIF:** NIF
+- **Domicilio:** DIRECCIÓN
 - **Correo electrónico:** hola@oreanne.com
 - **Sitio web:** oreanne.com
-- **Datos registrales:** [solo si es sociedad]
 
 **Propiedad intelectual.** Los textos, fotos, logotipos y diseño de esta web pertenecen a Oréanne o se usan con permiso.
 
@@ -93,9 +92,9 @@ En cumplimiento de la Ley 34/2002 (LSSI-CE):
 ## 5. Información de contacto
 
 - **Correo:** hola@oreanne.com
-- **Titular:** [NOMBRE DEL TITULAR O EMPRESA]
-- **NIF:** [NIF]
-- **Dirección:** [DIRECCIÓN]
+- **Titular:** TITULAR
+- **NIF:** NIF
+- **Dirección:** DIRECCIÓN
 
 ---
 
