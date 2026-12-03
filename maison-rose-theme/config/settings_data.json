@@ -2,7 +2,7 @@
   "current": "Dawn",
   "presets": {
     "Dawn": {
-      "logo_width": 180,
+      "logo_width": 130,
       "customer_account_menu": "customer-account-main-menu",
       "color_schemes": {
         "scheme-1": {
@@ -172,7 +172,7 @@
       "predictive_search_show_vendor": false,
       "predictive_search_show_price": false,
       "currency_code_enabled": true,
-      "cart_type": "notification",
+      "cart_type": "drawer",
       "show_vendor": false,
       "show_cart_note": false,
       "cart_drawer_collection": "",
@@ -192,7 +192,9 @@
         }
       },
       "product_card_corner_radius": 0,
-      "product_card_style": "standard"
+      "product_card_style": "standard",
+      "logo": "shopify://shop_images/oreanne-logo-vino.png",
+      "favicon": "shopify://shop_images/oreanne-favicon-v2.png"
     }
   }
 }
