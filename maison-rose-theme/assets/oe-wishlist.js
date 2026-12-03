@@ -228,3 +228,6 @@
   }
   if(document.readyState!=='loading')init();else document.addEventListener('DOMContentLoaded',init);
 })();
+/* Enlace «Configurar cookies» en el pie */
+(function(){function add(){var f=document.querySelector('.footer__copyright')||document.querySelector('.footer__content-bottom');if(!f||f.querySelector('.oe-ck'))return;var a=document.createElement('a');a.href='#cookies';a.className='oe-ck';a.setAttribute('data-cookie-open','');a.textContent='Configurar cookies';f.appendChild(a)}
+if(document.readyState!=='loading')add();else document.addEventListener('DOMContentLoaded',add)})();
