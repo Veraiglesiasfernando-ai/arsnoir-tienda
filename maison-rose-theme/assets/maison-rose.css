@@ -280,8 +280,6 @@
 .menu-drawer__menu-item{font-size:2.2rem!important;padding:1.8rem 2rem!important}
 .oe-md__card span{font-size:1.6rem}
 }
-/* Hero móvil: texto debajo, limpio */
-@media screen and (max-width:749px){[id$="__hero"] .banner__box{background:#fff!important;padding:2.8rem 2rem 3.2rem!important}[id$="__hero"] .banner__heading{color:#3F1521!important;text-shadow:none!important;font-size:3rem!important}[id$="__hero"] .banner__text{color:#5b5557!important;text-shadow:none!important}[id$="__hero"] .banner__media:after{display:none}[id$="__hero"] .banner__buttons .button{background:#3F1521!important;color:#fff!important}}
 /* Círculos de categorías (tipo stories) */
 .oe-circ{padding:1.8rem 0 1.4rem;border-bottom:1px solid #ececea}
 .oe-circ__row{display:flex;gap:2rem;overflow-x:auto;padding:0 max(4vw,1.6rem);scrollbar-width:none;justify-content:center}
@@ -309,3 +307,4 @@
 /* Ocultar secciones de categorías duplicadas en móvil */
 [id$="__cats"]{display:none}
 }
+@media screen and (max-width:749px){[id$="__hero"] .banner__content{position:absolute!important;inset:auto 0 0 0;padding:2.4rem 2rem 3.2rem!important}[id$="__hero"] .banner__box{background:transparent!important}[id$="__hero"] .banner__heading{color:#fff!important;font-size:3.4rem!important}[id$="__hero"] .banner__text{color:#fff!important}[id$="__hero"] .banner__media:after{display:block!important}}
