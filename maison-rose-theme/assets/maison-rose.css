@@ -890,3 +890,9 @@ img,.media img{transition:none!important}
 .oe-mp__back{background:none;border:0;font-size:3rem;line-height:1;padding:0 .6rem;cursor:pointer;color:#1d1416}
 .oe-mp__load{color:#808782;font-size:1.4rem}
 .oe-mp__all{display:block;text-align:center;margin:1.6rem 0;padding:1.4rem;border:1px solid #1d1416;border-radius:8px;color:#1d1416;text-decoration:none;font-size:1.3rem;letter-spacing:.08em;text-transform:uppercase}
+/* Panel Novedades: rejilla de fotos grandes con el nombre encima */
+.oe-mp__grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.oe-mp__grid .oe-mp__all{grid-column:1/-1}
+.oe-mg{position:relative;display:block;aspect-ratio:2/3;border-radius:14px;overflow:hidden;background:#F2F2F0}
+.oe-mg img{width:100%;height:100%;object-fit:cover;display:block}
+.oe-mg span{position:absolute;left:0;right:0;bottom:0;padding:3.2rem 1.2rem 1.2rem;background:linear-gradient(180deg,rgba(0,0,0,0),rgba(0,0,0,.55));color:#fff;font-size:1.6rem;font-weight:600;letter-spacing:-.01em;line-height:1.2}

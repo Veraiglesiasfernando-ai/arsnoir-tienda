@@ -241,6 +241,7 @@ if(document.readyState!=='loading')add();else document.addEventListener('DOMCont
     pn.querySelector('.oe-mp__back').onclick=function(){pn.classList.remove('is-on');setTimeout(function(){pn.remove()},300)};
     fetch('/collections/'+handle+'/products.json?limit=20').then(function(r){return r.json()}).then(function(j){
       var L=pn.querySelector('.oe-mp__list'),ps=j.products||[];
+      if(handle==='novedades'){L.classList.add('oe-mp__grid');L.innerHTML=ps.map(function(p){var img=p.images&&p.images[0]?p.images[0].src:'';return '<a class="oe-mg" href="/products/'+p.handle+'">'+(img?'<img src="'+img+(img.indexOf('?')<0?'?':'&')+'width=500" alt="" loading="lazy">':'')+'<span>'+p.title.replace(/^PRUEBA · /,'')+'</span></a>'}).join('')+'<a class="oe-mp__all" href="/collections/novedades">Ver todo novedades ›</a>';return}
       var html=ps.map(function(p){var img=p.images&&p.images[0]?p.images[0].src:'';var v=p.variants&&p.variants[0];var pr=v?Math.round(parseFloat(v.price)*100):0;
         return '<a class="oe-mc__it" href="/products/'+p.handle+'">'+(img?'<img src="'+img+(img.indexOf('?')<0?'?':'&')+'width=200" alt="" loading="lazy">':'<span></span>')+'<span><b>'+p.title+'</b><small>'+money(pr)+'</small></span><i aria-hidden="true">›</i></a>'}).join('');
       L.innerHTML=(html||'<p class="oe-mp__load">Pronto habrá prendas aquí.</p>')+'<a class="oe-mp__all" href="/collections/'+handle+'">Ver todo '+title.toLowerCase()+' ›</a>';
