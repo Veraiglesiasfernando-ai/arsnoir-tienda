@@ -84,7 +84,7 @@
     "bannerA": {
       "type": "custom-liquid",
       "settings": {
-        "custom_liquid": "<section class=\"oe-bn\"><a class=\"oe-bn__a\" href=\"/collections/punto\">{{ images['oreanne-coche-punto.jpg'] | image_url: width: 2400 | image_tag: loading: 'lazy', widths: '800,1400,2000,2400', sizes: '100vw', alt: '', style: 'object-position:center 25%' }}<span class=\"oe-bn__t\"><small>LA COLECCIÓN DE OTOÑO</small><b>Punto que abraza</b><em>Tejidos suaves y tonos tierra para los días lentos.</em><i>Ver la colección</i></span></a></section>",
+        "custom_liquid": "<section class=\"oe-bn\"><a class=\"oe-bn__a\" href=\"/collections/punto\">{{ images['oreanne-coche-punto.jpg'] | image_url: width: 2400 | image_tag: loading: 'lazy', widths: '800,1400,2000,2400', sizes: '100vw', alt: '', style: 'object-position:center 8%' }}<span class=\"oe-bn__t\"><small>LA COLECCIÓN DE OTOÑO</small><b>Punto que abraza</b><em>Tejidos suaves y tonos tierra para los días lentos.</em><i>Ver la colección</i></span></a></section>",
         "color_scheme": "scheme-1",
         "padding_top": 0,
         "padding_bottom": 0
