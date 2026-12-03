@@ -347,3 +347,9 @@
 .oe-tr__p{display:inline-flex;align-items:center;gap:.8rem;padding:1rem 1.8rem;border:1px solid #e2ded9;border-radius:999px;font-size:1.25rem;letter-spacing:.06em;color:#3F1521;background:#fff}
 .oe-tr__p svg{width:1.9rem;height:1.9rem;color:#808782}
 @media(max-width:749px){.oe-tr{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;scrollbar-width:none;padding:1.6rem}.oe-tr::-webkit-scrollbar{display:none}.oe-tr__p{flex:0 0 auto}}
+/* Píldoras estilo ARSNOIR en colores Oréanne */
+.oe-tr{background:#fff;padding:1.6rem 2rem;gap:1rem}
+.oe-tr__p{gap:.9rem;padding:.9rem 1.6rem .9rem .9rem;background:#F3EEF0;border:1px solid #E6DADF;color:#3F1521;font-weight:500;font-size:1.4rem;letter-spacing:0;white-space:nowrap;transition:background .2s,transform .2s,box-shadow .2s}
+.oe-tr__p:hover{background:#ECE3E7;transform:translateY(-1px);box-shadow:0 6px 16px rgba(63,21,33,.10)}
+.oe-tr__p svg{box-sizing:content-box;width:1.5rem;height:1.5rem;padding:.65rem;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(63,21,33,.15);color:#3F1521;stroke-width:2}
+@media(max-width:749px){.oe-tr{scroll-snap-type:x proximity}.oe-tr__p{scroll-snap-align:start;font-size:1.3rem}}
