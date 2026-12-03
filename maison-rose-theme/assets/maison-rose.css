@@ -353,3 +353,7 @@
 .oe-tr__p:hover{background:#ECE3E7;transform:translateY(-1px);box-shadow:0 6px 16px rgba(63,21,33,.10)}
 .oe-tr__p svg{box-sizing:content-box;width:1.5rem;height:1.5rem;padding:.65rem;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(63,21,33,.15);color:#3F1521;stroke-width:2}
 @media(max-width:749px){.oe-tr{scroll-snap-type:x proximity}.oe-tr__p{scroll-snap-align:start;font-size:1.3rem}}
+/* Píldoras intensas: vino con letra blanca */
+.oe-tr__p{background:#3F1521;border-color:#3F1521;color:#fff}
+.oe-tr__p:hover{background:#561d2d;box-shadow:0 6px 16px rgba(63,21,33,.25)}
+.oe-tr__p svg{background:#fff;color:#3F1521}
