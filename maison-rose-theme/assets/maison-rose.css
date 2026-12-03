@@ -605,3 +605,8 @@
 .oe-hs__cta{min-width:0;padding:1.6rem 3.4rem}
 .oe-hs__bars{left:max(6vw,4rem);transform:none;bottom:4rem}
 }
+/* Hero: sin doble exposición y caras visibles en ordenador */
+.oe-hs__s{transition:opacity .9s ease;z-index:0}
+.oe-hs__s.is-on{z-index:1}
+.oe-hs__shade,.oe-hs__c,.oe-hs__bars{z-index:2}
+@media(min-width:750px){.oe-hs__s img{object-position:center 18%!important}}
