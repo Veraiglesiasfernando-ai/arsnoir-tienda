@@ -19,6 +19,7 @@
     if(h){var v=document.querySelector('media-gallery slider-component.slider-mobile-gutter:not(.thumbnail-slider)');if(v&&!v.querySelector('.oe-fav')){v.style.position='relative';v.appendChild(btn(h))}}
     // Tarjetas de producto
     document.querySelectorAll('.card-wrapper').forEach(function(c){if(c.querySelector('.oe-fav'))return;var a=c.querySelector('a[href*="/products/"]');var hh=a&&handleFromUrl(a.getAttribute('href'));var m=c.querySelector('.card__inner')||c;if(hh){m.style.position='relative';m.appendChild(btn(hh))}});
+    document.querySelectorAll('.oe-pc__img').forEach(function(m){if(m.querySelector('.oe-fav'))return;var hh=handleFromUrl(m.getAttribute('href'));if(hh)m.appendChild(btn(hh))});
     // Cabecera: enlace a favoritos
     var icons=document.querySelector('.header__icons');
     if(icons&&!icons.querySelector('.oe-fav-link')){var l=document.createElement('a');l.href='/pages/favoritos';l.className='header__icon link focus-inset oe-fav-link';l.setAttribute('aria-label','Favoritos');l.innerHTML='<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2z" fill="none" stroke="currentColor" stroke-width="1.4"/></svg><span class="oe-fav-count" hidden></span>';var cart=icons.querySelector('#cart-icon-bubble');icons.insertBefore(l,cart||null)}

@@ -241,3 +241,5 @@
 .oe-tabs__all{display:inline-block;margin-top:2.8rem;font-size:1.25rem;letter-spacing:.2em;text-transform:uppercase;color:#2a1a1f;text-decoration:none}
 .oe-tabs__e{color:#808782;font-size:1.4rem;padding:2rem 0}
 @media(max-width:749px){.oe-pc{flex:0 0 62%;min-width:0}.oe-tabs__nav{display:none}}
+.oe-pc__img .oe-fav{top:auto;bottom:1.2rem;right:1.2rem}
+.oe-pc>.oe-pc__add,.oe-pc>form.oe-pc__add{transform:translateY(calc(var(--oe-h,0px) - 56px))!important}
