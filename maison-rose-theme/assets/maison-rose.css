@@ -448,3 +448,25 @@
 .oe-hs__b{flex-wrap:nowrap;gap:.8rem;max-width:none}
 .oe-hs__cta{flex:1 1 0;min-width:0;padding:1.3rem .8rem;font-size:1.05rem;letter-spacing:.14em;text-align:center}
 .oe-hs__bars{bottom:2.4rem}.oe-hs__bars button{width:4rem}}
+/* ===== Más color: bloques alternos con la paleta ===== */
+.oe-tr{background:#E7E9E6!important;border:0!important}
+.oe-tr__p{color:#3F1521!important}.oe-tr__p svg{color:#3F1521!important}
+[id*="__newin"]{background:#fff}
+[id*="__cats2"]{background:#F3E9EB}
+[id*="__cats2"] .oe-ct{padding-top:6rem}
+[id*="__shop"]{background:#F7F5F2}
+[id*="__grid"]{background:#fff}
+[id*="__story"]{background:#E7E9E6}
+.oe-sto h2{color:#3F1521}
+[id*="__guarantees"] .oe-g,[id*="__guarantees"] > div{background:#3F1521!important;color:#F7F5F2!important}
+[id*="__guarantees"] .oe-g *{color:#F7F5F2!important;border-color:rgba(255,255,255,.2)!important}
+[id*="__guarantees"] .oe-g svg{color:#E9C9CF!important}
+[id*="__faqx"]{background:#F7F5F2}
+.oe-sh__head h2,.oe-tabs__head h2,.oe-fq h2{color:#3F1521!important}
+.oe-tabs__bar button[aria-selected=true]{border-color:#3F1521!important;color:#3F1521!important}
+.oe-pc__badge{background:#3F1521;color:#fff}
+.oe-sh__btn{border-color:#3F1521;color:#3F1521}.oe-sh__btn:hover{background:#3F1521}
+.oe-sh__card{background:#fff}
+.oe-sp__t i{color:#3F1521}
+.oe-join{background:#3F1521!important}
+.oe-join__f button{color:#3F1521}
