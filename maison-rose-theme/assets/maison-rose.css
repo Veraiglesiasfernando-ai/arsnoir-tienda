@@ -745,3 +745,12 @@ html{scroll-behavior:smooth}
 /* Galería con una sola foto: que ocupe todo el ancho */
 .product__media-list .product__media-item:only-child,.product__media-list>li:only-child{width:100%!important;max-width:100%!important;flex:0 0 100%!important;grid-column:1/-1}
 .product__media-list .product__media-item:only-child img{object-fit:cover}
+/* Ficha con una sola foto: a todo el ancho de la galería */
+.product--columns .product__media-list:not(:has(.product__media-item ~ .product__media-item)){grid-template-columns:1fr!important}
+.product--columns .product__media-list:not(:has(.product__media-item ~ .product__media-item)) .product__media-item .media{padding-top:105%!important}
+.product--columns .product__media-list:not(:has(.product__media-item ~ .product__media-item)) .media img{object-position:center 35%}
+/* Completa tu look en horizontal: una fila que se desliza de lado */
+.oe-ct2__track{gap:1.2rem}
+.oe-ct2__page{display:contents}
+.oe-ct2__row{flex:0 0 86%;scroll-snap-align:start}
+@media(min-width:990px){.oe-ct2__row{flex:0 0 78%}}
