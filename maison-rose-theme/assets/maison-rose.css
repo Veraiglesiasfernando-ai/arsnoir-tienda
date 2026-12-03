@@ -836,3 +836,7 @@ img,.media img{transition:none!important}
 .oe-dr__it,.oe-in__it{transition:none!important;box-shadow:none}
 .card__media img,.card--media .media img{transform:none!important}
 .oe-hs__s img{transform:none!important;transition:none!important}
+/* #VisteTuCalma: sin hueco blanco a la izquierda */
+.oe-dr__row{padding-left:max(4vw,2rem)!important;padding-right:max(4vw,2rem)!important;scroll-padding-left:max(4vw,2rem)}
+.oe-dr__it{scroll-snap-align:start!important}
+@media(max-width:749px){.oe-dr__row{padding-left:1.6rem!important;padding-right:1.6rem!important;scroll-padding-left:1.6rem}}
