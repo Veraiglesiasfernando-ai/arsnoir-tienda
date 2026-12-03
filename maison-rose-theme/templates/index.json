@@ -93,7 +93,7 @@
     "bannerB": {
       "type": "custom-liquid",
       "settings": {
-        "custom_liquid": "<section class=\"oe-bn\"><a class=\"oe-bn__a\" href=\"/collections/novedades\">{{ images['oreanne-hero-2.jpg'] | image_url: width: 2400 | image_tag: loading: 'lazy', widths: '800,1400,2000,2400', sizes: '100vw', alt: '', style: 'object-position:center 30%' }}<span class=\"oe-bn__t\"><small>NOVEDADES</small><b>Viste tu calma</b><em>Prendas pensadas para combinarse entre sí.</em><i>Ver novedades</i></span></a></section>",
+        "custom_liquid": "<section class=\"oe-bn\"><a class=\"oe-bn__a\" href=\"/collections/novedades\">{{ images['oreanne-sena-169.jpg'] | image_url: width: 2400 | image_tag: loading: 'lazy', widths: '800,1400,2000,2400', sizes: '100vw', alt: '', style: 'object-position:center 30%' }}<span class=\"oe-bn__t\"><small>NOVEDADES</small><b>Viste tu calma</b><em>Prendas pensadas para combinarse entre sí.</em><i>Ver novedades</i></span></a></section>",
         "color_scheme": "scheme-1",
         "padding_top": 0,
         "padding_bottom": 0
