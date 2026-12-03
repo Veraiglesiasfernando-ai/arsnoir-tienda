@@ -123,3 +123,20 @@
   }
   if(document.readyState!=='loading')init();else document.addEventListener('DOMContentLoaded',init);
 })();
+/* Barra de envío gratis (España, desde 55 €) */
+(function(){
+  var GOAL=5500;
+  var truck='<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="17.5" r="1.5"/><circle cx="17" cy="17.5" r="1.5"/></svg>';
+  function fmt(c){return (c/100).toFixed(2).replace('.',',')+' €'}
+  function html(t){var left=GOAL-t,pct=Math.min(100,t/GOAL*100),ok=left<=0;
+    return '<div class="oe-fs'+(ok?' is-ok':'')+'"><p class="oe-fs__t">'+truck+'<span>'+(ok?'¡Tienes <b>envío gratis</b> a España!':'Te faltan <b>'+fmt(left)+'</b> para el <b>envío gratis</b>')+'</span></p><div class="oe-fs__bar"><i style="width:'+pct+'%"></i><em style="left:'+pct+'%">'+truck+'</em></div><p class="oe-fs__s">Envío gratis a España en pedidos desde 55 €</p></div>'}
+  function render(){fetch('/cart.js',{credentials:'same-origin'}).then(function(r){return r.json()}).then(function(c){
+    var spots=[document.querySelector('#CartDrawer .drawer__header'),document.querySelector('.cart__items')||document.querySelector('cart-items')];
+    spots.forEach(function(s,i){if(!s)return;var ex=s.parentNode.querySelector(':scope > .oe-fs-wrap');
+      if(c.item_count===0){if(ex)ex.remove();return}
+      if(!ex){ex=document.createElement('div');ex.className='oe-fs-wrap';i===0?s.insertAdjacentElement('afterend',ex):s.parentNode.insertBefore(ex,s)}
+      ex.innerHTML=html(c.total_price)})}).catch(function(){})}
+  var of=window.fetch;window.fetch=function(){var a=arguments,u=String(a[0]&&a[0].url||a[0]);return of.apply(this,a).then(function(r){if(/\/cart\/(add|change|update|clear)/.test(u))setTimeout(render,350);return r})};
+  document.addEventListener('DOMContentLoaded',render);if(document.readyState!=='loading')render();
+  new MutationObserver(function(){var d=document.querySelector('#CartDrawer');if(d&&!d.querySelector('.oe-fs-wrap'))render()}).observe(document.documentElement,{childList:true,subtree:true});
+})();
