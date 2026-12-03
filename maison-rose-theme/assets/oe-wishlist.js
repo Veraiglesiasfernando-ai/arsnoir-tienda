@@ -149,7 +149,6 @@
   function sv(k){return '<svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.3">'+ico[k]+'</svg>'}
   function paint(c){
     var d=document.querySelector('#CartDrawer');if(!d)return;
-    d.querySelectorAll('.oe-fs-wrap').forEach(function(x){x.remove()});
     var hd=d.querySelector('.drawer__header'),left=GOAL-c.total_price,p=Math.min(1,c.total_price/GOAL);
     var row=d.querySelector('.oe-cs');
     if(c.item_count===0){if(row)row.remove()}else{
