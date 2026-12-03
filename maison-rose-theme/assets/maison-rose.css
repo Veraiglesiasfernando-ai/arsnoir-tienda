@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@300&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@300&family=Inter+Tight:wght@400;500;700&display=swap');
 /* Oréanne · ajustes finos sobre Dawn */
 .announcement-bar__message{letter-spacing:.08em;font-weight:500;font-size:1.25rem}
 .banner__heading{font-style:normal;letter-spacing:-.01em}
@@ -754,32 +754,34 @@ html{scroll-behavior:smooth}
 .oe-ct2__page{display:contents}
 .oe-ct2__row{flex:0 0 86%;scroll-snap-align:start}
 @media(min-width:990px){.oe-ct2__row{flex:0 0 78%}}
-/* ===== Aviso de cookies (mismo que ARSNOIR, colores Oréanne) ===== */
-.cookie{position:fixed;left:24px;bottom:24px;z-index:1000;width:min(420px,calc(100vw - 32px));opacity:0;transform:translateY(16px);transition:opacity .4s,transform .4s;font-family:Jost,sans-serif}
-.cookie.is-visible{opacity:1;transform:none}
-.cookie__card{position:relative;padding:22px 22px 18px;border-radius:20px;background:rgba(255,255,255,.88);backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);border:1px solid rgba(63,21,33,.12);box-shadow:0 20px 50px rgba(29,20,22,.18);color:#1d1416}
-.cookie__close{position:absolute;top:10px;right:10px;display:grid;place-items:center;width:32px;height:32px;padding:0;border:0;border-radius:50%;background:rgba(63,21,33,.07);color:#1d1416;cursor:pointer}
-.cookie__close svg{width:16px;height:16px}
-.cookie__title{margin:0 36px 6px 0;font-size:18px;font-weight:600;letter-spacing:-.01em;color:#3F1521}
-.cookie__text{margin:0 0 14px;font-size:13.5px;line-height:1.5;color:#4a4446;letter-spacing:0}
-.cookie__prefs{display:grid;gap:2px;margin:-4px 0 14px}.cookie__prefs[hidden]{display:none}
-.cookie__pref{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:10px 0;border-bottom:1px solid rgba(63,21,33,.1);cursor:pointer}
-.cookie__pref span{display:grid;gap:2px;font-size:14px;letter-spacing:0}.cookie__pref small{font-size:12px;color:#6a6264;line-height:1.4}
-.cookie__pref input{flex:none;width:20px;height:20px;accent-color:#3F1521}
-.cookie__actions{display:grid;grid-template-columns:1fr 1fr;gap:8px}.cookie__actions [hidden]{display:none}
-.cookie__actions .button{min-height:44px;padding:0 12px;border-radius:999px!important;font-size:12.5px;letter-spacing:.08em;min-width:0}
-.cookie__actions .button:after,.cookie__actions .button:before{display:none}
-.cookie__accept,.cookie__save{background:#3F1521!important;color:#fff!important;border:1px solid #3F1521!important}
-.cookie__reject{background:#fff!important;color:#3F1521!important;border:1px solid #3F1521!important}
-.cookie__reject{order:1}.cookie__accept{order:2}
-.cookie__actions .cookie__config{order:3;grid-column:1/-1;min-height:0;padding:4px 0 0;border:0!important;background:none!important;color:#3F1521!important;font-size:13px;letter-spacing:0;text-transform:none;text-decoration:underline;text-underline-offset:3px}
-.cookie__save{grid-column:1/-1}
-.cookie__policy{display:inline-block;margin-top:10px;font-size:12px;color:#6a6264;text-decoration:underline;text-underline-offset:3px}
-@media(max-width:749px){.cookie{left:12px;right:12px;bottom:12px;width:auto}.cookie__card{padding:16px 16px 12px}.cookie__text{font-size:12.5px}}
-/* Cookies: igual que ARSNOIR (derecha, Aceptar primero, Ajustes botón grande) */
-.cookie{left:auto!important;right:24px}
-.cookie__reject{order:2!important}.cookie__accept{order:1!important}
-.cookie__actions .cookie__config{order:3!important;grid-column:1/-1;min-height:46px!important;padding:0 12px!important;border:1px solid #3F1521!important;border-radius:999px!important;background:transparent!important;color:#3F1521!important;font-size:12.5px!important;letter-spacing:.12em!important;text-transform:uppercase!important;text-decoration:none!important;font-weight:500}
-.cookie__actions .button{min-height:50px;font-size:13.5px;letter-spacing:.12em;font-weight:600}
-.cookie__title{font-size:20px;letter-spacing:-.02em}
-@media(max-width:749px){.cookie{right:12px!important;left:12px!important}}
+/* ===== Aviso de cookies: idéntico a ARSNOIR ===== */
+#CookieBanner.cookie{position:fixed;z-index:70;left:auto;right:16px;bottom:16px;width:min(400px,calc(100vw - 32px));opacity:0;transform:translateY(16px);transition:opacity .4s,transform .4s;font-family:"Inter Tight",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;color:#0a0a0a;letter-spacing:-.005em}
+#CookieBanner.is-visible{opacity:1;transform:none}
+#CookieBanner .cookie__card{position:relative;padding:24px;border-radius:28px;background:rgba(255,255,255,.62);backdrop-filter:blur(22px) saturate(1.4);-webkit-backdrop-filter:blur(22px) saturate(1.4);border:1px solid rgba(255,255,255,.9);box-shadow:0 30px 70px -30px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.95)}
+#CookieBanner .cookie__close{position:absolute;top:10px;right:10px;z-index:1;display:grid;place-items:center;width:36px;height:36px;padding:0;border:0;border-radius:50%;background:rgba(0,0,0,.06);color:#0a0a0a;cursor:pointer}
+#CookieBanner .cookie__close svg{width:18px;height:18px}
+#CookieBanner .cookie__title{margin:0 0 6px;padding-right:40px;font-weight:700;font-size:20px;line-height:1.6;letter-spacing:-.03em;color:#0a0a0a}
+#CookieBanner .cookie__text{margin:0 0 18px;font-size:14px;line-height:1.55;color:#3d3d3d;letter-spacing:-.005em}
+#CookieBanner .cookie__prefs{display:grid;gap:2px;margin:-6px 0 16px}#CookieBanner .cookie__prefs[hidden]{display:none}
+#CookieBanner .cookie__pref{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:10px 0;border-bottom:1px solid rgba(0,0,0,.08);cursor:pointer}
+#CookieBanner .cookie__pref span{display:grid;gap:2px;font-size:14px}#CookieBanner .cookie__pref small{font-size:12px;color:#5a5a5a;line-height:1.4}
+#CookieBanner .cookie__pref input{flex:none;width:20px;height:20px;accent-color:#0a0a0a}
+#CookieBanner .cookie__actions{display:grid;grid-template-columns:1fr 1fr;gap:8px}#CookieBanner .cookie__actions [hidden]{display:none}
+#CookieBanner .cookie__actions .button{display:flex;align-items:center;justify-content:center;min-width:0;min-height:52px;padding:0 16px;border-radius:999px;font-family:inherit;font-size:16px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;box-shadow:none;cursor:pointer;line-height:1.3;text-align:center}
+#CookieBanner .cookie__actions .button:before,#CookieBanner .cookie__actions .button:after{display:none}
+#CookieBanner .cookie__accept,#CookieBanner .cookie__save{order:1;background:#0a0a0a;color:#fff;border:1px solid #0a0a0a}
+#CookieBanner .cookie__reject{order:2;background:transparent;color:#0a0a0a;border:1px solid #0a0a0a}
+#CookieBanner .cookie__config{order:3;grid-column:1/-1;min-height:46px!important;background:transparent;color:#0a0a0a;border:1px solid #0a0a0a;font-size:12.5px!important;font-weight:500!important}
+#CookieBanner .cookie__save{grid-column:1/-1}
+#CookieBanner .cookie__policy{display:inline-block;margin-top:14px;font-size:13px;color:#6b6b6b;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:749px){
+#CookieBanner.cookie{left:12px;right:12px;bottom:12px;width:auto;transition:none;transform:none}
+#CookieBanner .cookie__card{padding:14px 16px 12px;border-radius:18px}
+#CookieBanner .cookie__close{top:8px;right:8px;width:32px;height:32px}
+#CookieBanner .cookie__title{margin:0 34px 4px 0;font-size:16px;letter-spacing:-.03em}
+#CookieBanner .cookie__text{margin:0 0 12px;font-size:12.5px;line-height:1.45}
+#CookieBanner .cookie__actions .button{min-height:42px!important;padding:0 10px;font-size:12.5px!important;letter-spacing:.06em;font-weight:700!important}
+#CookieBanner .cookie__accept{order:1}
+#CookieBanner .cookie__config{order:2;grid-column:auto}
+#CookieBanner .cookie__actions .cookie__reject{order:3;grid-column:1/-1;justify-self:center;min-height:0!important;padding:4px 6px 0;border:0;background:none;font-size:12.5px!important;font-weight:500!important;letter-spacing:0;text-transform:none;text-decoration:underline;text-underline-offset:3px}
+#CookieBanner .cookie__policy{margin-top:6px;font-size:12px}}
