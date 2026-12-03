@@ -821,3 +821,4 @@ html{scroll-behavior:smooth}
 .oe-pay--cart .oe-pay__t{display:flex;align-items:center;justify-content:center;gap:.6rem;margin:0 0 .8rem;font-size:1.2rem;color:#6a6264;letter-spacing:.04em}
 .oe-pay--cart .oe-pay__list{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem;margin:0;padding:0;list-style:none}
 .oe-pay--cart .oe-pay__list .icon{width:3.4rem;height:2.2rem}
+.product-form__input--pill.oe-swatches input[type=radio]+label{min-width:3.4rem!important;max-width:3.4rem!important;width:3.4rem!important;height:3.4rem!important;padding:0!important;margin-right:1.2rem!important}
