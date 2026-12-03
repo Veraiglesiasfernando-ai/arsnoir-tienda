@@ -852,3 +852,6 @@ img,.media img{transition:none!important}
 #CartDrawer .cart-item__details>.product-option:first-of-type,#CartDrawer .cart-item__details .cart-item__discounted-prices{display:none!important}
 #CartDrawer .cart-item{padding-bottom:2.4rem!important}
 #CartDrawer .cart-item__quantity{margin-top:.6rem}
+/* Menos espacio entre la franja de confianza y "Lo más deseado" */
+.oe-tabs{padding-top:5.6rem!important}
+@media(max-width:749px){.oe-tabs{padding-top:3.6rem!important}}
