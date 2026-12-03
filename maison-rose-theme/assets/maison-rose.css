@@ -342,3 +342,8 @@
 .oe-join__ok{margin-top:1.6rem!important}
 /* Esquinas redondeadas en imágenes de producto y categorías */
 .oe-pc__img,.oe-pc__img img,.card__media,.card__inner,.card .media,.collection-list .card__media,.collage__item .media,.oe-md img{border-radius:14px!important;overflow:hidden}
+/* Píldoras de confianza */
+.oe-tr{display:flex;justify-content:center;gap:1rem;flex-wrap:wrap;padding:2.4rem 2rem;border-bottom:1px solid #ebe8e4}
+.oe-tr__p{display:inline-flex;align-items:center;gap:.8rem;padding:1rem 1.8rem;border:1px solid #e2ded9;border-radius:999px;font-size:1.25rem;letter-spacing:.06em;color:#3F1521;background:#fff}
+.oe-tr__p svg{width:1.9rem;height:1.9rem;color:#808782}
+@media(max-width:749px){.oe-tr{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;scrollbar-width:none;padding:1.6rem}.oe-tr::-webkit-scrollbar{display:none}.oe-tr__p{flex:0 0 auto}}
