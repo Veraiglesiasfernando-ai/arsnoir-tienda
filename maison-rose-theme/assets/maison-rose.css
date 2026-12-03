@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&display=swap');
 /* Oréanne · ajustes finos sobre Dawn */
 .announcement-bar__message{letter-spacing:.08em;font-weight:500;font-size:1.25rem}
 .banner__heading{font-style:normal;letter-spacing:-.01em}
@@ -633,3 +634,31 @@
 }
 /* Cabecera: sin buscar ni iniciar sesión */
 .header__search,details-modal.header__search,.header__icon--account,a.header__icon--account,.header__icons .header__search{display:none!important}
+/* ===== Toque de lujo: titulares con serifa ===== */
+.oe-hs__h,.oe-sp__t b,.oe-sto h2,.oe-in__head h2,.oe-join h2,.oe-g__t,.oe-fq h2,.oe-sh__head h2,.oe-tabs__head h2{font-family:'Cormorant Garamond',Georgia,serif!important;font-weight:500!important;letter-spacing:-.01em!important}
+.oe-hs__h{font-size:clamp(5.2rem,7.5vw,10.4rem)!important;line-height:.95!important}
+.oe-sh__head h2,.oe-tabs__head h2,.oe-fq h2{font-size:clamp(3.4rem,3.8vw,5.2rem)!important;color:#3F1521!important}
+.oe-sto h2,.oe-in__head h2{font-size:clamp(4rem,4.6vw,6.4rem)!important}
+.oe-in__head h2,.oe-sp__t b{font-style:italic}
+.oe-ct__l b{font-family:'Cormorant Garamond',Georgia,serif;font-size:2.6rem;font-weight:500}
+/* ===== Pie de página de marca ===== */
+.footer{background:#2a1a1f!important;color:#F7F5F2!important;position:relative;padding-top:6rem!important;overflow:hidden}
+.footer *{color:inherit}
+.footer a,.footer .list-menu__item--link{color:rgba(247,245,242,.78)!important;text-decoration:none}
+.footer a:hover{color:#fff!important}
+.footer-block__heading{font-size:1.2rem!important;letter-spacing:.3em;text-transform:uppercase;color:#fff!important;font-weight:500}
+.footer .newsletter-form__field-wrapper .field__input{background:transparent;border:1px solid rgba(255,255,255,.4);border-radius:999px;color:#fff}
+.footer .field:after,.footer .field:before{display:none}
+.footer .field__label{color:rgba(255,255,255,.6)!important}
+.footer__content-bottom{border-top:1px solid rgba(255,255,255,.12)!important}
+.footer__copyright,.footer__copyright *{color:rgba(247,245,242,.55)!important;font-size:1.2rem}
+.footer .list-payment__item svg{opacity:.85}
+.footer:after{content:"oréanne";display:block;text-align:center;font-family:Comfortaa,'Jost',sans-serif;font-weight:300;font-size:clamp(8rem,19vw,30rem);line-height:.8;letter-spacing:-.04em;color:rgba(247,245,242,.08);margin:4rem 0 -2rem;pointer-events:none;white-space:nowrap}
+.footer .disclosure__button{color:#fff}
+/* ===== Detalles finos ===== */
+.oe-sh__img,.oe-pc__img,.oe-ct__it,.oe-sp__a,.oe-in__it{box-shadow:0 1px 0 rgba(0,0,0,.02)}
+.oe-sh__head a,.oe-tabs__all{position:relative}
+.oe-sh__head a:after,.oe-tabs__all:after{content:"";position:absolute;left:0;right:0;bottom:-.4rem;height:1px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .35s}
+.oe-sh__head a:hover:after,.oe-tabs__all:hover:after{transform:scaleX(1)}
+html{scroll-behavior:smooth}
+::selection{background:#3F1521;color:#fff}
