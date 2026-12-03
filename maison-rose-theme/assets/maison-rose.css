@@ -631,3 +631,5 @@
 .oe-hs__b{justify-content:center!important}
 .oe-hs__bars{display:none}
 }
+/* Cabecera: sin buscar ni iniciar sesión */
+.header__search,details-modal.header__search,.header__icon--account,a.header__icon--account,.header__icons .header__search{display:none!important}
