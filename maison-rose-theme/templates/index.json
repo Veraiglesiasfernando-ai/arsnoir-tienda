@@ -1,105 +1,5 @@
 {
   "sections": {
-    "cats": {
-      "type": "collection-list",
-      "blocks": {
-        "c1": {
-          "type": "featured_collection",
-          "settings": {
-            "collection": "vestidos"
-          }
-        },
-        "c2": {
-          "type": "featured_collection",
-          "settings": {
-            "collection": "punto"
-          }
-        },
-        "c3": {
-          "type": "featured_collection",
-          "settings": {
-            "collection": "pantalones-y-faldas"
-          }
-        },
-        "c4": {
-          "type": "featured_collection",
-          "settings": {
-            "collection": "chaquetas-y-abrigos"
-          }
-        }
-      },
-      "block_order": [
-        "c1",
-        "c2",
-        "c3",
-        "c4"
-      ],
-      "settings": {
-        "title": "Comprar por categoría",
-        "heading_size": "h1",
-        "image_ratio": "portrait",
-        "columns_desktop": 4,
-        "color_scheme": "scheme-1",
-        "show_view_all": false,
-        "columns_mobile": "2",
-        "swipe_on_mobile": false,
-        "padding_top": 48,
-        "padding_bottom": 24
-      }
-    },
-    "values": {
-      "type": "multicolumn",
-      "blocks": {
-        "v1": {
-          "type": "column",
-          "settings": {
-            "title": "Tejidos agradables",
-            "text": "<p>Prendas que se sienten tan bien como se ven.</p>",
-            "link_label": "",
-            "link": ""
-          }
-        },
-        "v2": {
-          "type": "column",
-          "settings": {
-            "title": "Cortes que favorecen",
-            "text": "<p>Siluetas sencillas para cualquier día.</p>",
-            "link_label": "",
-            "link": ""
-          }
-        },
-        "v3": {
-          "type": "column",
-          "settings": {
-            "title": "Fáciles de combinar",
-            "text": "<p>Una paleta calmada que encaja entre sí.</p>",
-            "link_label": "",
-            "link": ""
-          }
-        }
-      },
-      "block_order": [
-        "v1",
-        "v2",
-        "v3"
-      ],
-      "settings": {
-        "title": "Lo que buscamos en cada prenda",
-        "heading_size": "h1",
-        "image_width": "third",
-        "image_ratio": "adapt",
-        "columns_desktop": 3,
-        "column_alignment": "left",
-        "background_style": "none",
-        "button_label": "",
-        "button_link": "",
-        "color_scheme": "scheme-2",
-        "columns_mobile": "1",
-        "swipe_on_mobile": false,
-        "padding_top": 64,
-        "padding_bottom": 64
-      }
-    },
     "faq": {
       "type": "collapsible-content",
       "blocks": {
@@ -218,50 +118,6 @@
         "show_text_below": false
       }
     },
-    "lookbook": {
-      "type": "collage",
-      "blocks": {
-        "i1": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/oe-home-chaqueta.jpg",
-            "image_padding": false,
-            "color_scheme": "scheme-1"
-          }
-        },
-        "i2": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/oe-home-detalle.jpg",
-            "image_padding": false,
-            "color_scheme": "scheme-1"
-          }
-        },
-        "i3": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/oe-home-regalo.jpg",
-            "image_padding": false,
-            "color_scheme": "scheme-1"
-          }
-        }
-      },
-      "block_order": [
-        "i3",
-        "i1",
-        "i2"
-      ],
-      "settings": {
-        "heading": "El look del momento",
-        "heading_size": "h1",
-        "desktop_layout": "left",
-        "mobile_layout": "collage",
-        "card_styles": "standard",
-        "color_scheme": "scheme-1",
-        "padding_top": 56,
-        "padding_bottom": 24
-      }
-    },
     "newin": {
       "type": "custom-liquid",
       "settings": {
@@ -344,16 +200,33 @@
         "padding_top": 0,
         "padding_bottom": 0
       }
+    },
+    "shop": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "<section class=\"oe-sh\"><div class=\"oe-sh__head\"><h2>Vestida para tu calma</h2><a href=\"/collections/all\">VER TODO ›</a></div><div class=\"oe-sh__row\">{%- for p in collections['all'].products limit: 8 -%}{%- assign big = p.media[1] | default: p.featured_media -%}{%- if big -%}<div class=\"oe-sh__it\"><a class=\"oe-sh__img\" href=\"{{ p.url }}\">{{ big | image_url: width: 900 | image_tag: loading: 'lazy', alt: p.title }}</a><div class=\"oe-sh__card\"><a class=\"oe-sh__th\" href=\"{{ p.url }}\">{{ p.featured_image | image_url: width: 160 | image_tag: loading: 'lazy', alt: '' }}</a><div><p class=\"oe-sh__n\">{{ p.title }}</p><p class=\"oe-sh__p\">{{ p.price | money }}{%- if p.compare_at_price > p.price %} <s>{{ p.compare_at_price | money }}</s>{%- endif -%}</p></div><a class=\"oe-sh__btn\" href=\"{{ p.url }}\">Ver prenda</a></div></div>{%- endif -%}{%- endfor -%}</div></section>",
+        "color_scheme": "scheme-1",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "grid": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "<section class=\"oe-gr\"><div class=\"oe-sh__head\"><h2>Prendas que querrás lucir</h2><a href=\"/collections/all\">VER TODO ›</a></div><div class=\"oe-gr__row\">{%- for p in collections['all'].products limit: 10 -%}<div class=\"oe-pc\"><a class=\"oe-pc__img\" href=\"{{ p.url }}\">{%- if p.featured_image -%}{{ p.featured_image | image_url: width: 700 | image_tag: loading: 'lazy', alt: p.title }}{%- endif -%}{%- if p.collections contains collections['novedades'] -%}<span class=\"oe-pc__badge\">NUEVO</span>{%- endif -%}</a><a class=\"oe-pc__info\" href=\"{{ p.url }}\"><p class=\"oe-pc__n\">{{ p.title }}</p><p class=\"oe-pc__s\">{{ p.type }}</p><p class=\"oe-pc__p\">{%- if p.compare_at_price > p.price -%}<s>{{ p.compare_at_price | money }}</s> {% endif %}{{ p.price | money }}</p></a></div>{%- endfor -%}</div></section>",
+        "color_scheme": "scheme-1",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
     }
   },
   "order": [
     "hs",
-    "trust",
     "newin",
-    "cats",
+    "shop",
     "editorial",
-    "values",
-    "lookbook",
+    "grid",
+    "trust",
     "story2",
     "guarantees",
     "faq",
