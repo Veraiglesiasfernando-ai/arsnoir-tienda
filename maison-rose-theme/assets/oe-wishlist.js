@@ -205,3 +205,14 @@
   if(document.readyState!=='loading')build();else document.addEventListener('DOMContentLoaded',build);
   new MutationObserver(function(){var d=document.querySelector('#CartDrawer');if(d&&d.querySelector('.drawer__cart-items-wrapper')&&!d.querySelector('.oe-up'))setTimeout(build,250)}).observe(document.documentElement,{childList:true,subtree:true});
 })();
+/* Carrusel #VisteTuCalma: la tarjeta del centro se agranda */
+(function(){
+  function init(){document.querySelectorAll('[data-oe-dr]').forEach(function(r){if(r.dataset.ok)return;r.dataset.ok=1;
+    var its=[].slice.call(r.children);
+    function upd(){var c=r.scrollLeft+r.clientWidth/2,best=null,bd=1e9;its.forEach(function(it){var m=it.offsetLeft+it.offsetWidth/2,dd=Math.abs(m-c);if(dd<bd){bd=dd;best=it}});its.forEach(function(it){it.classList.toggle('is-c',it===best)})}
+    var t;r.addEventListener('scroll',function(){cancelAnimationFrame(t);t=requestAnimationFrame(upd)},{passive:true});
+    var mid=its[Math.floor(its.length/2)];if(mid)r.scrollLeft=mid.offsetLeft-(r.clientWidth-mid.offsetWidth)/2;upd();
+    its.forEach(function(it){it.addEventListener('click',function(e){if(!it.classList.contains('is-c')&&!e.target.closest('.oe-dr__btn')){e.preventDefault();r.scrollTo({left:it.offsetLeft-(r.clientWidth-it.offsetWidth)/2,behavior:'smooth'})}})})
+  })}
+  if(document.readyState!=='loading')init();else document.addEventListener('DOMContentLoaded',init);window.addEventListener('load',init);
+})();
