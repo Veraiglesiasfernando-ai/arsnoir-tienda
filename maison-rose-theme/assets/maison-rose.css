@@ -840,3 +840,7 @@ img,.media img{transition:none!important}
 .oe-dr__row{padding-left:max(4vw,2rem)!important;padding-right:max(4vw,2rem)!important;scroll-padding-left:max(4vw,2rem)}
 .oe-dr__it{scroll-snap-align:start!important}
 @media(max-width:749px){.oe-dr__row{padding-left:1.6rem!important;padding-right:1.6rem!important;scroll-padding-left:1.6rem}}
+/* #VisteTuCalma: la tarjeta sí crece al pasar el cursor o pulsar */
+.oe-dr__row{padding-top:3rem!important;padding-bottom:3rem!important}
+.oe-dr__it{transition:transform .35s cubic-bezier(.2,.8,.2,1)!important;transform-origin:center center}
+.oe-dr__it:hover,.oe-dr__it.is-p{transform:scale(1.05)!important;z-index:2}
