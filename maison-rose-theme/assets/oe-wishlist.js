@@ -267,7 +267,7 @@ if(document.readyState!=='loading')add();else document.addEventListener('DOMCont
       function variant(){return p.variants.find(function(v){return v.options.every(function(o,i){return o===sel[i]})})}
       function render(){
         var v=variant(),img=(v&&v.featured_image&&v.featured_image.src)||p.featured_image;
-        var opts=p.options.filter(function(o){return !(o.values.length===1&&o.values[0]==='Default Title')}).map(function(o,i){
+        var opts=p.options.filter(function(o){return !(o.values.length===1&&o.values[0]==='Default Title')}).sort(function(a,b){return isColor(b.name)-isColor(a.name)}).map(function(o,i){
           var idx=p.options.indexOf(o),col=isColor(o.name);
           return '<div class="oe-qa__opt"><p><b>'+o.name.toUpperCase()+'</b><span>'+sel[idx]+'</span></p><div class="'+(col?'oe-qa__sw':'oe-qa__sz')+'">'+o.values.map(function(val){
             var on=sel[idx]===val,c=MAP[val.toLowerCase()]||'#ddd';
