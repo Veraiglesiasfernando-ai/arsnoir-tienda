@@ -523,3 +523,20 @@
 .oe-ct3{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.2rem;text-align:center;color:#1d1416}
 .oe-ct3 div{display:flex;flex-direction:column;align-items:center;gap:.8rem}
 .oe-ct3 span{font-size:1.25rem;line-height:1.35}
+/* Ajustes carrito tras captura */
+.oe-ok{width:28px;height:28px;border-radius:50%;background:#3F1521;display:grid;place-items:center;flex:none}
+.drawer__heading{font-size:1.35rem!important;letter-spacing:.14em}
+.drawer__header{padding:1.6rem 2.4rem!important}
+#CartDrawer .cart-item__name{font-size:1.5rem!important;font-weight:500!important;line-height:1.3;letter-spacing:0}
+#CartDrawer .cart-item__details>div.product-option:first-of-type{display:none}
+#CartDrawer .cart-item__totals .price{font-size:1.45rem;font-weight:500}
+#CartDrawer .cart-item{padding:1.8rem 0}
+#CartDrawer .cart-item__image{height:11rem}
+#CartDrawer .drawer__cart-items-wrapper{padding-bottom:1rem}
+.drawer__footer{box-shadow:0 -6px 16px rgba(29,20,22,.05)}
+.oe-cc{border-top:1px solid #ece7e2;margin-top:0}
+.oe-cc summary{padding:1.5rem 0;font-size:1.4rem}
+#CartDrawer .totals__total{font-size:1.5rem}
+#CartDrawer .totals__total-value{font-size:1.6rem}
+#CartDrawer .tax-note{font-size:1.15rem;color:#6a6264}
+.oe-ct3{margin-top:1.8rem}.oe-ct3 svg{width:24px;height:24px}.oe-ct3 span{font-size:1.15rem}

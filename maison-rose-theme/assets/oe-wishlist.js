@@ -153,7 +153,7 @@
     var row=d.querySelector('.oe-cs');
     if(c.item_count===0){if(row)row.remove()}else{
       if(!row){row=document.createElement('div');row.className='oe-cs';hd&&hd.insertAdjacentElement('afterend',row)}
-      row.innerHTML=ring(p)+'<span>'+(left>0?'Te faltan <b>'+fmt(left)+'</b> para el envío gratis':'¡Ya tienes <b>envío gratis</b> a España!')+'</span>';}
+      row.innerHTML=(left>0?ring(p):'<span class="oe-ok"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#fff" stroke-width="2.4"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>')+'<span>'+(left>0?'Te faltan <b>'+fmt(left)+'</b> para el envío gratis':'¡Ya tienes <b>envío gratis</b> a España!')+'</span>';}
     var ft=d.querySelector('.drawer__footer');
     if(ft&&!ft.querySelector('.oe-cc')){var cc=document.createElement('details');cc.className='oe-cc';
       cc.innerHTML='<summary>¿Tienes un código?<i></i></summary><form class="oe-cc__f"><input type="text" placeholder="Código de descuento" autocomplete="off" required><button>Aplicar</button></form><p class="oe-cc__m"></p>';
