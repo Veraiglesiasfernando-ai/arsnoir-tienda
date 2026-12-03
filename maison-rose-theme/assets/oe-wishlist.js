@@ -140,3 +140,32 @@
   document.addEventListener('DOMContentLoaded',render);if(document.readyState!=='loading')render();
   new MutationObserver(function(){var d=document.querySelector('#CartDrawer');if(d&&!d.querySelector('.oe-fs-wrap'))render()}).observe(document.documentElement,{childList:true,subtree:true});
 })();
+/* Carrito lateral estilo referencia: envío con anillo, código y confianza */
+(function(){
+  var GOAL=5500;
+  function fmt(c){return (c/100).toFixed(2).replace('.',',')+' €'}
+  function ring(p){var r=11,C=2*Math.PI*r;return '<svg class="oe-ring" viewBox="0 0 28 28" width="28" height="28"><circle cx="14" cy="14" r="'+r+'" fill="none" stroke="#eadfe2" stroke-width="3"/><circle cx="14" cy="14" r="'+r+'" fill="none" stroke="#3F1521" stroke-width="3" stroke-linecap="round" stroke-dasharray="'+C+'" stroke-dashoffset="'+(C*(1-p))+'" transform="rotate(-90 14 14)"/></svg>'}
+  var ico={heart:'<path d="M12 20s-7-4.4-9-9a5 5 0 019-3 5 5 0 019 3c-2 4.6-9 9-9 9z"/>',ret:'<path d="M4 9h11a5 5 0 010 10H9"/><path d="M8 5L4 9l4 4"/>',lock:'<rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 018 0v3"/>'};
+  function sv(k){return '<svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.3">'+ico[k]+'</svg>'}
+  function paint(c){
+    var d=document.querySelector('#CartDrawer');if(!d)return;
+    d.querySelectorAll('.oe-fs-wrap').forEach(function(x){x.remove()});
+    var hd=d.querySelector('.drawer__header'),left=GOAL-c.total_price,p=Math.min(1,c.total_price/GOAL);
+    var row=d.querySelector('.oe-cs');
+    if(c.item_count===0){if(row)row.remove()}else{
+      if(!row){row=document.createElement('div');row.className='oe-cs';hd&&hd.insertAdjacentElement('afterend',row)}
+      row.innerHTML=ring(p)+'<span>'+(left>0?'Te faltan <b>'+fmt(left)+'</b> para el envío gratis':'¡Ya tienes <b>envío gratis</b> a España!')+'</span>';}
+    var ft=d.querySelector('.drawer__footer');
+    if(ft&&!ft.querySelector('.oe-cc')){var cc=document.createElement('details');cc.className='oe-cc';
+      cc.innerHTML='<summary>¿Tienes un código?<i></i></summary><form class="oe-cc__f"><input type="text" placeholder="Código de descuento" autocomplete="off" required><button>Aplicar</button></form><p class="oe-cc__m"></p>';
+      ft.insertBefore(cc,ft.firstChild);
+      cc.querySelector('form').addEventListener('submit',function(e){e.preventDefault();var v=this.querySelector('input').value.trim(),m=cc.querySelector('.oe-cc__m');if(!v)return;m.textContent='Aplicando…';
+        fetch('/cart/update.js',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({discount:v})}).then(function(r){return r.json()}).then(function(k){var ok=(k.discount_codes||[]).some(function(x){return x.code.toLowerCase()===v.toLowerCase()&&x.applicable});m.textContent=ok?'Código aplicado ✓':'Este código no es válido para tu carrito';if(ok)location.reload()}).catch(function(){m.textContent='No se pudo aplicar, inténtalo en el pago'})});}
+    var ctas=d.querySelector('.cart__ctas');
+    if(ctas&&!d.querySelector('.oe-ct3')){var t=document.createElement('div');t.className='oe-ct3';t.innerHTML='<div>'+sv('ret')+'<span>Devoluciones<br>en 14 días</span></div><div>'+sv('lock')+'<span>Pago<br>seguro</span></div><div>'+sv('heart')+'<span>Envío desde<br>Europa</span></div>';ctas.insertAdjacentElement('afterend',t)}
+  }
+  function go(){fetch('/cart.js').then(function(r){return r.json()}).then(paint).catch(function(){})}
+  var of=window.fetch;window.fetch=function(){var a=arguments,u=String(a[0]&&a[0].url||a[0]);return of.apply(this,a).then(function(r){if(/\/cart\/(add|change|update|clear)/.test(u)&&!/update\.js/.test(u))setTimeout(go,400);return r})};
+  if(document.readyState!=='loading')go();else document.addEventListener('DOMContentLoaded',go);
+  new MutationObserver(function(){var d=document.querySelector('#CartDrawer');if(d&&d.querySelector('.drawer__header')&&!d.querySelector('.oe-cs,.drawer.is-empty')&&!d.dataset.oeb){d.dataset.oeb=1;setTimeout(function(){delete d.dataset.oeb;go()},200)}}).observe(document.documentElement,{childList:true,subtree:true});
+})();
