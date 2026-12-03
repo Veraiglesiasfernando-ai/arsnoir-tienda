@@ -80,6 +80,15 @@
         "padding_top": 0,
         "padding_bottom": 0
       }
+    },
+    "trust": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "<div class=\"oe-tr\"><span class=\"oe-tr__p\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" aria-hidden=\"true\"><path d=\"M3 7h11v9H3zM14 10h4l3 3v3h-7\"/><circle cx=\"7\" cy=\"17\" r=\"1.6\"/><circle cx=\"17\" cy=\"17\" r=\"1.6\"/></svg>Envío desde Europa</span><span class=\"oe-tr__p\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" aria-hidden=\"true\"><path d=\"M4 9h11a5 5 0 010 10H9\"/><path d=\"M8 5L4 9l4 4\"/></svg>Devoluciones en 14 días</span><span class=\"oe-tr__p\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" aria-hidden=\"true\"><rect x=\"5\" y=\"10\" width=\"14\" height=\"10\" rx=\"1\"/><path d=\"M8 10V7a4 4 0 018 0v3\"/></svg>Pago 100 % seguro</span><span class=\"oe-tr__p\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" aria-hidden=\"true\"><rect x=\"4\" y=\"9\" width=\"16\" height=\"11\"/><path d=\"M4 13h16M12 9v11M12 9c-2-4-6-3-5 0M12 9c2-4 6-3 5 0\"/></svg>10 % en tu primer pedido</span></div>",
+        "color_scheme": "scheme-1",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
     }
   },
   "order": [
@@ -91,6 +100,7 @@
     "cats2",
     "insp",
     "faqx",
+    "trust",
     "joindark"
   ]
 }

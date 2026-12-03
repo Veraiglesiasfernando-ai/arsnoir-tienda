@@ -855,3 +855,8 @@ img,.media img{transition:none!important}
 /* Menos espacio entre la franja de confianza y "Lo más deseado" */
 .oe-tabs{padding-top:5.6rem!important}
 @media(max-width:749px){.oe-tabs{padding-top:3.6rem!important}}
+/* Aún menos espacio sobre "Lo más deseado" */
+.oe-tabs{padding-top:3.6rem!important}
+@media(max-width:749px){.oe-tabs{padding-top:2.4rem!important}}
+/* Franja de confianza encima de la newsletter */
+[id*="__trust"] .oe-tr{border-top:1px solid #e2ded9!important}
