@@ -282,3 +282,30 @@
 }
 /* Hero móvil: texto debajo, limpio */
 @media screen and (max-width:749px){[id$="__hero"] .banner__box{background:#fff!important;padding:2.8rem 2rem 3.2rem!important}[id$="__hero"] .banner__heading{color:#3F1521!important;text-shadow:none!important;font-size:3rem!important}[id$="__hero"] .banner__text{color:#5b5557!important;text-shadow:none!important}[id$="__hero"] .banner__media:after{display:none}[id$="__hero"] .banner__buttons .button{background:#3F1521!important;color:#fff!important}}
+/* Círculos de categorías (tipo stories) */
+.oe-circ{padding:1.8rem 0 1.4rem;border-bottom:1px solid #ececea}
+.oe-circ__row{display:flex;gap:2rem;overflow-x:auto;padding:0 max(4vw,1.6rem);scrollbar-width:none;justify-content:center}
+.oe-circ__row::-webkit-scrollbar{display:none}
+.oe-circ__i{flex:0 0 auto;display:flex;flex-direction:column;align-items:center;gap:.8rem;text-decoration:none;color:#2a1a1f;width:9.6rem}
+.oe-circ__img{width:8.4rem;height:8.4rem;border-radius:50%!important;overflow:hidden;background:#F2F2F0;border:1px solid #ececea}
+.oe-circ__img img{width:100%;height:100%;object-fit:cover;object-position:center 20%;border-radius:50%}
+.oe-circ__t{font-size:1.35rem;white-space:nowrap}
+@media(max-width:749px){
+.oe-circ__row{justify-content:flex-start;gap:1.4rem}
+.oe-circ__i{width:7.6rem}.oe-circ__img{width:7rem;height:7rem}.oe-circ__t{font-size:1.25rem}
+/* Hero móvil: una foto grande */
+[id$="__hero"] .banner__media+.banner__media{display:none!important}
+[id$="__hero"] .banner__media{width:100%!important}
+[id$="__hero"] .banner__media img{object-position:center 30%}
+[id$="__hero"] .banner{min-height:0}
+[id$="__hero"] .banner__media{height:62vh!important;position:relative!important}
+/* Carrusel: tarjeta grande como la referencia */
+.oe-pc{flex:0 0 82%!important}
+.oe-pc__img{aspect-ratio:3/4.2}
+.oe-pc__n{font-size:1.8rem!important;margin-top:.4rem}
+.oe-pc__p{font-size:1.6rem}
+.oe-tabs__head h2{font-size:3rem!important}
+.oe-tabs__bar button{font-size:1.4rem!important;letter-spacing:.06em}
+/* Ocultar secciones de categorías duplicadas en móvil */
+[id$="__cats"]{display:none}
+}
