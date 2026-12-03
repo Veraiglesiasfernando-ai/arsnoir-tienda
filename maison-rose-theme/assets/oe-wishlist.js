@@ -112,7 +112,7 @@
       if(h.dataset.ok)return;h.dataset.ok=1;
       var s=h.querySelectorAll('.oe-hs__s'),b=h.querySelectorAll('.oe-hs__bars button'),i=0,t;
       var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      function go(n){var prev=s[i];i=(n+s.length)%s.length;if(prev!==s[i]){s[i].classList.add('is-on');setTimeout(function(){prev.classList.remove('is-on')},900)}else s[i].classList.add('is-on');
+      function go(n){var prev=s[i];i=(n+s.length)%s.length;if(prev!==s[i]){prev.style.zIndex=0;s[i].style.zIndex=1;s[i].classList.add('is-on');setTimeout(function(){prev.classList.remove('is-on')},900)}else s[i].classList.add('is-on');
         b.forEach(function(x,k){x.classList.toggle('is-done',k<i);x.classList.remove('is-on');});void b[i].offsetWidth;b[i].classList.add('is-on');
         clearTimeout(t);if(!reduce)t=setTimeout(function(){go(i+1)},6000)}
       b.forEach(function(x,k){x.addEventListener('click',function(){go(k)})});
