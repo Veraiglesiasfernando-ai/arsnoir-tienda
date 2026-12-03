@@ -811,3 +811,4 @@ html{scroll-behavior:smooth}
 #CookieBanner .cookie__pref input{accent-color:#3F1521}
 @media(max-width:749px){#CookieBanner .cookie__actions .button{font-size:12.5px!important;min-height:44px!important}#CookieBanner .cookie__actions .cookie__reject{border:0!important;min-height:0!important;text-transform:none;letter-spacing:0!important;text-decoration:underline}}
 #shopify-pc__banner,#shopify-pc__prefs{display:none!important}
+@media(max-width:749px){cart-drawer.drawer,cart-drawer{height:100dvh!important;max-height:100dvh!important;overflow:hidden!important}#CartDrawer{height:100%}#CartDrawer .drawer__inner{height:100dvh!important;max-height:100dvh!important;overflow:hidden!important}#CartDrawer cart-drawer-items{flex:1 1 auto;overflow-y:auto!important;min-height:0}#CartDrawer .drawer__footer{flex:none}}
