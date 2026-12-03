@@ -870,3 +870,13 @@ img,.media img{transition:none!important}
 .oe-dr{padding-top:4.8rem!important;padding-bottom:3.2rem!important}
 .oe-fq{padding-top:4.8rem!important;padding-bottom:4.8rem!important}
 @media(max-width:749px){.oe-sh,.oe-gr{padding-top:3.2rem!important;padding-bottom:2.4rem!important}[id*="__cats2"] .oe-ct,.oe-dr,.oe-fq{padding-top:3.2rem!important;padding-bottom:3.2rem!important}}
+/* Menú lateral en tarjetas */
+#menu-drawer .menu-drawer__menu{display:none!important}
+.oe-mc{padding:1.6rem 1.6rem .4rem}
+.oe-mc__h{margin:0 0 1.4rem .4rem;font-size:2.6rem;font-weight:600;letter-spacing:-.02em;color:#1d1416}
+.oe-mc__it{display:grid;grid-template-columns:6.4rem 1fr auto;align-items:center;gap:1.6rem;background:#F5F3F1;border-radius:12px;padding:1.4rem 1.6rem;margin-bottom:1rem;text-decoration:none;color:#1d1416}
+.oe-mc__it img{width:6.4rem;height:6.4rem;object-fit:cover;border-radius:8px;display:block}
+.oe-mc__it b{display:block;font-size:1.8rem;font-weight:600;letter-spacing:-.01em;line-height:1.2}
+.oe-mc__it small{display:block;margin-top:.3rem;font-size:1.35rem;color:#6a6264;letter-spacing:0;line-height:1.3}
+.oe-mc__it i{font-style:normal;font-size:2.4rem;color:#1d1416;line-height:1}
+.oe-mc__it:active,.oe-mc__it:hover{background:#EFEBE8}

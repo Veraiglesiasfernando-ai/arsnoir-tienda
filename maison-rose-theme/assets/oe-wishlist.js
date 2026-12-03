@@ -231,3 +231,16 @@
 /* Enlace «Configurar cookies» en el pie */
 (function(){function add(){var f=document.querySelector('.footer__copyright')||document.querySelector('.footer__content-bottom');if(!f||f.querySelector('.oe-ck'))return;var a=document.createElement('a');a.href='#cookies';a.className='oe-ck';a.setAttribute('data-cookie-open','');a.textContent='Configurar cookies';f.appendChild(a)}
 if(document.readyState!=='loading')add();else document.addEventListener('DOMContentLoaded',add)})();
+/* Menú lateral: categorías en tarjetas con foto (estilo referencia) */
+(function(){
+  var F='https://cdn.shopify.com/s/files/1/1110/1539/5662/files/';
+  var cats=[['Novedades','Lo último de la colección','novedades','oreanne-sena-169.jpg'],['Vestidos','Para cualquier momento del día','vestidos','oreanne-hero-1.jpg'],['Punto','Suave, cálido y fácil de llevar','punto','oreanne-punto-granate.jpg'],['Chaquetas y abrigos','Para los días de frío','chaquetas-y-abrigos','oreanne-chaqueta-cama.jpg'],['Pantalones y faldas','Cortes que favorecen','pantalones-y-faldas','oreanne-hero-banco.jpg'],['Básicos','Prendas que combinan con todo','basicos','oreanne-terraza-hotel.jpg']];
+  function build(){
+    var nav=document.querySelector('#menu-drawer .menu-drawer__navigation');
+    if(!nav||nav.querySelector('.oe-mc'))return;
+    var w=document.createElement('div');w.className='oe-mc';
+    w.innerHTML='<p class="oe-mc__h">Comprar</p>'+cats.map(function(c){return '<a class="oe-mc__it" href="/collections/'+c[2]+'"><img src="'+F+c[3]+'?width=200" alt="" loading="lazy"><span><b>'+c[0]+'</b><small>'+c[1]+'</small></span><i aria-hidden="true">›</i></a>'}).join('');
+    nav.insertBefore(w,nav.firstChild);
+  }
+  if(document.readyState!=='loading')build();else document.addEventListener('DOMContentLoaded',build);
+})();
