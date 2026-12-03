@@ -712,3 +712,7 @@ html{scroll-behavior:smooth}
 .oe-wb__tx b{font-size:1.45rem!important;white-space:nowrap}
 .oe-wb__tx small{font-size:1.15rem!important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .oe-wb__go{font-size:1.35rem!important}
+/* Carrusel: todas iguales; solo crece al pasar el cursor o al pulsar */
+.oe-dr__it{transform:none!important}
+.oe-dr__it:hover,.oe-dr__it.is-p{transform:scale(1.05)!important;z-index:2}
+.oe-dr__row{padding-top:3rem!important;align-items:stretch}
