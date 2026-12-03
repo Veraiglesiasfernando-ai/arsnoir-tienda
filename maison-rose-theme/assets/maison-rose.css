@@ -672,3 +672,12 @@ html{scroll-behavior:smooth}
 [id*="__cats2"] .oe-ct{padding-top:8rem!important;padding-bottom:8rem!important}
 @media(max-width:749px){.oe-bn{padding:1rem .8rem}.oe-bn__a{height:62vh;min-height:42rem;border-radius:14px}.oe-bn__t em{font-size:1.4rem}
 .oe-tabs,.oe-sh,.oe-gr{padding-top:5rem!important;padding-bottom:4rem!important}}
+/* Banner bienvenida en ficha (estilo ARSNOIR, colores Oréanne) */
+.oe-wb{display:flex;align-items:center;gap:1.8rem;background:#F3E9EB;padding:1.8rem 2.2rem;margin:0 0 1.6rem;text-decoration:none;color:#3F1521;border-radius:4px}
+.oe-wb__tag{background:#3F1521;color:#fff;font-weight:600;font-size:1.8rem;padding:.7rem 1.4rem;white-space:nowrap;letter-spacing:0}
+.oe-wb__tx{display:flex;flex-direction:column;gap:.3rem;flex:1;min-width:0}
+.oe-wb__tx b{font-size:1.7rem;font-weight:600;color:#3F1521}
+.oe-wb__tx small{font-size:1.35rem;color:#6a4a52}
+.oe-wb__go{font-weight:600;font-size:1.55rem;color:#7a3a4a;white-space:nowrap;transition:transform .2s}
+.oe-wb:hover .oe-wb__go{transform:translateX(3px)}
+@media(max-width:749px){.oe-wb{gap:1.2rem;padding:1.4rem 1.4rem}.oe-wb__tag{font-size:1.5rem;padding:.6rem 1rem}.oe-wb__tx b{font-size:1.45rem}.oe-wb__tx small{font-size:1.15rem}.oe-wb__go{font-size:1.3rem}}
