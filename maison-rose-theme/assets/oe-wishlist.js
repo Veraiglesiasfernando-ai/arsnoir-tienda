@@ -47,7 +47,7 @@
       '<div class="oe-md__cards">'+
       '<a class="oe-md__card" href="/collections/novedades" style="background-image:url(https://cdn.shopify.com/s/files/1/1110/1539/5662/files/oreanne-coche-punto.jpg?v=1796255128&width=600)"><span>Novedades</span></a>'+
       '<a class="oe-md__card" href="/collections/punto" style="background-image:url(https://cdn.shopify.com/s/files/1/1110/1539/5662/files/oreanne-hero-2.jpg?v=1796236319&width=600)"><span>La colección de punto</span></a>'+
-      '</div><div class="oe-md__foot"><a href="/pages/preguntas-frecuentes">Ayuda</a><a href="/account">Iniciar sesión</a></div>';
+      '</div><div class="oe-md__foot"><a href="/pages/ayuda">Ayuda</a><a href="/account">Iniciar sesión</a></div>';
     nav.appendChild(d);
   }
   if(document.readyState!=='loading')build();else document.addEventListener('DOMContentLoaded',build);
@@ -301,7 +301,7 @@ if(document.readyState!=='loading')add();else document.addEventListener('DOMCont
     var cur=(window.Shopify&&Shopify.locale)||'es';var c=L.find(function(x){return x[0].toLowerCase()===cur.toLowerCase()})||L[0];
     var path=location.pathname.replace(/^\/(en|fr|de|it|nl|pt-pt)(?=\/|$)/i,'')||'/';
     var bar=document.createElement('div');bar.className='oe-top';
-    bar.innerHTML='<div class="oe-top__in"><a href="/pages/contacto">Ayuda</a><span class="oe-top__sep"></span><details class="oe-top__loc"><summary><span class="oe-top__flag">'+c[1]+'</span>'+(c[0]==='es'?'España':c[2])+' (EUR €)<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 9l6 6 6-6"/></svg></summary><ul>'+L.map(function(x){var href=(x[0]==='es'?'':'/'+x[0].toLowerCase())+path+location.search;return '<li><a href="'+href+'"'+(x===c?' aria-current="true"':'')+'><span class="oe-top__flag">'+x[1]+'</span>'+x[3]+'</a></li>'}).join('')+'</ul></details></div>';
+    bar.innerHTML='<div class="oe-top__in"><a href="/pages/ayuda">Ayuda</a><span class="oe-top__sep"></span><details class="oe-top__loc"><summary><span class="oe-top__flag">'+c[1]+'</span>'+(c[0]==='es'?'España':c[2])+' (EUR €)<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 9l6 6 6-6"/></svg></summary><ul>'+L.map(function(x){var href=(x[0]==='es'?'':'/'+x[0].toLowerCase())+path+location.search;return '<li><a href="'+href+'"'+(x===c?' aria-current="true"':'')+'><span class="oe-top__flag">'+x[1]+'</span>'+x[3]+'</a></li>'}).join('')+'</ul></details></div>';
     hg.parentNode.insertBefore(bar,hg);
     document.addEventListener('click',function(e){var d=bar.querySelector('details');if(d.open&&!d.contains(e.target))d.removeAttribute('open')});
   }
