@@ -1,66 +1,5 @@
 {
   "sections": {
-    "faq": {
-      "type": "collapsible-content",
-      "blocks": {
-        "q1": {
-          "type": "collapsible_row",
-          "settings": {
-            "heading": "¿Cuánto tarda el envío?",
-            "icon": "truck",
-            "row_content": "<p>Enviamos desde Europa. Verás el plazo estimado antes de pagar y te mandaremos el seguimiento por correo.</p>",
-            "page": ""
-          }
-        },
-        "q2": {
-          "type": "collapsible_row",
-          "settings": {
-            "heading": "¿Puedo devolver o cambiar una prenda?",
-            "icon": "return",
-            "row_content": "<p>Sí. Tienes 14 días desde que recibes el pedido. Todos los detalles están en nuestra política de devoluciones.</p>",
-            "page": ""
-          }
-        },
-        "q3": {
-          "type": "collapsible_row",
-          "settings": {
-            "heading": "¿Cómo elijo mi talla?",
-            "icon": "ruler",
-            "row_content": "<p>Cada prenda tiene su guía de tallas. Si dudas entre dos, escríbenos y te ayudamos.</p>",
-            "page": ""
-          }
-        },
-        "q4": {
-          "type": "collapsible_row",
-          "settings": {
-            "heading": "¿Cómo os contacto?",
-            "icon": "chat_bubble",
-            "row_content": "<p>Escríbenos a hola@oreanne.com. Te respondemos lo antes posible.</p>",
-            "page": ""
-          }
-        }
-      },
-      "block_order": [
-        "q1",
-        "q2",
-        "q3",
-        "q4"
-      ],
-      "settings": {
-        "caption": "",
-        "heading": "Preguntas frecuentes",
-        "heading_size": "h1",
-        "heading_alignment": "left",
-        "layout": "none",
-        "container_color_scheme": "scheme-2",
-        "color_scheme": "scheme-1",
-        "open_first_collapsible_row": false,
-        "image_ratio": "adapt",
-        "desktop_layout": "image_second",
-        "padding_top": 64,
-        "padding_bottom": 64
-      }
-    },
     "guarantees": {
       "type": "custom-liquid",
       "settings": {
@@ -70,106 +9,11 @@
         "padding_bottom": 0
       }
     },
-    "editorial": {
-      "type": "image-banner",
-      "blocks": {
-        "h": {
-          "type": "heading",
-          "settings": {
-            "heading": "La colección de otoño",
-            "heading_size": "h1"
-          }
-        },
-        "t": {
-          "type": "text",
-          "settings": {
-            "text": "Punto suave, tonos tierra y París de fondo.",
-            "text_style": "subtitle"
-          }
-        },
-        "b": {
-          "type": "buttons",
-          "settings": {
-            "button_label_1": "Ver Novedades",
-            "button_link_1": "shopify://collections/novedades",
-            "button_style_secondary_1": false,
-            "button_label_2": "",
-            "button_link_2": "",
-            "button_style_secondary_2": false
-          }
-        }
-      },
-      "block_order": [
-        "h",
-        "t",
-        "b"
-      ],
-      "settings": {
-        "image": "shopify://shop_images/oreanne-coche-punto.jpg",
-        "image_overlay_opacity": 20,
-        "image_height": "large",
-        "desktop_content_position": "bottom-center",
-        "show_text_box": false,
-        "image_behavior": "none",
-        "desktop_content_alignment": "center",
-        "color_scheme": "scheme-3",
-        "mobile_content_alignment": "center",
-        "stack_images_on_mobile": false,
-        "show_text_below": false
-      }
-    },
     "newin": {
       "type": "custom-liquid",
       "settings": {
         "custom_liquid": "<div class=\"oe-tabs\" data-oe-tabs><div class=\"oe-tabs__head\"><h2>Lo más deseado</h2><div class=\"oe-tabs__nav\"><button type=\"button\" data-oe-prev aria-label=\"Anterior\">‹</button><button type=\"button\" data-oe-next aria-label=\"Siguiente\">›</button></div></div><div class=\"oe-tabs__bar\" role=\"tablist\"><button type=\"button\" role=\"tab\" data-oe-tab=\"novedades\" aria-selected=\"true\">Novedades</button><button type=\"button\" role=\"tab\" data-oe-tab=\"punto\" aria-selected=\"false\">Punto</button><button type=\"button\" role=\"tab\" data-oe-tab=\"chaquetas-y-abrigos\" aria-selected=\"false\">Chaquetas</button><button type=\"button\" role=\"tab\" data-oe-tab=\"pantalones-y-faldas\" aria-selected=\"false\">Pantalones</button><button type=\"button\" role=\"tab\" data-oe-tab=\"basicos\" aria-selected=\"false\">Básicos</button></div><div class=\"oe-tabs__panel\" data-oe-panel=\"novedades\"><div class=\"oe-tabs__row\">{%- for p in collections['novedades'].products limit: 10 -%}<div class=\"oe-pc\"><a class=\"oe-pc__img\" href=\"{{ p.url }}\">{%- if p.featured_image -%}{{ p.featured_image | image_url: width: 700 | image_tag: loading: 'lazy', alt: p.title }}{%- endif -%}{%- if p.collections contains collections['novedades'] -%}<span class=\"oe-pc__badge\">NUEVO</span>{%- endif -%}{%- if p.compare_at_price > p.price -%}<span class=\"oe-pc__badge oe-pc__badge--r\">-{{ p.compare_at_price | minus: p.price | times: 100 | divided_by: p.compare_at_price }} %</span>{%- endif -%}</a>{%- if p.available and p.variants.size == 1 -%}<form method=\"post\" action=\"/cart/add\" class=\"oe-pc__add\"><input type=\"hidden\" name=\"id\" value=\"{{ p.variants.first.id }}\"><button type=\"submit\" aria-label=\"Añadir al carrito\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"><path d=\"M3 4h2l2.2 10.2a1.5 1.5 0 0 0 1.5 1.2h8.6a1.5 1.5 0 0 0 1.5-1.1L21 8H6\"/><circle cx=\"9.5\" cy=\"19.5\" r=\"1.2\"/><circle cx=\"17\" cy=\"19.5\" r=\"1.2\"/></svg></button></form>{%- else -%}<a class=\"oe-pc__add\" href=\"{{ p.url }}\" aria-label=\"Elegir talla\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"><path d=\"M3 4h2l2.2 10.2a1.5 1.5 0 0 0 1.5 1.2h8.6a1.5 1.5 0 0 0 1.5-1.1L21 8H6\"/><circle cx=\"9.5\" cy=\"19.5\" r=\"1.2\"/><circle cx=\"17\" cy=\"19.5\" r=\"1.2\"/></svg></a>{%- endif -%}<a class=\"oe-pc__info\" href=\"{{ p.url }}\"><p class=\"oe-pc__n\">{{ p.title }}</p><p class=\"oe-pc__s\">{{ p.type | default: 'Novedades' }}</p><p class=\"oe-pc__p\">{%- if p.compare_at_price > p.price -%}<s>{{ p.compare_at_price | money }}</s> {% endif %}{{ p.price | money }}</p></a></div>{%- else -%}<p class=\"oe-tabs__e\">Pronto habrá prendas aquí.</p>{%- endfor -%}</div><a class=\"oe-tabs__all\" href=\"/collections/novedades\">Ver todo novedades ›</a></div><div class=\"oe-tabs__panel\" data-oe-panel=\"punto\" hidden><div class=\"oe-tabs__row\">{%- for p in collections['punto'].products limit: 10 -%}<div class=\"oe-pc\"><a class=\"oe-pc__img\" href=\"{{ p.url }}\">{%- if p.featured_image -%}{{ p.featured_image | image_url: width: 700 | image_tag: loading: 'lazy', alt: p.title }}{%- endif -%}{%- if p.collections contains collections['novedades'] -%}<span class=\"oe-pc__badge\">NUEVO</span>{%- endif -%}{%- if p.compare_at_price > p.price -%}<span class=\"oe-pc__badge oe-pc__badge--r\">-{{ p.compare_at_price | minus: p.price | times: 100 | divided_by: p.compare_at_price }} %</span>{%- endif -%}</a>{%- if p.available and p.variants.size == 1 -%}<form method=\"post\" action=\"/cart/add\" class=\"oe-pc__add\"><input type=\"hidden\" name=\"id\" value=\"{{ p.variants.first.id }}\"><button type=\"submit\" aria-label=\"Añadir al carrito\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"><path d=\"M3 4h2l2.2 10.2a1.5 1.5 0 0 0 1.5 1.2h8.6a1.5 1.5 0 0 0 1.5-1.1L21 8H6\"/><circle cx=\"9.5\" cy=\"19.5\" r=\"1.2\"/><circle cx=\"17\" cy=\"19.5\" r=\"1.2\"/></svg></button></form>{%- else -%}<a class=\"oe-pc__add\" href=\"{{ p.url }}\" aria-label=\"Elegir talla\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"><path d=\"M3 4h2l2.2 10.2a1.5 1.5 0 0 0 1.5 1.2h8.6a1.5 1.5 0 0 0 1.5-1.1L21 8H6\"/><circle cx=\"9.5\" cy=\"19.5\" r=\"1.2\"/><circle cx=\"17\" cy=\"19.5\" r=\"1.2\"/></svg></a>{%- endif -%}<a class=\"oe-pc__info\" href=\"{{ p.url }}\"><p class=\"oe-pc__n\">{{ p.title }}</p><p class=\"oe-pc__s\">{{ p.type | default: 'Punto' }}</p><p class=\"oe-pc__p\">{%- if p.compare_at_price > p.price -%}<s>{{ p.compare_at_price | money }}</s> {% endif %}{{ p.price | money }}</p></a></div>{%- else -%}<p class=\"oe-tabs__e\">Pronto habrá prendas aquí.</p>{%- endfor -%}</div><a class=\"oe-tabs__all\" href=\"/collections/punto\">Ver todo punto ›</a></div><div class=\"oe-tabs__panel\" data-oe-panel=\"chaquetas-y-abrigos\" hidden><div class=\"oe-tabs__row\">{%- for p in collections['chaquetas-y-abrigos'].products limit: 10 -%}<div class=\"oe-pc\"><a class=\"oe-pc__img\" href=\"{{ p.url }}\">{%- if p.featured_image -%}{{ p.featured_image | image_url: width: 700 | image_tag: loading: 'lazy', alt: p.title }}{%- endif -%}{%- if p.collections contains collections['novedades'] -%}<span class=\"oe-pc__badge\">NUEVO</span>{%- endif -%}{%- if p.compare_at_price > p.price -%}<span class=\"oe-pc__badge oe-pc__badge--r\">-{{ p.compare_at_price | minus: p.price | times: 100 | divided_by: p.compare_at_price }} %</span>{%- endif -%}</a>{%- if p.available and p.variants.size == 1 -%}<form method=\"post\" action=\"/cart/add\" class=\"oe-pc__add\"><input type=\"hidden\" name=\"id\" value=\"{{ p.variants.first.id }}\"><button type=\"submit\" aria-label=\"Añadir al carrito\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"><path d=\"M3 4h2l2.2 10.2a1.5 1.5 0 0 0 1.5 1.2h8.6a1.5 1.5 0 0 0 1.5-1.1L21 8H6\"/><circle cx=\"9.5\" cy=\"19.5\" r=\"1.2\"/><circle cx=\"17\" cy=\"19.5\" r=\"1.2\"/></svg></button></form>{%- else -%}<a class=\"oe-pc__add\" href=\"{{ p.url }}\" aria-label=\"Elegir talla\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"><path d=\"M3 4h2l2.2 10.2a1.5 1.5 0 0 0 1.5 1.2h8.6a1.5 1.5 0 0 0 1.5-1.1L21 8H6\"/><circle cx=\"9.5\" cy=\"19.5\" r=\"1.2\"/><circle cx=\"17\" cy=\"19.5\" r=\"1.2\"/></svg></a>{%- endif -%}<a class=\"oe-pc__info\" href=\"{{ p.url }}\"><p class=\"oe-pc__n\">{{ p.title }}</p><p class=\"oe-pc__s\">{{ p.type | default: 'Chaquetas' }}</p><p class=\"oe-pc__p\">{%- if p.compare_at_price > p.price -%}<s>{{ p.compare_at_price | money }}</s> {% endif %}{{ p.price | money }}</p></a></div>{%- else -%}<p class=\"oe-tabs__e\">Pronto habrá prendas aquí.</p>{%- endfor -%}</div><a class=\"oe-tabs__all\" href=\"/collections/chaquetas-y-abrigos\">Ver todo chaquetas ›</a></div><div class=\"oe-tabs__panel\" data-oe-panel=\"pantalones-y-faldas\" hidden><div class=\"oe-tabs__row\">{%- for p in collections['pantalones-y-faldas'].products limit: 10 -%}<div class=\"oe-pc\"><a class=\"oe-pc__img\" href=\"{{ p.url }}\">{%- if p.featured_image -%}{{ p.featured_image | image_url: width: 700 | image_tag: loading: 'lazy', alt: p.title }}{%- endif -%}{%- if p.collections contains collections['novedades'] -%}<span class=\"oe-pc__badge\">NUEVO</span>{%- endif -%}{%- if p.compare_at_price > p.price -%}<span class=\"oe-pc__badge oe-pc__badge--r\">-{{ p.compare_at_price | minus: p.price | times: 100 | divided_by: p.compare_at_price }} %</span>{%- endif -%}</a>{%- if p.available and p.variants.size == 1 -%}<form method=\"post\" action=\"/cart/add\" class=\"oe-pc__add\"><input type=\"hidden\" name=\"id\" value=\"{{ p.variants.first.id }}\"><button type=\"submit\" aria-label=\"Añadir al carrito\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"><path d=\"M3 4h2l2.2 10.2a1.5 1.5 0 0 0 1.5 1.2h8.6a1.5 1.5 0 0 0 1.5-1.1L21 8H6\"/><circle cx=\"9.5\" cy=\"19.5\" r=\"1.2\"/><circle cx=\"17\" cy=\"19.5\" r=\"1.2\"/></svg></button></form>{%- else -%}<a class=\"oe-pc__add\" href=\"{{ p.url }}\" aria-label=\"Elegir talla\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"><path d=\"M3 4h2l2.2 10.2a1.5 1.5 0 0 0 1.5 1.2h8.6a1.5 1.5 0 0 0 1.5-1.1L21 8H6\"/><circle cx=\"9.5\" cy=\"19.5\" r=\"1.2\"/><circle cx=\"17\" cy=\"19.5\" r=\"1.2\"/></svg></a>{%- endif -%}<a class=\"oe-pc__info\" href=\"{{ p.url }}\"><p class=\"oe-pc__n\">{{ p.title }}</p><p class=\"oe-pc__s\">{{ p.type | default: 'Pantalones' }}</p><p class=\"oe-pc__p\">{%- if p.compare_at_price > p.price -%}<s>{{ p.compare_at_price | money }}</s> {% endif %}{{ p.price | money }}</p></a></div>{%- else -%}<p class=\"oe-tabs__e\">Pronto habrá prendas aquí.</p>{%- endfor -%}</div><a class=\"oe-tabs__all\" href=\"/collections/pantalones-y-faldas\">Ver todo pantalones ›</a></div><div class=\"oe-tabs__panel\" data-oe-panel=\"basicos\" hidden><div class=\"oe-tabs__row\">{%- for p in collections['basicos'].products limit: 10 -%}<div class=\"oe-pc\"><a class=\"oe-pc__img\" href=\"{{ p.url }}\">{%- if p.featured_image -%}{{ p.featured_image | image_url: width: 700 | image_tag: loading: 'lazy', alt: p.title }}{%- endif -%}{%- if p.collections contains collections['novedades'] -%}<span class=\"oe-pc__badge\">NUEVO</span>{%- endif -%}{%- if p.compare_at_price > p.price -%}<span class=\"oe-pc__badge oe-pc__badge--r\">-{{ p.compare_at_price | minus: p.price | times: 100 | divided_by: p.compare_at_price }} %</span>{%- endif -%}</a>{%- if p.available and p.variants.size == 1 -%}<form method=\"post\" action=\"/cart/add\" class=\"oe-pc__add\"><input type=\"hidden\" name=\"id\" value=\"{{ p.variants.first.id }}\"><button type=\"submit\" aria-label=\"Añadir al carrito\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"><path d=\"M3 4h2l2.2 10.2a1.5 1.5 0 0 0 1.5 1.2h8.6a1.5 1.5 0 0 0 1.5-1.1L21 8H6\"/><circle cx=\"9.5\" cy=\"19.5\" r=\"1.2\"/><circle cx=\"17\" cy=\"19.5\" r=\"1.2\"/></svg></button></form>{%- else -%}<a class=\"oe-pc__add\" href=\"{{ p.url }}\" aria-label=\"Elegir talla\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"><path d=\"M3 4h2l2.2 10.2a1.5 1.5 0 0 0 1.5 1.2h8.6a1.5 1.5 0 0 0 1.5-1.1L21 8H6\"/><circle cx=\"9.5\" cy=\"19.5\" r=\"1.2\"/><circle cx=\"17\" cy=\"19.5\" r=\"1.2\"/></svg></a>{%- endif -%}<a class=\"oe-pc__info\" href=\"{{ p.url }}\"><p class=\"oe-pc__n\">{{ p.title }}</p><p class=\"oe-pc__s\">{{ p.type | default: 'Básicos' }}</p><p class=\"oe-pc__p\">{%- if p.compare_at_price > p.price -%}<s>{{ p.compare_at_price | money }}</s> {% endif %}{{ p.price | money }}</p></a></div>{%- else -%}<p class=\"oe-tabs__e\">Pronto habrá prendas aquí.</p>{%- endfor -%}</div><a class=\"oe-tabs__all\" href=\"/collections/basicos\">Ver todo básicos ›</a></div></div>",
         "color_scheme": "scheme-1",
-        "padding_top": 0,
-        "padding_bottom": 0
-      }
-    },
-    "story2": {
-      "type": "image-with-text",
-      "blocks": {
-        "h": {
-          "type": "heading",
-          "settings": {
-            "heading": "Nacida en París, pensada para ti",
-            "heading_size": "h1"
-          }
-        },
-        "t": {
-          "type": "text",
-          "settings": {
-            "text": "<p>Oréanne nace de «or», oro en francés. Prendas cómodas y elegantes que se combinan entre sí, para que vestirte sea un momento de calma.</p>",
-            "text_style": "body"
-          }
-        },
-        "b": {
-          "type": "button",
-          "settings": {
-            "button_label": "Nuestra historia",
-            "button_link": "shopify://pages/nuestra-historia",
-            "button_style_secondary": true
-          }
-        }
-      },
-      "block_order": [
-        "h",
-        "t",
-        "b"
-      ],
-      "settings": {
-        "image": "shopify://shop_images/oreanne-hero-banco.jpg",
-        "height": "large",
-        "desktop_image_width": "medium",
-        "layout": "image_first",
-        "desktop_content_position": "middle",
-        "desktop_content_alignment": "left",
-        "content_layout": "no-overlap",
-        "section_color_scheme": "scheme-2",
-        "color_scheme": "scheme-2",
-        "image_behavior": "none",
-        "mobile_content_alignment": "left",
         "padding_top": 0,
         "padding_bottom": 0
       }
@@ -218,18 +62,55 @@
         "padding_top": 0,
         "padding_bottom": 0
       }
+    },
+    "cats2": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "<section class=\"oe-ct\"><div class=\"oe-sh__head\"><h2>Compra por categoría</h2></div><div class=\"oe-ct__row\"><a class=\"oe-ct__it\" href=\"/collections/novedades\">{{ images['oreanne-hero-2.jpg'] | image_url: width: 900 | image_tag: loading: 'lazy', widths: '600,900,1400', sizes: '(min-width: 750px) 50vw, 90vw', alt: '', style: 'object-position:center 25%' }}<span class=\"oe-ct__l\"><b>Novedades</b><em>Descubrir →</em></span></a><a class=\"oe-ct__it\" href=\"/collections/punto\">{{ images['oreanne-coche-punto.jpg'] | image_url: width: 900 | image_tag: loading: 'lazy', widths: '600,900,1400', sizes: '(min-width: 750px) 50vw, 90vw', alt: '', style: 'object-position:center 20%' }}<span class=\"oe-ct__l\"><b>Punto</b><em>Descubrir →</em></span></a><a class=\"oe-ct__it\" href=\"/collections/chaquetas-y-abrigos\">{{ images['oe-home-chaqueta.jpg'] | image_url: width: 900 | image_tag: loading: 'lazy', widths: '600,900,1400', sizes: '(min-width: 750px) 50vw, 90vw', alt: '', style: 'object-position:center 20%' }}<span class=\"oe-ct__l\"><b>Chaquetas</b><em>Descubrir →</em></span></a><a class=\"oe-ct__it\" href=\"/collections/pantalones-y-faldas\">{{ images['oreanne-hero-banco.jpg'] | image_url: width: 900 | image_tag: loading: 'lazy', widths: '600,900,1400', sizes: '(min-width: 750px) 50vw, 90vw', alt: '', style: 'object-position:center 40%' }}<span class=\"oe-ct__l\"><b>Pantalones y faldas</b><em>Descubrir →</em></span></a></div></section>",
+        "color_scheme": "scheme-1",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "split": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "<section class=\"oe-sp\"><a class=\"oe-sp__a\" href=\"/collections/punto\">{{ images['oreanne-coche-punto.jpg'] | image_url: width: 1400 | image_tag: loading: 'lazy', widths: '600,900,1400', sizes: '(min-width: 750px) 50vw, 90vw', alt: '', style: 'object-position:center 15%' }}<span class=\"oe-sp__t\"><small>LA COLECCIÓN DE OTOÑO</small><b>Punto que abraza</b><i>Descubrir</i></span></a><a class=\"oe-sp__a\" href=\"/collections/novedades\">{{ images['oe-home-regalo.jpg'] | image_url: width: 1400 | image_tag: loading: 'lazy', widths: '600,900,1400', sizes: '(min-width: 750px) 50vw, 90vw', alt: '', style: 'object-position:center 30%' }}<span class=\"oe-sp__t\"><small>PARA REGALAR</small><b>Detalles con calma</b><i>Ver novedades</i></span></a></section>",
+        "color_scheme": "scheme-1",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "story": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "<section class=\"oe-sto\"><div class=\"oe-sto__img\">{{ images['oreanne-hero-1.jpg'] | image_url: width: 1400 | image_tag: loading: 'lazy', widths: '600,900,1400', sizes: '(min-width: 750px) 50vw, 90vw', alt: '', style: 'object-position:center 30%' }}</div><div class=\"oe-sto__tx\"><p class=\"oe-sto__k\">NUESTRA HISTORIA</p><h2>Nace de «or», oro en francés.</h2><p>Prendas cómodas y elegantes que se combinan entre sí, para las mañanas lentas, los domingos en casa y las noches que te pertenecen. Para que vestirte sea un momento de calma.</p><a href=\"/pages/nuestra-historia\" class=\"oe-sto__btn\">Conoce Oréanne</a></div></section>",
+        "color_scheme": "scheme-1",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "faqx": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "<section class=\"oe-fq\"><div class=\"oe-fq__l\"><p class=\"oe-sto__k\">AYUDA</p><h2>Preguntas frecuentes</h2><p>¿No encuentras tu respuesta? Escríbenos a <a href=\"mailto:hola@oreanne.com\">hola@oreanne.com</a>.</p></div><div class=\"oe-fq__r\"><details><summary>¿Cuánto tarda el envío?<span></span></summary><p>Enviamos desde Europa. Verás el plazo estimado antes de pagar y te mandaremos el seguimiento por correo.</p></details><details><summary>¿Puedo devolver o cambiar una prenda?<span></span></summary><p>Sí. Tienes 14 días desde que recibes el pedido. Todos los detalles están en nuestra política de devoluciones.</p></details><details><summary>¿Cómo elijo mi talla?<span></span></summary><p>Cada prenda tiene su guía y el botón «Encuentra tu talla». Si dudas entre dos, escríbenos y te ayudamos.</p></details><details><summary>¿Cómo os contacto?<span></span></summary><p>Escríbenos a hola@oreanne.com. Te respondemos lo antes posible.</p></details></div></section>",
+        "color_scheme": "scheme-1",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
     }
   },
   "order": [
     "hs",
-    "newin",
-    "shop",
-    "editorial",
-    "grid",
     "trust",
-    "story2",
+    "newin",
+    "cats2",
+    "shop",
+    "split",
+    "grid",
+    "story",
     "guarantees",
-    "faq",
+    "faqx",
     "joindark"
   ]
 }
