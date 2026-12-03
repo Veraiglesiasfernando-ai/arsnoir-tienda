@@ -540,3 +540,18 @@
 #CartDrawer .totals__total-value{font-size:1.6rem}
 #CartDrawer .tax-note{font-size:1.15rem;color:#6a6264}
 .oe-ct3{margin-top:1.8rem}.oe-ct3 svg{width:24px;height:24px}.oe-ct3 span{font-size:1.15rem}
+/* Carrito a pantalla completa en móvil, pie fijo abajo */
+@media(max-width:749px){
+#CartDrawer .drawer__inner{width:100vw!important;max-width:100vw!important;height:100%!important;border:0!important;display:flex!important;flex-direction:column}
+#CartDrawer .drawer__contents{flex:1 1 auto;overflow-y:auto;min-height:0}
+#CartDrawer .drawer__cart-items-wrapper{overflow:visible;max-height:none}
+#CartDrawer .drawer__footer{flex:none;padding:0 2rem 1.4rem!important}
+#CartDrawer .tax-note{display:none}
+#CartDrawer .totals{margin:1.2rem 0 1.2rem}
+#CartDrawer .cart__checkout-button{min-height:5.2rem}
+.oe-cc{margin:0 -2rem 0;padding:0 2rem}
+.oe-ct3{margin-top:1.4rem}
+.drawer__header{padding:1.6rem 2rem!important}.oe-cs{padding:1.4rem 2rem}
+#CartDrawer .drawer__contents{padding:0 2rem}
+}
+#CartDrawer .totals{display:flex;justify-content:space-between;align-items:baseline}
