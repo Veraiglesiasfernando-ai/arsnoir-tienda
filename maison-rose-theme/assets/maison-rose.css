@@ -848,3 +848,7 @@ img,.media img{transition:none!important}
 .oe-pc__img .oe-pc__alt{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .35s ease!important;z-index:1}
 @media(hover:hover){.oe-pc:hover .oe-pc__img .oe-pc__alt{opacity:1}}
 .oe-pc__img .oe-pc__badge,.oe-pc__img .oe-fav{z-index:2}
+/* Carrito: sin precio repetido y sin pisar la línea del código */
+#CartDrawer .cart-item__details>.product-option:first-of-type,#CartDrawer .cart-item__details .cart-item__discounted-prices{display:none!important}
+#CartDrawer .cart-item{padding-bottom:2.4rem!important}
+#CartDrawer .cart-item__quantity{margin-top:.6rem}
