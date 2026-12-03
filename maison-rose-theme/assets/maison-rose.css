@@ -785,3 +785,4 @@ html{scroll-behavior:smooth}
 #CookieBanner .cookie__config{order:2;grid-column:auto}
 #CookieBanner .cookie__actions .cookie__reject{order:3;grid-column:1/-1;justify-self:center;min-height:0!important;padding:4px 6px 0;border:0;background:none;font-size:12.5px!important;font-weight:500!important;letter-spacing:0;text-transform:none;text-decoration:underline;text-underline-offset:3px}
 #CookieBanner .cookie__policy{margin-top:6px;font-size:12px}}
+#CookieBanner [hidden]{display:none!important}
