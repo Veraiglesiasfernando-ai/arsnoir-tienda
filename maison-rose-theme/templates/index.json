@@ -98,6 +98,15 @@
         "padding_top": 0,
         "padding_bottom": 0
       }
+    },
+    "insp": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "<section class=\"oe-in\"><div class=\"oe-in__head\"><p class=\"oe-sto__k\">INSPIRACIÓN</p><h2>#VisteTuCalma</h2><p>Así se lleva Oréanne. Comparte tu look con <b>#VisteTuCalma</b> y podrás aparecer aquí.</p></div><div class=\"oe-in__grid\"><a class=\"oe-in__it oe-in__it--0\" href=\"/collections/novedades\">{{ images['oreanne-hero-1.jpg'] | image_url: width: 900 | image_tag: loading: 'lazy', widths: '400,700,900', sizes: '(min-width: 750px) 33vw, 50vw', alt: 'Look Oréanne', style: 'object-position:center 30%' }}<span>Ver el look →</span></a><a class=\"oe-in__it oe-in__it--1\" href=\"/collections/chaquetas-y-abrigos\">{{ images['oe-home-chaqueta.jpg'] | image_url: width: 900 | image_tag: loading: 'lazy', widths: '400,700,900', sizes: '(min-width: 750px) 33vw, 50vw', alt: 'Look Oréanne', style: 'object-position:center 20%' }}<span>Ver el look →</span></a><a class=\"oe-in__it oe-in__it--2\" href=\"/collections/punto\">{{ images['oreanne-coche-punto.jpg'] | image_url: width: 900 | image_tag: loading: 'lazy', widths: '400,700,900', sizes: '(min-width: 750px) 33vw, 50vw', alt: 'Look Oréanne', style: 'object-position:center 15%' }}<span>Ver el look →</span></a><a class=\"oe-in__it oe-in__it--3\" href=\"/collections/novedades\">{{ images['oe-home-detalle.jpg'] | image_url: width: 900 | image_tag: loading: 'lazy', widths: '400,700,900', sizes: '(min-width: 750px) 33vw, 50vw', alt: 'Look Oréanne', style: 'object-position:center' }}<span>Ver el look →</span></a><a class=\"oe-in__it oe-in__it--4\" href=\"/collections/pantalones-y-faldas\">{{ images['oreanne-hero-banco.jpg'] | image_url: width: 900 | image_tag: loading: 'lazy', widths: '400,700,900', sizes: '(min-width: 750px) 33vw, 50vw', alt: 'Look Oréanne', style: 'object-position:center 40%' }}<span>Ver el look →</span></a><a class=\"oe-in__it oe-in__it--5\" href=\"/collections/novedades\">{{ images['oe-home-regalo.jpg'] | image_url: width: 900 | image_tag: loading: 'lazy', widths: '400,700,900', sizes: '(min-width: 750px) 33vw, 50vw', alt: 'Look Oréanne', style: 'object-position:center 30%' }}<span>Ver el look →</span></a></div><p class=\"oe-in__note\">Fotos de la colección Oréanne.</p></section>",
+        "color_scheme": "scheme-1",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
     }
   },
   "order": [
@@ -109,6 +118,7 @@
     "split",
     "grid",
     "story",
+    "insp",
     "guarantees",
     "faqx",
     "joindark"
