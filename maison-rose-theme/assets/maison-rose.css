@@ -594,3 +594,14 @@
 /* Selector de idioma en cabecera */
 .header localization-form .disclosure__button,.header__localization .disclosure__button{font-size:1.2rem;letter-spacing:.1em;text-transform:uppercase;color:#3F1521;padding:0 .6rem;min-height:3.6rem}
 .header__localization .disclosure__list-wrapper{border-radius:12px;box-shadow:0 10px 30px rgba(29,20,22,.12)}
+/* Hero en ordenador: texto a la izquierda, sin tapar a la modelo ni cortar botones */
+@media(min-width:750px){
+.oe-hs{height:min(calc(100vh - 16rem),86rem);min-height:56rem}
+.oe-hs__shade{background:linear-gradient(90deg,rgba(20,8,12,.72) 0%,rgba(20,8,12,.45) 32%,rgba(20,8,12,0) 58%),linear-gradient(180deg,rgba(20,8,12,0) 70%,rgba(20,8,12,.35) 100%)!important}
+.oe-hs__c{left:max(6vw,4rem);right:auto;bottom:auto;top:50%;transform:translateY(-50%);text-align:left;max-width:58rem;padding:0}
+.oe-hs__h{font-size:clamp(5.6rem,6vw,8.4rem)!important;margin-bottom:1.6rem}
+.oe-hs__p{font-size:1.9rem;margin-bottom:3.6rem}
+.oe-hs__b{justify-content:flex-start}
+.oe-hs__cta{min-width:0;padding:1.6rem 3.4rem}
+.oe-hs__bars{left:max(6vw,4rem);transform:none;bottom:4rem}
+}
