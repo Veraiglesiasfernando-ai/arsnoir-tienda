@@ -193,22 +193,29 @@
           "settings": {
             "collection": "pantalones-y-faldas"
           }
+        },
+        "c4": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "chaquetas-y-abrigos"
+          }
         }
       },
       "block_order": [
         "c1",
         "c2",
-        "c3"
+        "c3",
+        "c4"
       ],
       "settings": {
         "title": "Comprar por categoría",
         "heading_size": "h1",
         "image_ratio": "portrait",
-        "columns_desktop": 3,
+        "columns_desktop": 4,
         "color_scheme": "scheme-1",
         "show_view_all": false,
-        "columns_mobile": "1",
-        "swipe_on_mobile": true,
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
         "padding_top": 48,
         "padding_bottom": 24
       }
@@ -511,12 +518,31 @@
         "padding_top": 0,
         "padding_bottom": 0
       }
+    },
+    "manifesto": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "<div class=\"oe-man\"><p class=\"oe-man__k\">ORÉANNE</p><p class=\"oe-man__q\">«Vestirse no debería ser una prisa.<br>Debería ser un momento de calma.»</p><a class=\"oe-man__l\" href=\"/pages/nuestra-historia\">Conoce nuestra historia</a></div>",
+        "color_scheme": "scheme-1",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "steps": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "<div class=\"oe-st\"><h2>Así de fácil</h2><ol><li><span>01</span><h3>Elige tu prenda</h3><p>Usa «Encuentra tu talla» si dudas entre dos.</p></li><li><span>02</span><h3>Recíbela en casa</h3><p>Enviamos desde Europa con seguimiento por correo.</p></li><li><span>03</span><h3>Pruébatela con calma</h3><p>Tienes 14 días para devolverla o cambiarla.</p></li></ol></div>",
+        "color_scheme": "scheme-1",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
     }
   },
   "order": [
     "hero",
     "marquee",
     "trust",
+    "manifesto",
     "cats",
     "favs",
     "editorial",
@@ -524,6 +550,7 @@
     "lookbook",
     "story2",
     "values",
+    "steps",
     "guarantees",
     "faq",
     "news"
