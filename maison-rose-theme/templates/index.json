@@ -57,7 +57,7 @@
     "split": {
       "type": "custom-liquid",
       "settings": {
-        "custom_liquid": "<section class=\"oe-sp\"><a class=\"oe-sp__a\" href=\"/collections/punto\">{{ images['oreanne-punto-granate.jpg'] | image_url: width: 1400 | image_tag: loading: 'lazy', widths: '600,900,1400', sizes: '(min-width: 750px) 50vw, 90vw', alt: '', style: 'object-position:center 20%' }}<span class=\"oe-sp__t\"><small>LA COLECCIÓN DE OTOÑO</small><b>Punto que abraza</b><i>Descubrir</i></span></a><a class=\"oe-sp__a\" href=\"/collections/novedades\">{{ images['oe-home-regalo.jpg'] | image_url: width: 1400 | image_tag: loading: 'lazy', widths: '600,900,1400', sizes: '(min-width: 750px) 50vw, 90vw', alt: '', style: 'object-position:center 30%' }}<span class=\"oe-sp__t\"><small>PARA REGALAR</small><b>Detalles con calma</b><i>Ver novedades</i></span></a></section>",
+        "custom_liquid": "<section class=\"oe-sp\"><a class=\"oe-sp__a\" href=\"/collections/punto\">{{ images['oreanne-punto-granate.jpg'] | image_url: width: 1400 | image_tag: loading: 'lazy', widths: '600,900,1400', sizes: '(min-width: 750px) 50vw, 90vw', alt: '', style: 'object-position:60% 20%' }}<span class=\"oe-sp__t\"><small>LA COLECCIÓN DE OTOÑO</small><b>Punto que abraza</b><i>Descubrir</i></span></a><a class=\"oe-sp__a\" href=\"/collections/novedades\">{{ images['oe-home-regalo.jpg'] | image_url: width: 1400 | image_tag: loading: 'lazy', widths: '600,900,1400', sizes: '(min-width: 750px) 50vw, 90vw', alt: '', style: 'object-position:center 30%' }}<span class=\"oe-sp__t\"><small>PARA REGALAR</small><b>Detalles con calma</b><i>Ver novedades</i></span></a></section>",
         "color_scheme": "scheme-1",
         "padding_top": 0,
         "padding_bottom": 0
