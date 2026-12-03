@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Comfortaa:wght@300&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@300&display=swap');
 /* Oréanne · ajustes finos sobre Dawn */
 .announcement-bar__message{letter-spacing:.08em;font-weight:500;font-size:1.25rem}
 .banner__heading{font-style:normal;letter-spacing:-.01em}
@@ -634,13 +634,6 @@
 }
 /* Cabecera: sin buscar ni iniciar sesión */
 .header__search,details-modal.header__search,.header__icon--account,a.header__icon--account,.header__icons .header__search{display:none!important}
-/* ===== Toque de lujo: titulares con serifa ===== */
-.oe-hs__h,.oe-sp__t b,.oe-sto h2,.oe-in__head h2,.oe-join h2,.oe-g__t,.oe-fq h2,.oe-sh__head h2,.oe-tabs__head h2{font-family:'Cormorant Garamond',Georgia,serif!important;font-weight:500!important;letter-spacing:-.01em!important}
-.oe-hs__h{font-size:clamp(5.2rem,7.5vw,10.4rem)!important;line-height:.95!important}
-.oe-sh__head h2,.oe-tabs__head h2,.oe-fq h2{font-size:clamp(3.4rem,3.8vw,5.2rem)!important;color:#3F1521!important}
-.oe-sto h2,.oe-in__head h2{font-size:clamp(4rem,4.6vw,6.4rem)!important}
-.oe-in__head h2,.oe-sp__t b{font-style:italic}
-.oe-ct__l b{font-family:'Cormorant Garamond',Georgia,serif;font-size:2.6rem;font-weight:500}
 /* ===== Pie de página de marca ===== */
 .footer{background:#2a1a1f!important;color:#F7F5F2!important;position:relative;padding-top:6rem!important;overflow:hidden}
 .footer *{color:inherit}
