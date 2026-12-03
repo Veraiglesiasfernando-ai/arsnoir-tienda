@@ -704,3 +704,11 @@ html{scroll-behavior:smooth}
 .oe-dr__btn:hover{background:#1d1416;color:#fff}
 @media(min-width:750px){.oe-dr__row{padding-left:calc(50% - 15rem);padding-right:calc(50% - 15rem)}}
 @media(max-width:749px){.oe-dr__it{flex:0 0 70vw}.oe-dr__row{padding:4rem 15vw 2rem;gap:1.2rem}}
+/* Banner −10 %: tira compacta en una línea */
+.oe-wb{padding:1.2rem 1.6rem!important;gap:1.4rem!important;line-height:1.2;letter-spacing:0}
+.oe-wb *{letter-spacing:0!important;line-height:1.25!important}
+.oe-wb__tag{font-size:1.5rem!important;padding:.6rem 1rem!important}
+.oe-wb__tx{gap:.2rem!important}
+.oe-wb__tx b{font-size:1.45rem!important;white-space:nowrap}
+.oe-wb__tx small{font-size:1.15rem!important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.oe-wb__go{font-size:1.35rem!important}
