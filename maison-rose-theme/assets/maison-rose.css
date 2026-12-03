@@ -655,3 +655,20 @@
 .oe-sh__head a:hover:after,.oe-tabs__all:hover:after{transform:scaleX(1)}
 html{scroll-behavior:smooth}
 ::selection{background:#3F1521;color:#fff}
+/* ===== Ritmo D&R: banners de campaña a todo el ancho ===== */
+.oe-bn{padding:2rem max(2vw,1.2rem)}
+.oe-bn__a{position:relative;display:block;height:min(78vh,76rem);min-height:48rem;border-radius:18px;overflow:hidden}
+.oe-bn__a img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s ease}
+.oe-bn__a:hover img{transform:scale(1.03)}
+.oe-bn__a:after{content:"";position:absolute;inset:0;background:linear-gradient(200deg,rgba(20,8,12,0) 40%,rgba(20,8,12,.65) 100%)}
+.oe-bn__t{position:absolute;left:clamp(2rem,4vw,6rem);bottom:clamp(2.4rem,5vw,6rem);z-index:1;color:#fff;max-width:52rem;display:flex;flex-direction:column;align-items:flex-start;gap:1.2rem}
+.oe-bn__t small{font-size:1.15rem;letter-spacing:.38em}
+.oe-bn__t b{font-size:clamp(3.6rem,4.4vw,6.4rem);font-weight:400;line-height:1;letter-spacing:-.02em}
+.oe-bn__t em{font-style:normal;font-size:1.6rem;opacity:.92}
+.oe-bn__t i{font-style:normal;margin-top:1rem;padding:1.4rem 3rem;background:#fff;color:#3F1521;border-radius:999px;font-size:1.2rem;letter-spacing:.22em;text-transform:uppercase}
+/* más aire entre secciones */
+.oe-tabs,.oe-sh,.oe-gr{padding-top:8rem!important;padding-bottom:6rem!important}
+.oe-sp{padding-top:2rem!important;padding-bottom:2rem!important}
+[id*="__cats2"] .oe-ct{padding-top:8rem!important;padding-bottom:8rem!important}
+@media(max-width:749px){.oe-bn{padding:1rem .8rem}.oe-bn__a{height:62vh;min-height:42rem;border-radius:14px}.oe-bn__t em{font-size:1.4rem}
+.oe-tabs,.oe-sh,.oe-gr{padding-top:5rem!important;padding-bottom:4rem!important}}
