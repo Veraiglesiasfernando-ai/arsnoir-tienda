@@ -8,7 +8,7 @@
         "color_scheme": "scheme-5",
         "show_line_separator": false,
         "show_social": false,
-        "auto_rotate": false,
+        "auto_rotate": true,
         "change_slides_speed": 5,
         "enable_country_selector": false,
         "enable_language_selector": false
@@ -17,15 +17,29 @@
         "announcement-bar-0": {
           "type": "announcement",
           "settings": {
-            "text": "ENVÍO EN 2–7 DÍAS DESDE EUROPA · DEVOLUCIONES EN 14 DÍAS",
-            "text_alignment": "center",
-            "color_scheme": "scheme-5",
+            "text": "ENVÍO DESDE EUROPA · DEVOLUCIONES EN 14 DÍAS",
             "link": ""
+          }
+        },
+        "announcement-bar-1": {
+          "type": "announcement",
+          "settings": {
+            "text": "10 % EN TU PRIMER PEDIDO CON EL CÓDIGO BIENVENIDA10",
+            "link": ""
+          }
+        },
+        "announcement-bar-2": {
+          "type": "announcement",
+          "settings": {
+            "text": "NUEVA COLECCIÓN DE OTOÑO",
+            "link": "shopify://collections/novedades"
           }
         }
       },
       "block_order": [
-        "announcement-bar-0"
+        "announcement-bar-0",
+        "announcement-bar-1",
+        "announcement-bar-2"
       ]
     },
     "header": {
