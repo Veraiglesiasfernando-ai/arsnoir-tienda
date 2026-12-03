@@ -844,3 +844,7 @@ img,.media img{transition:none!important}
 .oe-dr__row{padding-top:3rem!important;padding-bottom:3rem!important}
 .oe-dr__it{transition:transform .35s cubic-bezier(.2,.8,.2,1)!important;transform-origin:center center}
 .oe-dr__it:hover,.oe-dr__it.is-p{transform:scale(1.05)!important;z-index:2}
+/* Tarjetas de producto: segunda foto al pasar el cursor */
+.oe-pc__img .oe-pc__alt{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .35s ease!important;z-index:1}
+@media(hover:hover){.oe-pc:hover .oe-pc__img .oe-pc__alt{opacity:1}}
+.oe-pc__img .oe-pc__badge,.oe-pc__img .oe-fav{z-index:2}
