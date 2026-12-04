@@ -1047,3 +1047,4 @@ html.oe-qa-open #MainContent,html.oe-qa-open .shopify-section-group-header-group
 .footer .scroll-trigger,.footer .scroll-trigger.animate--slide-in,.footer [class*="animate--"]{opacity:1!important;transform:none!important;animation:none!important}
 .footer,.footer p,.footer li,.footer span,.footer .footer-block__details-content{color:rgba(247,245,242,.85)!important}
 .footer .footer-block__heading{color:#fff!important}
+.footer-block--newsletter,.footer__localization{display:none!important}.footer__content-top{padding-bottom:0!important}
