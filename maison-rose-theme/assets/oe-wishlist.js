@@ -289,3 +289,8 @@ if(document.readyState!=='loading')add();else document.addEventListener('DOMCont
   if(document.readyState!=='loading')init();else document.addEventListener('DOMContentLoaded',init);
   document.addEventListener('click',function(){setTimeout(init,300)});
 })();
+/* Miniaturas de la tarjeta: al tocar una, cambia la foto grande */
+(function(){document.addEventListener('click',function(e){var b=e.target.closest('[data-oe-th]');if(!b)return;e.preventDefault();
+  var card=b.closest('.oe-pc'),img=card&&card.querySelector('.oe-pc__img img:not(.oe-pc__alt)');if(!img)return;
+  img.removeAttribute('srcset');img.src=b.dataset.oeTh;var a=card.querySelector('.oe-pc__img');if(a)a.classList.remove('is-alt');
+  b.parentNode.querySelectorAll('button').forEach(function(x){x.classList.toggle('on',x===b)})})})();
