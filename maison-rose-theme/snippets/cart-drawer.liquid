@@ -486,6 +486,33 @@
           </div>
           <div id="CartDrawer-CartErrors" role="alert"></div>
         </form>
+        {%- if cart != empty -%}
+          {%- assign oe_ids = cart.items | map: 'product_id' -%}
+          {%- assign oe_n = 0 -%}
+          {%- capture oe_up -%}
+            {%- for p in collections.all.products -%}
+              {%- unless oe_ids contains p.id -%}{%- if p.available and oe_n < 8 -%}
+                {%- assign oe_n = oe_n | plus: 1 -%}
+                <div class="oe-up__it">
+                  <a href="{{ p.url }}" class="oe-up__img">{{ p.featured_image | image_url: width: 300 | image_tag: loading: 'lazy', alt: p.title }}</a>
+                  <p class="oe-up__n">{{ p.title }}</p>
+                  <p class="oe-up__p">{{ p.price | money }}</p>
+                  <div class="oe-up__a">
+                    {%- if p.variants.size > 1 -%}
+                      <select aria-label="Talla">{%- for v in p.variants -%}{%- if v.available -%}<option value="{{ v.id }}">{{ v.title }}</option>{%- endif -%}{%- endfor -%}</select>
+                    {%- else -%}
+                      <input type="hidden" value="{{ p.selected_or_first_available_variant.id }}">
+                    {%- endif -%}
+                    <button type="button" data-oe-upadd>+ Añadir</button>
+                  </div>
+                </div>
+              {%- endif -%}{%- endunless -%}
+            {%- endfor -%}
+          {%- endcapture -%}
+          {%- if oe_n > 0 -%}
+            <div class="oe-up"><p class="oe-up__h">Completa tu look</p><div class="oe-up__row">{{ oe_up }}</div></div>
+          {%- endif -%}
+        {%- endif -%}
       </cart-drawer-items>
       <div class="drawer__footer">
         {%- if settings.show_cart_note -%}
