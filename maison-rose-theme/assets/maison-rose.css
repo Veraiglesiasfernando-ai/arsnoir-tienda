@@ -1016,3 +1016,4 @@ html.oe-qa-open #MainContent,html.oe-qa-open .shopify-section-group-header-group
 @media(hover:hover){.oe-pc__dots{display:none!important}}
 /* Banner del Sena: en móvil que se vea la modelo entera */
 @media(max-width:749px){[id*="__bannerB"] .oe-bn__a img{object-position:78% center!important}}
+#CartDrawer .oe-up__it{flex:0 0 10.5rem!important}#CartDrawer .oe-up__img{aspect-ratio:4/5!important}#CartDrawer .oe-up__h{font-size:1.5rem;margin-bottom:1rem}#CartDrawer .oe-up{padding-bottom:2.4rem}
