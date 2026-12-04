@@ -1043,3 +1043,7 @@ html.oe-qa-open #MainContent,html.oe-qa-open .shopify-section-group-header-group
 .oe-pc__s{font-size:1.45rem!important;color:#1d1416!important;margin:0 0 .4rem!important}
 .oe-pc__p{font-size:1.5rem!important}
 @media(max-width:749px){.oe-pc__n{font-size:1.75rem!important}.oe-pc__s{font-size:1.35rem!important}.oe-pc__th button{width:3.2rem;height:3.2rem}}
+/* Pie de página siempre visible (sin animación de aparición) */
+.footer .scroll-trigger,.footer .scroll-trigger.animate--slide-in,.footer [class*="animate--"]{opacity:1!important;transform:none!important;animation:none!important}
+.footer,.footer p,.footer li,.footer span,.footer .footer-block__details-content{color:rgba(247,245,242,.85)!important}
+.footer .footer-block__heading{color:#fff!important}
