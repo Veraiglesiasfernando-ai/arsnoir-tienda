@@ -1,0 +1,13 @@
+{
+  "sections": {
+    "main": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "<section class=\"oe-cu\"><div class=\"oe-cu__hero\"><p>GUÍA</p><h1>Cuida tus prendas</h1><span>Unos gestos sencillos para que tus favoritas te acompañen muchas temporadas.</span></div><div class=\"oe-cu__grid\"><article class=\"oe-cu__c\"><img src=\"https://cdn.shopify.com/s/files/1/1110/1539/5662/files/oreanne-punto-granate-l.jpg?width=900\" alt=\"\" loading=\"lazy\"><div><h2>Punto</h2><ul><li>Lava a mano o en programa delicado, en frío (máx. 30 °C).</li><li>Lávalo del revés y con detergente suave.</li><li>Sécalo en horizontal sobre una toalla: colgado se deforma.</li><li>Guárdalo doblado, nunca en percha.</li><li>Si salen bolitas, quítalas con un quitapelusas suave.</li></ul></div></article><article class=\"oe-cu__c\"><img src=\"https://cdn.shopify.com/s/files/1/1110/1539/5662/files/oreanne-chaqueta-cama-l.jpg?width=900\" alt=\"\" loading=\"lazy\"><div><h2>Mohair y lana</h2><ul><li>Mejor a mano, en agua fría y con jabón para lana.</li><li>No frotes ni retuerzas: presiona suavemente para escurrir.</li><li>Seca en horizontal y lejos del radiador o del sol.</li><li>Ventílalo entre usos: la lana no necesita lavarse a menudo.</li><li>Guárdalo doblado y con bolsitas de lavanda o cedro.</li></ul></div></article><article class=\"oe-cu__c\"><img src=\"https://cdn.shopify.com/s/files/1/1110/1539/5662/files/oreanne-terraza-hotel-l.jpg?width=900\" alt=\"\" loading=\"lazy\"><div><h2>Tweed y chaquetas</h2><ul><li>Revisa la etiqueta: muchas piezas son solo limpieza en seco.</li><li>Cepíllala después de usarla para quitar polvo y pelusa.</li><li>Cuélgala en percha ancha para que mantenga los hombros.</li><li>Para manchas pequeñas, un paño húmedo sin frotar.</li><li>Plancha siempre con un paño por encima y a baja temperatura.</li></ul></div></article></div><div class=\"oe-cu__note\"><b>Importante</b><span>Estos son consejos generales. Cada prenda lleva su etiqueta con las instrucciones exactas: síguelas siempre. ¿Dudas? Escríbenos a <a href=\"mailto:hola@oreanne.com\">hola@oreanne.com</a>.</span></div></section>"
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

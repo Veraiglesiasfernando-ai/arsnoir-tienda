@@ -65,7 +65,7 @@
           "settings": {
             "heading": "Cuidados",
             "icon": "washing",
-            "content": "<p>Sigue las indicaciones de la etiqueta de la prenda.</p>",
+            "content": "<p>Sigue siempre las indicaciones de la etiqueta de tu prenda.</p><p><a href=\"/pages/cuidados\">Ver guía de cuidados →</a></p>",
             "page": ""
           }
         },
@@ -128,6 +128,12 @@
           "settings": {
             "custom_liquid": "<div class=\"oe-pk\"><span><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"><path d=\"M4 9h11a5 5 0 010 10H9\"/><path d=\"M8 5L4 9l4 4\"/></svg>14 días para devolver</span><span><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"><path d=\"M3 7h11v9H3zM14 10h4l3 3v3h-7\"/><circle cx=\"7\" cy=\"17.5\" r=\"1.5\"/><circle cx=\"17\" cy=\"17.5\" r=\"1.5\"/></svg>Envío gratis desde 55 €</span></div>"
           }
+        },
+        "klarna": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "{%- assign kv = product.selected_or_first_available_variant.price -%}{%- if kv >= 3500 -%}<p class=\"oe-klarna\">o 3 plazos de <b>{{ kv | divided_by: 3 | money }}</b> sin intereses con <span class=\"oe-klarna__b\">Klarna.</span><small>Sujeto a aprobación</small></p>{%- endif -%}"
+          }
         }
       },
       "block_order": [
@@ -135,6 +141,7 @@
         "crumbs",
         "title",
         "price",
+        "klarna",
         "variant_picker",
         "sizefinder",
         "stock",
