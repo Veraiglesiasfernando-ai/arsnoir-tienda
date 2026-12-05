@@ -132,7 +132,7 @@
         "klarna": {
           "type": "custom_liquid",
           "settings": {
-            "custom_liquid": "{%- assign kv = product.selected_or_first_available_variant.price -%}{%- if kv >= 3500 -%}<p class=\"oe-klarna\">o 3 plazos de <b>{{ kv | divided_by: 3 | money }}</b> sin intereses con <span class=\"oe-klarna__b\">Klarna.</span><small>Sujeto a aprobación</small></p>{%- endif -%}"
+            "custom_liquid": "{%- assign kv = product.selected_or_first_available_variant.price -%}{%- if kv >= 3500 -%}<p class=\"oe-klarna\">o 3 plazos de <b>{{ kv | plus: 2 | divided_by: 3 | money }}</b> sin intereses con <span class=\"oe-klarna__b\">Klarna.</span><small>Sujeto a aprobación</small></p>{%- endif -%}"
           }
         }
       },
