@@ -26,7 +26,7 @@
         "notes": {
           "type": "text",
           "settings": {
-            "text": "Envío desde Europa · Devoluciones en 14 días",
+            "text": "Envío gratis desde 55 € · Devoluciones en 14 días",
             "text_style": "subtitle"
           }
         },
@@ -56,7 +56,7 @@
           "settings": {
             "heading": "Envíos y devoluciones",
             "icon": "truck",
-            "content": "<p>Enviamos desde Europa. Verás el plazo estimado antes de pagar. Tienes 14 días para devolver o cambiar tu pedido.</p>",
+            "content": "<p>Verás el plazo estimado antes de pagar. Tienes 14 días para devolver o cambiar tu pedido.</p>",
             "page": ""
           }
         },
@@ -74,7 +74,7 @@
           "settings": {
             "layout": "horizontal",
             "icon_1": "truck",
-            "heading_1": "Envío desde Europa",
+            "heading_1": "Envío gratis desde 55 €",
             "icon_2": "return",
             "heading_2": "14 días para devolver",
             "icon_3": "lock",
@@ -199,7 +199,7 @@
         "f3": {
           "type": "column",
           "settings": {
-            "title": "Envío desde Europa",
+            "title": "Envío gratis desde 55 €",
             "text": "<p>Con seguimiento por correo.</p>",
             "link_label": "",
             "link": ""
@@ -255,7 +255,7 @@
           "settings": {
             "heading": "¿Cuánto tarda en llegar?",
             "icon": "truck",
-            "row_content": "<p>Enviamos desde Europa. Verás el plazo estimado antes de pagar.</p>",
+            "row_content": "<p>Verás el plazo estimado antes de pagar.</p>",
             "page": ""
           }
         },

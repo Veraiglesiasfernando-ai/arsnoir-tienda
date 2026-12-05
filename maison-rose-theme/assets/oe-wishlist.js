@@ -161,7 +161,7 @@
       cc.querySelector('form').addEventListener('submit',function(e){e.preventDefault();var v=this.querySelector('input').value.trim(),m=cc.querySelector('.oe-cc__m');if(!v)return;m.textContent='Aplicando…';
         fetch('/cart/update.js',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({discount:v})}).then(function(r){return r.json()}).then(function(k){var ok=(k.discount_codes||[]).some(function(x){return x.code.toLowerCase()===v.toLowerCase()&&x.applicable});m.textContent=ok?'Código aplicado ✓':'Este código no es válido para tu carrito';if(ok)location.reload()}).catch(function(){m.textContent='No se pudo aplicar, inténtalo en el pago'})});}
     var ctas=d.querySelector('.cart__ctas');
-    if(ctas&&!d.querySelector('.oe-ct3')){var t=document.createElement('div');t.className='oe-ct3';t.innerHTML='<div>'+sv('ret')+'<span>Devoluciones<br>en 14 días</span></div><div>'+sv('lock')+'<span>Pago<br>seguro</span></div><div>'+sv('heart')+'<span>Envío desde<br>Europa</span></div>';ctas.insertAdjacentElement('afterend',t)}
+    if(ctas&&!d.querySelector('.oe-ct3')){var t=document.createElement('div');t.className='oe-ct3';t.innerHTML='<div>'+sv('ret')+'<span>Devoluciones<br>en 14 días</span></div><div>'+sv('lock')+'<span>Pago<br>seguro</span></div><div>'+sv('heart')+'<span>Envío gratis<br>desde 55 €</span></div>';ctas.insertAdjacentElement('afterend',t)}
   }
   function go(){fetch('/cart.js').then(function(r){return r.json()}).then(paint).catch(function(){})}
   var of=window.fetch;window.fetch=function(){var a=arguments,u=String(a[0]&&a[0].url||a[0]);return of.apply(this,a).then(function(r){if(/\/cart\/(add|change|update|clear)/.test(u)&&!/update\.js/.test(u))setTimeout(go,400);return r})};
