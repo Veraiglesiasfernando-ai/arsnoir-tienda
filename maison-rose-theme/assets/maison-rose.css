@@ -1035,3 +1035,4 @@ html,body{overflow-x:clip}
 .oe-dr__stars:before{content:"★★★★★";position:absolute;left:0;top:0;width:var(--r);overflow:hidden;color:#3F1521;white-space:nowrap}
 .product-grid .card__inner,.product-grid .card--card,.product-grid .card--standard>.card__inner{--ratio-percent:150%!important}.product-grid .card .media img{object-fit:cover!important}.product-grid .card__information{min-height:9.6rem}
 .oe-hs__s img:not([src]){visibility:hidden}
+cart-drawer.drawer:not(.active){position:fixed;top:0;left:0;width:100vw;height:100%;visibility:hidden;z-index:1000}
