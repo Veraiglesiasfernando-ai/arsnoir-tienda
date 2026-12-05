@@ -1058,3 +1058,4 @@ cart-drawer.drawer:not(.active){position:fixed;top:0;left:0;width:100vw;height:1
 .oe-cu__note span{font-size:1.45rem;color:#4a4446;line-height:1.6;flex:1;min-width:24rem}
 .oe-cu__note a{color:#3F1521}
 @media(max-width:749px){.oe-cu{padding:3.4rem 1.6rem 4rem}.oe-cu__grid{grid-template-columns:1fr;gap:1.8rem}}
+@media(max-width:749px){.oe-cu__grid{display:flex;grid-template-columns:none;gap:1.4rem;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:0 -1.6rem;padding:0 1.6rem .6rem}.oe-cu__grid::-webkit-scrollbar{display:none}.oe-cu__c{flex:0 0 84%;scroll-snap-align:center}}
