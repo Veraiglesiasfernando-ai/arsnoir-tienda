@@ -89,10 +89,17 @@
         "padding_top": 0,
         "padding_bottom": 0
       }
+    },
+    "mq": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "<div class=\"oe-mq\" aria-label=\"ENVÍO GRATIS DESDE 55 € · DEVOLUCIONES EN 14 DÍAS · PAGO SEGURO · 10 % EN TU PRIMER PEDIDO · #VISTETUCALMA\"><div class=\"oe-mq__t\" aria-hidden=\"true\"><div class=\"oe-mq__g\"><span>ENVÍO GRATIS DESDE 55 €</span><i>✦</i><span>DEVOLUCIONES EN 14 DÍAS</span><i>✦</i><span>PAGO SEGURO</span><i>✦</i><span>10 % EN TU PRIMER PEDIDO</span><i>✦</i><span>#VISTETUCALMA</span><i>✦</i><span>ENVÍO GRATIS DESDE 55 €</span><i>✦</i><span>DEVOLUCIONES EN 14 DÍAS</span><i>✦</i><span>PAGO SEGURO</span><i>✦</i><span>10 % EN TU PRIMER PEDIDO</span><i>✦</i><span>#VISTETUCALMA</span><i>✦</i></div><div class=\"oe-mq__g\"><span>ENVÍO GRATIS DESDE 55 €</span><i>✦</i><span>DEVOLUCIONES EN 14 DÍAS</span><i>✦</i><span>PAGO SEGURO</span><i>✦</i><span>10 % EN TU PRIMER PEDIDO</span><i>✦</i><span>#VISTETUCALMA</span><i>✦</i><span>ENVÍO GRATIS DESDE 55 €</span><i>✦</i><span>DEVOLUCIONES EN 14 DÍAS</span><i>✦</i><span>PAGO SEGURO</span><i>✦</i><span>10 % EN TU PRIMER PEDIDO</span><i>✦</i><span>#VISTETUCALMA</span><i>✦</i></div></div></div>"
+      }
     }
   },
   "order": [
     "hs",
+    "mq",
     "newin",
     "split",
     "grid",
