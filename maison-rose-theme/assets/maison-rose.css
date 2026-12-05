@@ -1146,3 +1146,4 @@ html,body{overflow-x:clip}
 .oe-dr__st{margin:.3rem 0 0;font-size:1.25rem;color:#4a4446;font-family:Jost,sans-serif}
 .oe-dr__stars{position:relative;display:inline-block;color:#E7E9E6;letter-spacing:.1em}
 .oe-dr__stars:before{content:"★★★★★";position:absolute;left:0;top:0;width:var(--r);overflow:hidden;color:#3F1521;white-space:nowrap}
+.product-grid .card__inner,.product-grid .card--card,.product-grid .card--standard>.card__inner{--ratio-percent:150%!important}.product-grid .card .media img{object-fit:cover!important}.product-grid .card__information{min-height:9.6rem}
