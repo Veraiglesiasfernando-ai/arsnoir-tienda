@@ -313,7 +313,8 @@ if(document.readyState!=='loading')add();else document.addEventListener('DOMCont
     var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('is-in');io.unobserve(x.target)}})},{rootMargin:'0px 0px -8% 0px'});
     els.forEach(function(el){io.observe(el)});
   }
-  if(document.readyState!=='loading')init();else document.addEventListener('DOMContentLoaded',init);
+  function later(){(window.requestIdleCallback||function(f){setTimeout(f,200)})(function(){requestAnimationFrame(init)})}
+  if(document.readyState==='complete')later();else addEventListener('load',later);
 })();
 /* Vistos recientemente (ficha de producto) */
 (function(){
