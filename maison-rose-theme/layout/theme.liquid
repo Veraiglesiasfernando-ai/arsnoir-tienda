@@ -278,8 +278,8 @@
       }
     {% endstyle %}
 
-    {%- if template.name == 'index' and images['oreanne-hero-banco.jpg'] -%}
-      {%- assign hi = images['oreanne-hero-banco.jpg'] -%}
+    {%- if template.name == 'index' and images['oreanne-hero-banco-l.jpg'] -%}
+      {%- assign hi = images['oreanne-hero-banco-l.jpg'] -%}
       <link rel="preload" as="image" href="{{ hi | image_url: width: 750 }}" imagesrcset="{{ hi | image_url: width: 750 }} 750w, {{ hi | image_url: width: 1100 }} 1100w, {{ hi | image_url: width: 1500 }} 1500w, {{ hi | image_url: width: 2200 }} 2200w" imagesizes="100vw" fetchpriority="high">
     {%- endif -%}
     {{ 'base.css' | asset_url | stylesheet_tag }}
