@@ -356,3 +356,17 @@ if(document.readyState!=='loading')add();else document.addEventListener('DOMCont
   }
   if(document.readyState!=='loading')init();else document.addEventListener('DOMContentLoaded',init);
 })();
+/* Velocidad: cargar fotos secundarias (slider y segunda foto de tarjeta) después de lo importante */
+(function(){
+  function sw(img){if(img.dataset.srcset){img.srcset=img.dataset.srcset;img.removeAttribute('data-srcset')}if(img.dataset.src){img.src=img.dataset.src;img.removeAttribute('data-src')}}
+  function go(){
+    setTimeout(function(){document.querySelectorAll('.oe-hs__s img[data-src]').forEach(sw)},1200);
+    var alts=document.querySelectorAll('img.oe-pc__alt[data-src]');if(!alts.length)return;
+    document.addEventListener('pointerover',function(e){var c=e.target.closest&&e.target.closest('.oe-pc');if(c)c.querySelectorAll('img[data-src]').forEach(sw)},{passive:true});
+    document.addEventListener('touchstart',function(e){var c=e.target.closest&&e.target.closest('.oe-pc');if(c)c.querySelectorAll('img[data-src]').forEach(sw)},{passive:true});
+    if('IntersectionObserver' in window){var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.querySelectorAll('img[data-src]').forEach(sw);io.unobserve(x.target)}})},{threshold:.6});
+      alts.forEach(function(i){var c=i.closest('.oe-pc');if(c)io.observe(c)})}
+    else alts.forEach(sw);
+  }
+  if(document.readyState==='complete')go();else addEventListener('load',go);
+})();
