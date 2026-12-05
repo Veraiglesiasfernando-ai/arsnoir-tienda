@@ -1,7 +1,10 @@
 {
   "sections": {
     "main": {
-      "type": "main-404"
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "<section class=\"oe-404\"><img src=\"https://cdn.shopify.com/s/files/1/1110/1539/5662/files/oreanne-banco-retiro.jpg?width=1800\" alt=\"\"><div class=\"oe-404__c\"><p>ERROR 404</p><h1>Te has perdido,<br>pero no tu estilo</h1><span>La página que buscas no existe o ha cambiado de sitio. Te llevamos de vuelta a lo bonito.</span><div><a href=\"/collections/novedades\" class=\"oe-404__b\">VER NOVEDADES</a><a href=\"/\" class=\"oe-404__b oe-404__b--alt\">IR AL INICIO</a></div></div></section>"
+      }
     }
   },
   "order": [

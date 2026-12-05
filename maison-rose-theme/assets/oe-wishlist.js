@@ -294,3 +294,65 @@ if(document.readyState!=='loading')add();else document.addEventListener('DOMCont
   var card=b.closest('.oe-pc'),img=card&&card.querySelector('.oe-pc__img img:not(.oe-pc__alt)');if(!img)return;
   img.removeAttribute('srcset');img.src=b.dataset.oeTh;var a=card.querySelector('.oe-pc__img');if(a)a.classList.remove('is-alt');
   b.parentNode.querySelectorAll('button').forEach(function(x){x.classList.toggle('on',x===b)})})})();
+/* Shop the look en #VisteTuCalma: punto sobre la foto que abre la prenda */
+(function(){
+  document.addEventListener('click',function(e){
+    var b=e.target.closest('[data-oe-dot]');
+    document.querySelectorAll('.oe-dr__it.is-tag').forEach(function(it){if(!b||it!==b.closest('.oe-dr__it'))it.classList.remove('is-tag')});
+    if(!b)return;e.preventDefault();b.closest('.oe-dr__it').classList.toggle('is-tag');
+  });
+})();
+/* Animaciones suaves al bajar */
+(function(){
+  if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  function init(){
+    var els=[].slice.call(document.querySelectorAll('#MainContent > .shopify-section')).slice(1);
+    els=els.filter(function(el){return el.getBoundingClientRect().top>innerHeight});
+    if(!els.length)return;
+    els.forEach(function(el){el.classList.add('oe-rv-anim')});
+    var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('is-in');io.unobserve(x.target)}})},{rootMargin:'0px 0px -8% 0px'});
+    els.forEach(function(el){io.observe(el)});
+  }
+  if(document.readyState!=='loading')init();else document.addEventListener('DOMContentLoaded',init);
+})();
+/* Vistos recientemente (ficha de producto) */
+(function(){
+  var K='oe_rv',m=location.pathname.match(/\/products\/([^/?#]+)/);if(!m)return;
+  var cur=m[1],list=[];
+  try{list=JSON.parse(localStorage.getItem(K)||'[]')}catch(e){}
+  var show=list.filter(function(h){return h!==cur}).slice(0,8);
+  try{list=[cur].concat(list.filter(function(h){return h!==cur})).slice(0,12);localStorage.setItem(K,JSON.stringify(list))}catch(e){}
+  if(!show.length)return;
+  function money(c){return (c/100).toLocaleString('es-ES',{minimumFractionDigits:2,maximumFractionDigits:2})+' €'}
+  function init(){
+    var main=document.getElementById('MainContent');if(!main)return;
+    Promise.all(show.map(function(h){return fetch('/products/'+h+'.js').then(function(r){return r.ok?r.json():null}).catch(function(){return null})})).then(function(ps){
+      ps=ps.filter(Boolean);if(!ps.length)return;
+      var s=document.createElement('section');s.className='oe-rvw';
+      s.innerHTML='<h2>Vistos recientemente</h2><div class="oe-rvw__row">'+ps.map(function(p){var img=p.featured_image?p.featured_image+(p.featured_image.indexOf('?')>-1?'&':'?')+'width=500':'';return '<a class="oe-rvw__it" href="/products/'+p.handle+'"><span class="oe-rvw__img">'+(img?'<img src="'+img+'" alt="" loading="lazy">':'')+'</span><b>'+p.title.replace('PRUEBA · ','')+'</b><span>'+money(p.price)+'</span></a>'}).join('')+'</div>';
+      main.appendChild(s);
+    });
+  }
+  if(document.readyState!=='loading')init();else document.addEventListener('DOMContentLoaded',init);
+})();
+/* Avísame cuando vuelva (talla agotada) -> Klaviyo */
+(function(){
+  if(!/\/products\//.test(location.pathname))return;
+  function init(){
+    var form=document.querySelector('product-form form[action*="/cart/add"]');if(!form)return;
+    var btn=form.querySelector('[type=submit]');if(!btn)return;
+    var box=document.createElement('div');box.className='oe-bis';box.hidden=true;
+    box.innerHTML='<p class="oe-bis__t">Esta talla está agotada</p><p class="oe-bis__s">Déjanos tu email y te avisamos en cuanto vuelva.</p><form class="oe-bis__f"><input type="email" required placeholder="Tu email" aria-label="Tu email"><button type="submit">Avísame</button></form><p class="oe-bis__ok" hidden>¡Hecho! Te escribiremos cuando vuelva a estar disponible.</p><p class="oe-bis__err" hidden>No se ha podido guardar. Inténtalo de nuevo.</p>';
+    form.closest('product-form').insertAdjacentElement('afterend',box);
+    function sync(){box.hidden=!btn.disabled;if(btn.disabled){box.querySelector('.oe-bis__ok').hidden=true;box.querySelector('.oe-bis__f').hidden=false}}
+    new MutationObserver(sync).observe(btn,{attributes:true,attributeFilter:['disabled']});sync();
+    box.querySelector('form').addEventListener('submit',function(e){
+      e.preventDefault();var email=this.querySelector('input').value.trim();var vid=(form.querySelector('[name=id]')||{}).value;if(!email||!vid)return;
+      var f=this,er=box.querySelector('.oe-bis__err');er.hidden=true;f.querySelector('button').disabled=true;
+      fetch('https://a.klaviyo.com/client/back-in-stock-subscriptions/?company_id=Xr8iW4',{method:'POST',headers:{'Content-Type':'application/vnd.api+json',revision:'2024-10-15'},body:JSON.stringify({data:{type:'back-in-stock-subscription',attributes:{channels:['EMAIL'],profile:{data:{type:'profile',attributes:{email:email}}}},relationships:{variant:{data:{type:'catalog-variant',id:'$shopify:::$default:::'+vid}}}}})})
+      .then(function(r){f.querySelector('button').disabled=false;if(r.ok||r.status===202){f.hidden=true;box.querySelector('.oe-bis__ok').hidden=false}else er.hidden=false})
+      .catch(function(){f.querySelector('button').disabled=false;er.hidden=false});
+    });
+  }
+  if(document.readyState!=='loading')init();else document.addEventListener('DOMContentLoaded',init);
+})();

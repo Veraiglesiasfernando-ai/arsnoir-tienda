@@ -28,7 +28,7 @@
         "tiktok": "TikTok"
       }
     },
-    "continue_shopping": "Seguir comprando",
+    "continue_shopping": "Descubrir la colección",
     "pagination": {
       "label": "Paginación",
       "page": "Página {{ number }}",
@@ -107,7 +107,7 @@
   },
   "products": {
     "product": {
-      "add_to_cart": "Agregar al carrito",
+      "add_to_cart": "Añadir a la cesta",
       "description": "Descripción",
       "on_sale": "Oferta",
       "quantity": {
@@ -290,12 +290,12 @@
       }
     },
     "cart": {
-      "title": "Tu carrito",
+      "title": "Tu cesta",
       "caption": "Artículos en el carrito",
       "remove_title": "Eliminar {{ title }}",
       "note": "Instrucciones especiales del pedido",
       "checkout": "Pagar pedido",
-      "empty": "Tu carrito esta vacío",
+      "empty": "Tu cesta espera algo bonito",
       "product_disclosure": "Aviso sobre el producto",
       "product_disclosures": "Avisos sobre el producto",
       "cart_error": "Hubo un error al actualizar tu carrito de compra. Inténtalo de nuevo.",
