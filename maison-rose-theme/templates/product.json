@@ -120,7 +120,7 @@
         "welcome": {
           "type": "custom_liquid",
           "settings": {
-            "custom_liquid": "<a class=\"oe-wb\" href=\"/#oe-unete\" data-oe-gift><span class=\"oe-wb__tag\">−10 %</span><span class=\"oe-wb__tx\"><b>en tu primer pedido</b><small>(no acumulable con otras ofertas)</small></span><span class=\"oe-wb__go\">Consíguelo →</span></a>"
+            "custom_liquid": "<div class=\"oe-wb\" data-oe-subonly hidden><span class=\"oe-wb__tag\">−10 %</span><span class=\"oe-wb__tx\"><b>en tu primer pedido</b><small>Usa el código que te enviamos por correo al pagar (no acumulable con otras ofertas)</small></span></div>"
           }
         },
         "perks": {

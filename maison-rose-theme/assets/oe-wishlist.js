@@ -375,3 +375,9 @@ if(document.readyState!=='loading')add();else document.addEventListener('DOMCont
 
 /* Galería por color: oculta fotos cuyo alt nombra otro color */
 (function(){function f(){var fs=[].slice.call(document.querySelectorAll('variant-selects fieldset'));var fc=null;fs.forEach(function(x){var l=x.querySelector('legend');if(l&&/color/i.test(l.textContent))fc=x});if(!fc)return;var vals=[].map.call(fc.querySelectorAll('input[type=radio]'),function(i){return i.value.toLowerCase()});var ch=fc.querySelector('input:checked');if(!ch)return;var sel=ch.value.toLowerCase();var items=document.querySelectorAll('.product__media-item,.thumbnail-list__item');[].forEach.call(items,function(li){var im=li.querySelector('img');if(!im)return;var a=(im.alt||'').toLowerCase();var other=vals.some(function(v){return v!==sel&&a.indexOf(' '+v)>-1});var mine=a.indexOf(' '+sel)>-1;li.style.display=(other&&!mine)?'none':''})}function r(){setTimeout(f,60);setTimeout(f,400)}document.addEventListener('DOMContentLoaded',f);document.addEventListener('change',function(e){if(e.target.closest&&e.target.closest('variant-selects'))r()});if(typeof subscribe==='function'&&typeof PUB_SUB_EVENTS!=='undefined')subscribe(PUB_SUB_EVENTS.variantChange,r)})();
+
+/* Banner -10 % solo para suscriptoras (popup Klaviyo o formulario de la web) */
+(function(){var K='oe_sub';function g(){try{return localStorage.getItem(K)==='1'}catch(e){return false}}function s(){try{localStorage.setItem(K,'1')}catch(e){}sh()}function sh(){if(!g())return;[].forEach.call(document.querySelectorAll('[data-oe-subonly]'),function(b){b.hidden=false})}
+window.addEventListener('klaviyoForms',function(e){if(e.detail&&(e.detail.type==='submit'||e.detail.type==='stepSubmit'))s()});
+if(/customer_posted=true/.test(location.search))s();
+document.addEventListener('DOMContentLoaded',sh);sh()})();
