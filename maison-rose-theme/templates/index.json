@@ -95,6 +95,21 @@
       "settings": {
         "custom_liquid": "<div class=\"oe-mq\" aria-label=\"ENVÍO GRATIS DESDE 55 € · DEVOLUCIONES EN 14 DÍAS · PAGO SEGURO · 10 % EN TU PRIMER PEDIDO · #VISTETUCALMA\"><div class=\"oe-mq__t\" aria-hidden=\"true\"><div class=\"oe-mq__g\"><span>ENVÍO GRATIS DESDE 55 €</span><i>✦</i><span>DEVOLUCIONES EN 14 DÍAS</span><i>✦</i><span>PAGO SEGURO</span><i>✦</i><span>10 % EN TU PRIMER PEDIDO</span><i>✦</i><span>#VISTETUCALMA</span><i>✦</i><span>ENVÍO GRATIS DESDE 55 €</span><i>✦</i><span>DEVOLUCIONES EN 14 DÍAS</span><i>✦</i><span>PAGO SEGURO</span><i>✦</i><span>10 % EN TU PRIMER PEDIDO</span><i>✦</i><span>#VISTETUCALMA</span><i>✦</i></div><div class=\"oe-mq__g\"><span>ENVÍO GRATIS DESDE 55 €</span><i>✦</i><span>DEVOLUCIONES EN 14 DÍAS</span><i>✦</i><span>PAGO SEGURO</span><i>✦</i><span>10 % EN TU PRIMER PEDIDO</span><i>✦</i><span>#VISTETUCALMA</span><i>✦</i><span>ENVÍO GRATIS DESDE 55 €</span><i>✦</i><span>DEVOLUCIONES EN 14 DÍAS</span><i>✦</i><span>PAGO SEGURO</span><i>✦</i><span>10 % EN TU PRIMER PEDIDO</span><i>✦</i><span>#VISTETUCALMA</span><i>✦</i></div></div></div>"
       }
+    },
+    "jdgm_home": {
+      "type": "apps",
+      "blocks": {
+        "car": {
+          "type": "shopify://apps/judge-me-reviews/blocks/featured_carousel/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "car"
+      ],
+      "settings": {
+        "include_margins": true
+      }
     }
   },
   "order": [
@@ -106,6 +121,7 @@
     "bannerB",
     "cats2",
     "insp",
+    "jdgm_home",
     "faqx",
     "trust",
     "joindark"
