@@ -21,13 +21,6 @@
             "link": ""
           }
         },
-        "announcement-bar-1": {
-          "type": "announcement",
-          "settings": {
-            "text": "10 % EN TU PRIMER PEDIDO CON EL CÓDIGO BIENVENIDA10",
-            "link": ""
-          }
-        },
         "announcement-bar-2": {
           "type": "announcement",
           "settings": {
@@ -38,7 +31,6 @@
       },
       "block_order": [
         "announcement-bar-0",
-        "announcement-bar-1",
         "announcement-bar-2"
       ]
     },
