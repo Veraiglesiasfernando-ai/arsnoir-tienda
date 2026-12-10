@@ -224,7 +224,7 @@ if(document.readyState!=='loading')add();else document.addEventListener('DOMCont
 })();
 /* Añadir rápido: ventana con color, talla y botón al pulsar el carrito de una tarjeta */
 (function(){
-  var MAP={topo:'#6f6259',crema:'#efe8dc',negro:'#1c1a1a',blanco:'#ffffff',vino:'#3F1521',granate:'#5a1a28',gris:'#9a9a96',camel:'#c19a6b',beige:'#d9c7ae',marron:'#5a4033','marrón':'#5a4033',rosa:'#ead1cf',azul:'#c9d3ef',verde:'#7d8a6a',chocolate:'#3d2a22',marfil:'#f3eee3',piedra:'#cfc6b8'};
+  var MAP={topo:'#6f6259',crema:'#efe8dc',negro:'#1c1a1a',blanco:'#ffffff',vino:'#3F1521',granate:'#5a1a28',gris:'#9a9a96',camel:'#c19a6b',beige:'#d9c7ae',caqui:'#8C7A5B',marron:'#5a4033','marrón':'#5a4033',rosa:'#ead1cf',azul:'#c9d3ef',verde:'#7d8a6a',chocolate:'#3d2a22',marfil:'#f3eee3',piedra:'#cfc6b8'};
   function money(c){return (c/100).toFixed(2).replace('.',',')+' €'}
   function isColor(n){return /^(color|colour)$/i.test(n)}
   var box;

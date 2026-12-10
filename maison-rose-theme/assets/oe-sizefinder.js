@@ -61,7 +61,7 @@
 })();
 /* Color en círculos (como la referencia) y COLOR antes que TALLA */
 (function(){
-  var MAP={topo:'#6f6259',crema:'#efe8dc',negro:'#1c1a1a',blanco:'#ffffff',vino:'#3F1521',granate:'#5a1a28',gris:'#9a9a96',camel:'#c19a6b',beige:'#d9c7ae',marron:'#5a4033','marrón':'#5a4033',rosa:'#ead1cf',azul:'#c9d3ef',verde:'#7d8a6a',chocolate:'#3d2a22'};
+  var MAP={topo:'#6f6259',crema:'#efe8dc',negro:'#1c1a1a',blanco:'#ffffff',vino:'#3F1521',granate:'#5a1a28',gris:'#9a9a96',camel:'#c19a6b',beige:'#d9c7ae',caqui:'#8C7A5B',marron:'#5a4033','marrón':'#5a4033',rosa:'#ead1cf',azul:'#c9d3ef',verde:'#7d8a6a',chocolate:'#3d2a22'};
   function run(){
     document.querySelectorAll('.product-form__input--pill').forEach(function(fs){
       var lg=fs.querySelector('legend');if(!lg||!/color/i.test(lg.textContent)||fs.dataset.oeSw)return;
