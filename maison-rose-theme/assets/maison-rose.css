@@ -1067,3 +1067,4 @@ cart-drawer.drawer:not(.active){position:fixed;top:0;left:0;width:100vw;height:1
 .shopify-section:has(.oe-mq)+.shopify-section .oe-tabs{padding-top:5.6rem!important}@media(max-width:749px){.shopify-section:has(.oe-mq)+.shopify-section .oe-tabs{padding-top:4.4rem!important}}
 [class*="__mq-padding"]{padding-top:1.6rem!important}
 .oe-wb[hidden]{display:none!important}
+.oe-pst{display:inline-flex;align-items:center;gap:.6rem;margin:.2rem 0 1rem;text-decoration:none;color:#1D1416;font-size:1.4rem}.oe-pst__s{color:#3F1521;letter-spacing:.1rem;font-size:1.6rem}.oe-pst__n{font-weight:500}.oe-pst__c{color:#808782;text-decoration:underline;text-underline-offset:3px}
