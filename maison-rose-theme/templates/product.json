@@ -26,7 +26,7 @@
         "notes": {
           "type": "text",
           "settings": {
-            "text": "Envío gratis desde 55 € · Devoluciones en 14 días",
+            "text": "Envío gratis · Devoluciones en 14 días",
             "text_style": "subtitle"
           }
         },
@@ -74,7 +74,7 @@
           "settings": {
             "layout": "horizontal",
             "icon_1": "truck",
-            "heading_1": "Envío gratis desde 55 €",
+            "heading_1": "Envío gratis",
             "icon_2": "return",
             "heading_2": "14 días para devolver",
             "icon_3": "lock",
@@ -126,7 +126,7 @@
         "perks": {
           "type": "custom_liquid",
           "settings": {
-            "custom_liquid": "<div class=\"oe-pk\"><span><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"><path d=\"M4 9h11a5 5 0 010 10H9\"/><path d=\"M8 5L4 9l4 4\"/></svg>14 días para devolver</span><span><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"><path d=\"M3 7h11v9H3zM14 10h4l3 3v3h-7\"/><circle cx=\"7\" cy=\"17.5\" r=\"1.5\"/><circle cx=\"17\" cy=\"17.5\" r=\"1.5\"/></svg>Envío gratis desde 55 €</span></div>"
+            "custom_liquid": "<div class=\"oe-pk\"><span><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"><path d=\"M4 9h11a5 5 0 010 10H9\"/><path d=\"M8 5L4 9l4 4\"/></svg>14 días para devolver</span><span><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"><path d=\"M3 7h11v9H3zM14 10h4l3 3v3h-7\"/><circle cx=\"7\" cy=\"17.5\" r=\"1.5\"/><circle cx=\"17\" cy=\"17.5\" r=\"1.5\"/></svg>Envío gratis</span></div>"
           }
         },
         "klarna": {
@@ -213,7 +213,7 @@
         "f3": {
           "type": "column",
           "settings": {
-            "title": "Envío gratis desde 55 €",
+            "title": "Envío gratis",
             "text": "<p>Con seguimiento por correo.</p>",
             "link_label": "",
             "link": ""
