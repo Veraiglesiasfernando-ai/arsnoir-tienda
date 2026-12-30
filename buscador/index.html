@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Buscador de productos ganadores</title>
+<meta name="claude:search" content="Herramienta para validar productos de dropshipping: se mete un anuncio con sus datos y la página calcula una puntuación y dice si es ganador, para probar o descartar. Guarda los anuncios ganadores y las tiendas de la competencia en listas con búsqueda y filtros. Parecida a un espía de anuncios o una hoja de producto ganador.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#090c09;--ink:#f4f8ef;--mut:#9aab98;--g:#c8ff68;--lime:#c8ff68;--co:#ff8a6e;--card:#141915;--line:#303b30}
+body{background:radial-gradient(ellipse at 60% -220px,#2d4b283f 0%,transparent 55%),#090c09}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;line-height:1.05;margin:0}
+.top{color:var(--ink);padding:28px 16px 0;border-bottom:1px solid #29312b}
+.in{max-width:1240px;margin:0 auto}
+.top h1{font-size:clamp(30px,5vw,46px)}
+.top p{color:var(--mut);margin:8px 0 18px;max-width:62ch}
+nav{display:flex;gap:6px;overflow-x:auto}
+nav button{flex:none;background:transparent;color:#bac6b9;border:0;border-bottom:3px solid transparent;padding:12px 14px;font:600 16px Inter,sans-serif;cursor:pointer;min-height:44px}
+nav button[aria-selected=true]{border-color:var(--lime);color:var(--lime)}
+main{padding:24px 16px 60px}
+section[hidden]{display:none}
+.grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:24px}
+@media(max-width:860px){.grid{grid-template-columns:minmax(0,1fr)}}
+form{display:grid;gap:14px}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+label{display:grid;gap:4px;font-size:14px;font-weight:600}
+label small{font-weight:400;color:var(--mut)}
+input,select,textarea{font:16px Inter,sans-serif;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);min-height:44px;width:100%}
+textarea{min-height:70px;resize:vertical}
+input:focus-visible,select:focus-visible,textarea:focus-visible,button:focus-visible{outline:3px solid var(--co);outline-offset:2px}
+fieldset{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:0}
+legend{font-weight:600;padding:0 6px}
+.chk{display:flex;flex-wrap:wrap;gap:8px 18px}
+.chk label{display:flex;align-items:center;gap:8px;font-weight:500}
+.chk input{width:20px;height:20px;min-height:0}
+.btn{background:var(--lime);color:#111b0b;border:0;border-radius:8px;padding:12px 18px;font:600 16px Inter,sans-serif;cursor:pointer;min-height:44px}
+.btn.alt{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn.del{background:transparent;color:var(--co);border:1px solid var(--co)}
+.res{background:linear-gradient(145deg,#182019,#121712);border:1px solid #29372a;color:var(--ink);border-radius:14px;padding:22px;position:sticky;top:16px}
+@media(max-width:860px){.res{position:static}}
+.score{color:var(--lime);font:800 72px/1 "Inter Tight",sans-serif}
+.verd{display:inline-block;margin:10px 0 4px;padding:6px 12px;border-radius:999px;font-weight:700;background:var(--lime);color:#111b0b}
+.verd.bad{background:var(--co);color:#fff}.verd.mid{background:#ffd866;color:#3a2c00}
+.bars{display:grid;gap:9px;margin:18px 0}
+.bar{display:grid;grid-template-columns:9.5em minmax(0,1fr) 2.6em;gap:8px;align-items:center;font-size:14px}
+.bar i{display:block;height:10px;border-radius:5px;background:#273328;overflow:hidden}
+.bar b{display:block;height:100%;background:var(--lime)}
+.res ul{margin:8px 0 0;padding-left:18px;color:#cfddcd;font-size:14px}
+.marg{display:flex;gap:16px;flex-wrap:wrap;margin-top:12px;font-size:14px}
+.marg strong{display:block;font:700 26px "Inter Tight",sans-serif;color:var(--ink)}
+.tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:16px}
+.tools input{max-width:320px}
+.list{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;display:grid;gap:8px;align-content:start}
+.card h3{font-size:20px}
+.meta{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;color:var(--mut)}
+.pill{font-weight:700;font-size:13px;padding:3px 9px;border-radius:999px;background:var(--lime);color:#111b0b;justify-self:start}
+.pill.bad{background:var(--co);color:#fff}.pill.mid{background:#ffd866;color:#3a2c00}
+.card a{color:var(--ink);overflow-wrap:anywhere}
+.card .acts{display:flex;gap:8px;flex-wrap:wrap}
+.card .acts button{padding:8px 12px;min-height:40px;font-size:14px}
+.empty{color:var(--mut);padding:30px 0}
+.note{font-size:13px;color:var(--mut);margin-top:12px}
+.st{font-size:13px;color:var(--mut);margin-left:auto}
+.srch{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:14px;color:var(--mut)}.srch a{border:1px solid var(--line);border-radius:999px;padding:9px 14px;color:var(--lime);text-decoration:none;font-weight:600;min-height:40px}
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:28px}
+.how div{border-top:3px solid var(--g);padding-top:10px;font-size:15px}
+.how b{display:block;font-family:"Inter Tight",sans-serif;font-size:18px;margin-bottom:4px}
+@media(prefers-reduced-motion:no-preference){.bar b{transition:width .3s}}
+</style>
+</head>
+<body>
+<header class="top"><div class="in">
+<p style="margin:0 0 10px;color:var(--lime);font-weight:800;letter-spacing:.12em;font-size:12px">ORÉANNE · RESEARCH LAB</p><h1>Buscador de productos ganadores</h1>
+<p>Mete los datos del anuncio y te dice si merece la pena. Guarda los ganadores y las tiendas que los venden.</p>
+<nav role="tablist">
+<button role="tab" data-t="validar" aria-selected="true">Validar producto</button>
+<button role="tab" data-t="ganadores" aria-selected="false">Anuncios guardados</button>
+<button role="tab" data-t="tiendas" aria-selected="false">Tiendas</button>
+</nav>
+</div></header>
+
+<main class="in">
+<section id="validar">
+<div class="grid">
+<form id="f">
+<input type="hidden" id="editId">
+<div class="row">
+<label>Producto<input id="nombre" required placeholder="Jersey de punto con encaje"></label>
+<label>Nicho<input id="nicho" placeholder="Moda mujer"></label>
+</div>
+<label>Enlace del anuncio <small>Biblioteca de anuncios de Meta, TikTok…</small><input id="link" type="url" placeholder="https://www.facebook.com/ads/library/?id=…"></label>
+<label>Tienda que lo anuncia <small>web de la tienda</small><input id="tiendaUrl" type="url" placeholder="https://…"></label>
+<div class="srch" id="srch"><span>Busca con el nombre del producto:</span><a id="sa" target="_blank" rel="noopener">Anuncios en Meta</a><a id="sg" target="_blank" rel="noopener">Tiendas en Google</a><a id="sx" target="_blank" rel="noopener">AliExpress</a></div>
+<div class="row">
+<label>Días activo <small>desde que empezó</small><input id="dias" type="number" min="0" inputmode="numeric" placeholder="21"></label>
+<label>Anuncios activos <small>de este producto</small><input id="nAds" type="number" min="0" inputmode="numeric" placeholder="6"></label>
+<label>Tiendas que lo venden<input id="nTiendas" type="number" min="0" inputmode="numeric" placeholder="4"></label>
+</div>
+<div class="row">
+<label>Me gusta<input id="likes" type="number" min="0" inputmode="numeric" placeholder="1200"></label>
+<label>Comentarios<input id="coms" type="number" min="0" inputmode="numeric" placeholder="85"></label>
+<label>Compartidos<input id="shares" type="number" min="0" inputmode="numeric" placeholder="140"></label>
+</div>
+<div class="row">
+<label>Precio de venta €<input id="pv" type="number" min="0" step="0.01" inputmode="decimal" placeholder="54.90"></label>
+<label>Coste + envío €<input id="coste" type="number" min="0" step="0.01" inputmode="decimal" placeholder="37.06"></label>
+<label>Comisión por pedido €<input id="com" type="number" min="0" step="0.01" inputmode="decimal" value="6"></label>
+</div>
+<fieldset><legend>¿Qué tiene el producto?</legend>
+<div class="chk">
+<label><input type="checkbox" id="wow">Llama la atención</label>
+<label><input type="checkbox" id="prob">Resuelve un problema</label>
+<label><input type="checkbox" id="temp">Sirve fuera de temporada</label>
+<label><input type="checkbox" id="tienda">No está en tiendas físicas</label>
+<label><input type="checkbox" id="esp">Lo venden en España</label>
+<label><input type="checkbox" id="coment">Comentarios piden enlace o talla</label>
+</div></fieldset>
+<label>Notas<textarea id="notas" placeholder="Qué ángulo usa el anuncio, qué foto, precio de la competencia…"></textarea></label>
+<div class="tools"><button class="btn" type="submit" id="save">Guardar anuncio</button><button class="btn alt" type="button" id="reset">Vaciar</button><span class="st" id="st"></span></div>
+</form>
+
+<aside class="res" aria-live="polite">
+<div class="score" id="sc">0</div>
+<span class="verd bad" id="vd">Rellena los datos</span>
+<div class="bars" id="bars"></div>
+<div class="marg">
+<div>Te queda por venta<strong id="mg">–</strong></div>
+<div>Multiplicador<strong id="mx">–</strong></div>
+</div>
+<ul id="tips"></ul>
+<p class="note">La puntuación es orientativa: te ayuda a decidir qué probar, no garantiza ventas.</p>
+</aside>
+</div>
+
+<div class="how">
+<div><b>Días activo</b>Si un anuncio lleva semanas activo, es casi seguro que le da dinero a quien lo paga. Más de 30 días es muy buena señal.</div>
+<div><b>Anuncios activos</b>Varios anuncios del mismo producto quieren decir que lo están escalando.</div>
+<div><b>Tiendas</b>De 2 a 10 tiendas: está probado y todavía hay hueco. Más de 25: está saturado.</div>
+<div><b>Margen</b>Busca que el precio sea al menos 2,5 veces el coste, para poder pagar los anuncios.</div>
+</div>
+</section>
+
+<section id="ganadores" hidden>
+<div class="tools">
+<input id="q" type="search" placeholder="Buscar producto, nicho o notas">
+<select id="fv" aria-label="Filtrar"><option value="">Todos</option><option value="g">Ganadores</option><option value="m">Para probar</option><option value="b">Descartados</option></select>
+<select id="ord" aria-label="Ordenar"><option value="s">Mejor puntuación</option><option value="d">Más recientes</option></select>
+<span class="st" id="st2"></span>
+</div>
+<div class="list" id="la"></div>
+</section>
+
+<section id="tiendas" hidden>
+<form id="ft" style="margin-bottom:22px">
+<div class="row">
+<label>Nombre de la tienda<input id="tn" required placeholder="Maison Lou"></label>
+<label>Web<input id="tu" type="url" placeholder="https://…"></label>
+<label>Nicho<input id="tni" placeholder="Moda mujer"></label>
+</div>
+<div class="row">
+<label>País<input id="tp" placeholder="España"></label>
+<label>Productos que venden<input id="tpr" placeholder="Jersey encaje, chaquetón…"></label>
+</div>
+<label>Notas<textarea id="tno" placeholder="Qué hacen bien, precios, ofertas…"></textarea></label>
+<div class="tools"><button class="btn" type="submit">Guardar tienda</button></div>
+</form>
+<div class="tools"><input id="qt" type="search" placeholder="Buscar tienda"></div>
+<div class="list" id="lt"></div>
+</section>
+</main>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const safe=u=>/^https:\/\//i.test(u||'')?u:'';
+const n=i=>parseFloat($(i).value)||0;
+const F=['nombre','nicho','link','tiendaUrl','dias','nAds','nTiendas','likes','coms','shares','pv','coste','com','notas'];
+const C=['wow','prob','temp','tienda','esp','coment'];
+let ads=[],stores=[],db=null;
+
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{
+ document.querySelectorAll('nav button').forEach(x=>x.setAttribute('aria-selected',x===b));
+ document.querySelectorAll('main section').forEach(s=>s.hidden=s.id!==b.dataset.t);
+});
+
+function calc(d){
+ const dias=+d.dias||0,na=+d.nAds||0,nt=+d.nTiendas||0;
+ const eng=(+d.likes||0)+(+d.coms||0)*3+(+d.shares||0)*4;
+ const pv=+d.pv||0,co=+d.coste||0,cm=+d.com||0;
+ const mult=co>0?pv/co:0, marg=pv-co-cm;
+ const p={
+  'Días activo':Math.min(1,dias/30),
+  'Anuncios activos':Math.min(1,na/8),
+  'Tiendas':nt===0?0:nt<=10?1:nt<=25?.6:.25,
+  'Interacción':Math.min(1,eng/2500),
+  'Margen':mult>=3?1:mult>=2.5?.8:mult>=2?.5:mult>=1.5?.2:0,
+  'Producto':C.filter(k=>d[k]).length/C.length
+ };
+ const w={'Días activo':22,'Anuncios activos':16,'Tiendas':14,'Interacción':14,'Margen':20,'Producto':14};
+ let s=0;for(const k in p)s+=p[k]*w[k];s=Math.round(s);
+ const t=[];
+ if(dias<7)t.push('Lleva poco tiempo activo: espera unos días y vuelve a mirarlo.');
+ if(nt>25)t.push('Lo venden muchas tiendas: está saturado, necesitas un ángulo distinto.');
+ if(nt===0)t.push('Busca cuántas tiendas lo venden (Biblioteca de anuncios o Google).');
+ if(mult&&mult<2.5)t.push('Poco margen para pagar anuncios: sube el precio o busca otro proveedor.');
+ if(marg<10&&pv)t.push('Te quedan menos de 10 € por venta: con anuncios es muy justo.');
+ if(!d.coment)t.push('Mira si en los comentarios la gente pregunta precio, talla o enlace.');
+ if(!t.length)t.push('Pinta muy bien: pruébalo con poco presupuesto y fotos propias.');
+ const v=s>=70?['g','Ganador']:s>=45?['m','Para probar']:['b','Descartar'];
+ return {s,p,t,v,marg,mult};
+}
+const read=()=>{const d={};F.forEach(k=>d[k]=$(k).value.trim());C.forEach(k=>d[k]=$(k).checked);return d};
+function show(){
+ const r=calc(read());
+ $('sc').textContent=r.s;
+ const vd=$('vd');vd.textContent=r.v[1];vd.className='verd'+(r.v[0]==='b'?' bad':r.v[0]==='m'?' mid':'');
+ $('bars').innerHTML=Object.entries(r.p).map(([k,v])=>`<div class="bar"><span>${k}</span><i><b style="width:${Math.round(v*100)}%"></b></i><span>${Math.round(v*100)}</span></div>`).join('');
+ $('mg').textContent=n('pv')?r.marg.toFixed(2).replace('.',',')+' €':'–';
+ $('mx').textContent=r.mult?'x'+r.mult.toFixed(1).replace('.',','):'–';
+ $('tips').innerHTML=r.t.map(x=>`<li>${esc(x)}</li>`).join('');
+}
+function links(){const q=encodeURIComponent($("nombre").value.trim()||"jersey mujer");$("sa").href="https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ES&q="+q+"&search_type=keyword_unordered";$("sg").href="https://www.google.com/search?q="+q+"+tienda+online";$("sx").href="https://es.aliexpress.com/w/wholesale-"+q+".html"}
+$("f").addEventListener("input",()=>{show();links()});links();
+$('reset').onclick=()=>{$('f').reset();$('com').value=6;$('editId').value='';$('save').textContent='Guardar anuncio';show()};
+
+const LS=k=>{try{return JSON.parse(localStorage.getItem(k)||'[]')}catch{return[]}};
+const LSset=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
+const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,7);
+
+async function put(col,item){
+ if(db){await db.collection(col).doc(item.id).set(item)}
+ else{const arr=col==='ads'?ads:stores;const i=arr.findIndex(x=>x.id===item.id);i<0?arr.push(item):arr[i]=item;LSset('pg_'+col,arr);render()}
+}
+async function del(col,id){
+ if(db){await db.collection(col).doc(id).delete()}
+ else{const arr=(col==='ads'?ads:stores).filter(x=>x.id!==id);col==='ads'?ads=arr:stores=arr;LSset('pg_'+col,arr);render()}
+}
+
+$('f').addEventListener('submit',async e=>{
+ e.preventDefault();const d=read();const r=calc(d);
+ const item={...d,id:$('editId').value||uid(),score:r.s,v:r.v[0],ts:$('editId').value?(ads.find(a=>a.id===$('editId').value)?.ts||Date.now()):Date.now()};
+ $('st').textContent='Guardando…';
+ try{await put('ads',item);$('st').textContent='Guardado ✓';$('reset').click()}catch(err){$('st').textContent='No se pudo guardar'}
+});
+$('ft').addEventListener('submit',async e=>{
+ e.preventDefault();
+ const item={id:uid(),nombre:$('tn').value.trim(),url:$('tu').value.trim(),nicho:$('tni').value.trim(),pais:$('tp').value.trim(),prods:$('tpr').value.trim(),notas:$('tno').value.trim(),ts:Date.now()};
+ try{await put('stores',item);$('ft').reset()}catch{}
+});
+
+function render(){
+ const q=$('q').value.toLowerCase(),fv=$('fv').value;
+ let a=ads.filter(x=>(!fv||x.v===fv)&&[x.nombre,x.nicho,x.notas].join(' ').toLowerCase().includes(q));
+ a.sort($('ord').value==='s'?(x,y)=>y.score-x.score:(x,y)=>y.ts-x.ts);
+ const lab={g:['','Ganador'],m:[' mid','Para probar'],b:[' bad','Descartar']};
+ $('st2').textContent=ads.length+' guardados';
+ $('la').innerHTML=a.length?a.map(x=>`<div class="card">
+<span class="pill${lab[x.v]?.[0]||''}">${esc(x.score)} · ${lab[x.v]?.[1]||''}</span>
+<h3>${esc(x.nombre)}</h3>
+<div class="meta"><span>${esc(x.nicho||'Sin nicho')}</span><span>${esc(x.dias||0)} días</span><span>${esc(x.nAds||0)} anuncios</span><span>${esc(x.nTiendas||0)} tiendas</span>${x.pv?`<span>${esc(x.pv)} €</span>`:''}</div>
+${x.notas?`<div>${esc(x.notas)}</div>`:''}
+${safe(x.link)?`<a href="${esc(safe(x.link))}" target="_blank" rel="noopener">Ver anuncio</a>`:''}
+${safe(x.tiendaUrl)?`<a href="${esc(safe(x.tiendaUrl))}" target="_blank" rel="noopener">Ver tienda</a>`:''}
+<div class="acts"><button class="btn alt" data-ed="${esc(x.id)}">Editar</button><button class="btn del" data-da="${esc(x.id)}">Borrar</button></div>
+</div>`).join(''):'<p class="empty">Aún no hay anuncios guardados. Valida uno y dale a Guardar.</p>';
+ const qt=$('qt').value.toLowerCase();
+ const s=stores.filter(x=>[x.nombre,x.nicho,x.prods,x.notas,x.pais].join(' ').toLowerCase().includes(qt)).sort((x,y)=>y.ts-x.ts);
+ $('lt').innerHTML=s.length?s.map(x=>`<div class="card">
+<h3>${esc(x.nombre)}</h3>
+<div class="meta"><span>${esc(x.nicho||'Sin nicho')}</span>${x.pais?`<span>${esc(x.pais)}</span>`:''}</div>
+${x.prods?`<div><strong>Vende:</strong> ${esc(x.prods)}</div>`:''}
+${x.notas?`<div>${esc(x.notas)}</div>`:''}
+${safe(x.url)?`<a href="${esc(safe(x.url))}" target="_blank" rel="noopener">Ver web</a>`:''}
+<div class="acts"><button class="btn del" data-ds="${esc(x.id)}">Borrar</button></div>
+</div>`).join(''):'<p class="empty">Aún no hay tiendas guardadas.</p>';
+}
+['q','fv','ord','qt'].forEach(i=>$(i).addEventListener('input',render));
+document.addEventListener('click',e=>{
+ const t=e.target;
+ if(t.dataset.da)del('ads',t.dataset.da);
+ if(t.dataset.ds)del('stores',t.dataset.ds);
+ if(t.dataset.ed){const x=ads.find(a=>a.id===t.dataset.ed);if(!x)return;
+  F.forEach(k=>$(k).value=x[k]??'');C.forEach(k=>$(k).checked=!!x[k]);$('editId').value=x.id;$('save').textContent='Guardar cambios';
+  document.querySelector('[data-t=validar]').click();show();scrollTo(0,0)}
+});
+
+ads=LS('pg_ads');stores=LS('pg_stores');render();show();
+(async()=>{
+ try{
+  db=await window.claude?.use?.('db');if(!db)return;
+  $('st').textContent='Conectado: se guarda en tu cuenta';
+  db.collection('ads').onSnapshot(s=>{ads=s.docs.map(d=>d.data());render()},()=>{});
+  db.collection('stores').onSnapshot(s=>{stores=s.docs.map(d=>d.data());render()},()=>{});
+ }catch{db=null}
+})();
+}
+</script>
+</body>
+</html>
